@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T22:42:50Z",
-  "contentUpdatedAt": "2026-11-28T22:42:50Z",
+  "generatedAt": "2026-11-28T23:40:50Z",
+  "contentUpdatedAt": "2026-11-28T23:40:50Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-11-28T22:42:50Z",
+      "lastSuccess": "2026-11-28T23:40:50Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-11-28T22:42:50Z",
+      "lastSuccess": "2026-11-28T23:40:50Z",
       "ok": true
     }
   ],
@@ -80,16 +80,6 @@
       "related": []
     },
     {
-      "id": "ec5763a4ace59636",
-      "title": "AI 結合超級電腦「超解析」衛星影像，DigiFarm 打造 1 公尺農田邊界圖助減碳增產",
-      "url": "https://finance.technews.tw/2026/11/28/digifarm-combines-supercomputer/",
-      "publishedAt": "2026-11-28T05:00:13Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ec5763a4ace59636",
-      "related": []
-    },
-    {
       "id": "55e839650d099733",
       "title": "台積電宣布 A14 製程生態系就緒，0.9 版 PDK 登場並攜手兩大 EDA 廠完成驗證",
       "url": "https://finance.technews.tw/2026/11/28/tsmc-announces-a14-process-ecosystem-is-ready/",
@@ -107,6 +97,26 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "54aa0bafad19c84b",
+      "related": []
+    },
+    {
+      "id": "efb89f737f0598d8",
+      "title": "野村：Rubin 量產進度低於預期，雖短期出貨面臨修正但長期仍看漲",
+      "url": "https://finance.technews.tw/2026/11/28/rubin-mass-production-progress-falls-short-of-expectations/",
+      "publishedAt": "2026-11-28T02:00:30Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "efb89f737f0598d8",
+      "related": []
+    },
+    {
+      "id": "bb0666a2d498d8cd",
+      "title": "AI 會安慰人不是天性，研究指聊天機器人的同理心是刻意設計",
+      "url": "https://technews.tw/2026/11/28/ai-empathy-not-innate-research-chatbot-compassion-deliberate-design/",
+      "publishedAt": "2026-11-28T01:30:54Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "bb0666a2d498d8cd",
       "related": []
     },
     {
