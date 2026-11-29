@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T19:53:50Z",
-  "contentUpdatedAt": "2026-11-29T19:53:50Z",
+  "generatedAt": "2026-11-29T20:49:48Z",
+  "contentUpdatedAt": "2026-11-29T20:49:48Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-11-29T19:53:50Z",
+      "lastSuccess": "2026-11-29T20:49:48Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-11-29T19:53:50Z",
+      "lastSuccess": "2026-11-29T20:49:48Z",
       "ok": true
     }
   ],
@@ -27,6 +27,16 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "3b14dbffc98e9572",
+      "related": []
+    },
+    {
+      "id": "0ead556378e2a304",
+      "title": "Claude 過度謹慎引發爭議，AI 安全防護反成用戶眼中「破壞工作」",
+      "url": "https://infosecu.technews.tw/2026/11/29/anthropic-says-claude-was-not-trained-to-sabotage-work/",
+      "publishedAt": "2026-11-29T10:34:12Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "0ead556378e2a304",
       "related": []
     },
     {
@@ -107,16 +117,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "137ae7b650c7cb00",
-      "related": []
-    },
-    {
-      "id": "5f971d5c24fee5fb",
-      "title": "AI 造成即時數據焦慮，現代領導者的核心能力變成「知道該忽略什麼」",
-      "url": "https://finance.technews.tw/2026/11/29/too-much-ai-data-becomes-decision-making-trap/",
-      "publishedAt": "2026-11-29T01:30:26Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5f971d5c24fee5fb",
       "related": []
     },
     {

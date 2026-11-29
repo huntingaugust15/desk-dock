@@ -1,20 +1,27 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T19:53:50Z",
+  "generatedAt": "2026-11-29T20:49:49Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-11-29T19:53:50Z"
+      "checkedAt": "2026-11-29T20:49:49Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-11-29T19:53:50Z"
+      "checkedAt": "2026-11-29T20:49:49Z"
     }
   ],
   "partial": false,
   "articles": [
+    {
+      "id": "bce335492d705ab7",
+      "title": "Transfer Centre LIVE! Wright wants Arsenal to make signing of significance in January",
+      "url": "https://www.skysports.com/football/live-blog/11670/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "publishedAt": "2026-11-29T20:00:00Z",
+      "source": "Sky Sports"
+    },
     {
       "id": "db59965c303dca2a",
       "title": "“There’s absolutely nothing to it” – Zubimendi dismisses exit talk",
