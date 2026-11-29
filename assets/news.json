@@ -1,24 +1,64 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T16:46:22Z",
-  "contentUpdatedAt": "2026-11-29T16:46:22Z",
+  "generatedAt": "2026-11-29T17:45:00Z",
+  "contentUpdatedAt": "2026-11-29T17:45:00Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-11-29T16:46:22Z",
+      "lastSuccess": "2026-11-29T17:45:00Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-11-29T16:46:22Z",
+      "lastSuccess": "2026-11-29T17:45:00Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "3b14dbffc98e9572",
+      "title": "國際SASE廠商持續布局臺灣，Fortinet在臺自建資料中心正式啟用",
+      "url": "https://www.ithome.com.tw/news/180868",
+      "publishedAt": "2026-11-29T17:11:23Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "3b14dbffc98e9572",
+      "related": []
+    },
+    {
+      "id": "10e958320ecaedce",
+      "title": "零售業者資安亮紅燈，萬家福網購系統、舊版全聯 App 遭駭",
+      "url": "https://infosecu.technews.tw/2026/11/29/uni-prosperity-lifestyle-corp-s-online-shopping-system-suffered-a-cyberattack/",
+      "publishedAt": "2026-11-29T07:29:20Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "10e958320ecaedce",
+      "related": []
+    },
+    {
+      "id": "a9950074f58386d4",
+      "title": "用 ChatGPT 整理混亂思緒的四個實用技巧，把擔憂化為具體行動",
+      "url": "https://technews.tw/2026/11/29/4-chatgpt-prompts-for-keeping-calm-during-stressful-times/",
+      "publishedAt": "2026-11-29T07:00:16Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "a9950074f58386d4",
+      "related": []
+    },
+    {
+      "id": "51f4c14420298d8a",
+      "title": "從 OpenAI 出走到估值 1.5 兆美元，Anthropic 阿莫迪和奧特曼的 AI 對決進入上市戰場",
+      "url": "https://technews.tw/2026/11/29/anthropic-and-openai-face-off/",
+      "publishedAt": "2026-11-29T06:30:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "51f4c14420298d8a",
+      "related": []
+    },
     {
       "id": "48faae5c5a6d1547",
       "title": "美國空軍雲端平台 Cloud One 遭駭，應用程式更新與移轉受阻",
@@ -77,26 +117,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "5f971d5c24fee5fb",
-      "related": []
-    },
-    {
-      "id": "f8508238dab06506",
-      "title": "福寶科技獲緯創、台杉力挺，外骨骼機器人搶進長照 3.0 與全球市場",
-      "url": "https://technews.tw/2026/11/29/gogo-tech-wistron-taiwaniacapital-exoskeleton-robots-long-term-care-3-0-global-markets/",
-      "publishedAt": "2026-11-29T01:00:35Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f8508238dab06506",
-      "related": []
-    },
-    {
-      "id": "1c6df2abd871d6ac",
-      "title": "2.2 萬款未審查大語言模型橫掃五大平台，跨平台轉載後風險警示常消失",
-      "url": "https://infosecu.technews.tw/2026/11/29/concerns-proliferation-uncensored-ai-models/",
-      "publishedAt": "2026-11-29T00:30:01Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "1c6df2abd871d6ac",
       "related": []
     },
     {
@@ -237,16 +257,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "c4a0c0564f8aad27",
-      "related": []
-    },
-    {
-      "id": "627210045f3ab482",
-      "title": "雲端安全聯盟提出AI治理框架整合指引，強調模型安全測試與執行過程可追溯性",
-      "url": "https://www.ithome.com.tw/news/180801",
-      "publishedAt": "2026-11-27T00:11:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "627210045f3ab482",
       "related": []
     }
   ]
