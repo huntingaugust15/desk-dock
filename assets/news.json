@@ -1,24 +1,64 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T23:45:13Z",
-  "contentUpdatedAt": "2026-11-29T22:46:08Z",
+  "generatedAt": "2026-11-30T01:11:24Z",
+  "contentUpdatedAt": "2026-11-30T01:11:24Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-11-29T23:45:13Z",
+      "lastSuccess": "2026-11-30T01:11:24Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-11-29T23:45:13Z",
+      "lastSuccess": "2026-11-30T01:11:24Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "067e6aad45b63fe9",
+      "title": "歐元區職場AI採用率媲美美國，但投資遠遠落後",
+      "url": "https://www.ithome.com.tw/news/180875",
+      "publishedAt": "2026-11-30T01:11:57Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "067e6aad45b63fe9",
+      "related": []
+    },
+    {
+      "id": "ae1e7ba0c6664bbd",
+      "title": "逾2,300個日誌收集器缺乏身分驗證，攻擊者恐藉偽造日誌誤導AI資安調查",
+      "url": "https://www.ithome.com.tw/news/180849",
+      "publishedAt": "2026-11-30T00:11:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "ae1e7ba0c6664bbd",
+      "related": []
+    },
+    {
+      "id": "3e780aa1f232624c",
+      "title": "MITRE評估8類企業IT技術的PQC成熟度，僅2類已正式整合抗量子數位簽章",
+      "url": "https://www.ithome.com.tw/news/180844",
+      "publishedAt": "2026-11-30T00:11:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "3e780aa1f232624c",
+      "related": []
+    },
+    {
+      "id": "42576384aee56f1a",
+      "title": "PyPI新增4種套件來源異常警告，協助辨識Python供應鏈攻擊跡象",
+      "url": "https://www.ithome.com.tw/news/180824",
+      "publishedAt": "2026-11-30T00:11:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "42576384aee56f1a",
+      "related": []
+    },
     {
       "id": "3b14dbffc98e9572",
       "title": "國際SASE廠商持續布局臺灣，Fortinet在臺自建資料中心正式啟用",
@@ -207,46 +247,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "749dcd43e1c052f0",
-      "related": []
-    },
-    {
-      "id": "ff87f3fdc9269628",
-      "title": "日本JAXA網站遭駭，2,000名用戶帳密外洩",
-      "url": "https://www.ithome.com.tw/news/180839",
-      "publishedAt": "2026-11-27T02:11:19Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "ff87f3fdc9269628",
-      "related": []
-    },
-    {
-      "id": "fd8d985ab2153f50",
-      "title": "AI治理從制度走向安全驗證，BSI解析ISO/IEC 27090與42119新進展，強調企業須跨部門管理AI風險",
-      "url": "https://www.ithome.com.tw/news/180834",
-      "publishedAt": "2026-11-27T01:11:11Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "fd8d985ab2153f50",
-      "related": []
-    },
-    {
-      "id": "240ca2aab5747177",
-      "title": "日本摩斯漢堡不到一個月揭露5起資安事件，皆涉及第三方服務",
-      "url": "https://www.ithome.com.tw/news/180862",
-      "publishedAt": "2026-11-27T01:11:02Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "240ca2aab5747177",
-      "related": []
-    },
-    {
-      "id": "c4a0c0564f8aad27",
-      "title": "義大利、瑞士示警AI代理式攻擊，籲24小時內修補對外系統漏洞",
-      "url": "https://www.ithome.com.tw/news/180821",
-      "publishedAt": "2026-11-27T00:11:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "c4a0c0564f8aad27",
       "related": []
     }
   ]
