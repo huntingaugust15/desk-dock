@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T18:03:54Z",
+  "generatedAt": "2026-11-30T19:07:48Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-11-30T18:03:54Z"
+      "checkedAt": "2026-11-30T19:07:48Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-11-30T18:03:54Z"
+      "checkedAt": "2026-11-30T19:07:48Z"
     }
   ],
   "partial": false,
@@ -27,13 +27,6 @@
       "title": "Arsenal latest: Kroenke in London with transfer talks on the agenda",
       "url": "https://www.skysports.com/football/live-blog/11670/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "publishedAt": "2026-11-30T15:37:00Z",
-      "source": "Sky Sports"
-    },
-    {
-      "id": "bce335492d705ab7",
-      "title": "Transfer Centre LIVE! Wright wants Arsenal to make significant January signing",
-      "url": "https://www.skysports.com/football/live-blog/11670/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "publishedAt": "2026-11-29T20:00:00Z",
       "source": "Sky Sports"
     },
     {
