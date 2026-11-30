@@ -1,24 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T01:11:24Z",
-  "contentUpdatedAt": "2026-11-30T01:11:24Z",
+  "generatedAt": "2026-11-30T02:40:21Z",
+  "contentUpdatedAt": "2026-11-30T02:40:21Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-11-30T01:11:24Z",
+      "lastSuccess": "2026-11-30T02:40:21Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-11-30T01:11:24Z",
+      "lastSuccess": "2026-11-30T02:40:21Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "d897bb59500109dc",
+      "title": "美國官員證實空軍雲端平臺Cloud One遭駭，可能危及軍事戰術、人員與後勤資料",
+      "url": "https://www.ithome.com.tw/news/180885",
+      "publishedAt": "2026-11-30T02:11:58Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "d897bb59500109dc",
+      "related": []
+    },
     {
       "id": "067e6aad45b63fe9",
       "title": "歐元區職場AI採用率媲美美國，但投資遠遠落後",
@@ -27,6 +37,26 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "067e6aad45b63fe9",
+      "related": []
+    },
+    {
+      "id": "9977ed02c248c17c",
+      "title": "OpenAI控蘋果竊取其商業機密、阻止硬體供應商與其合作",
+      "url": "https://www.ithome.com.tw/news/180882",
+      "publishedAt": "2026-11-30T01:11:33Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "9977ed02c248c17c",
+      "related": []
+    },
+    {
+      "id": "d9847a5ade34a5ec",
+      "title": "Embo獲1.1億美元種子輪募資，以世界模型打造通用機器人大腦",
+      "url": "https://www.ithome.com.tw/news/180879",
+      "publishedAt": "2026-11-30T01:11:29Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "d9847a5ade34a5ec",
       "related": []
     },
     {
@@ -41,7 +71,7 @@
     },
     {
       "id": "3e780aa1f232624c",
-      "title": "MITRE評估8類企業IT技術的PQC成熟度，僅2類已正式整合抗量子數位簽章",
+      "title": "MITRE評估8類企業IT技術的PQC成熟度，僅兩類已正式整合抗量子數位簽章",
       "url": "https://www.ithome.com.tw/news/180844",
       "publishedAt": "2026-11-30T00:11:00Z",
       "sourceId": "ithome",
@@ -67,6 +97,46 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "3b14dbffc98e9572",
+      "related": []
+    },
+    {
+      "id": "0ead556378e2a304",
+      "title": "Claude 過度謹慎引發爭議，AI 安全防護反成用戶眼中「破壞工作」",
+      "url": "https://infosecu.technews.tw/2026/11/29/anthropic-says-claude-was-not-trained-to-sabotage-work/",
+      "publishedAt": "2026-11-29T10:34:12Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "0ead556378e2a304",
+      "related": []
+    },
+    {
+      "id": "10e958320ecaedce",
+      "title": "零售業者資安亮紅燈，萬家福網購系統、舊版全聯 App 遭駭",
+      "url": "https://infosecu.technews.tw/2026/11/29/uni-prosperity-lifestyle-corp-s-online-shopping-system-suffered-a-cyberattack/",
+      "publishedAt": "2026-11-29T07:29:20Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "10e958320ecaedce",
+      "related": []
+    },
+    {
+      "id": "a9950074f58386d4",
+      "title": "用 ChatGPT 整理混亂思緒的四個實用技巧，把擔憂化為具體行動",
+      "url": "https://technews.tw/2026/11/29/4-chatgpt-prompts-for-keeping-calm-during-stressful-times/",
+      "publishedAt": "2026-11-29T07:00:16Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "a9950074f58386d4",
+      "related": []
+    },
+    {
+      "id": "51f4c14420298d8a",
+      "title": "從 OpenAI 出走到估值 1.5 兆美元，Anthropic 阿莫迪和奧特曼的 AI 對決進入上市戰場",
+      "url": "https://technews.tw/2026/11/29/anthropic-and-openai-face-off/",
+      "publishedAt": "2026-11-29T06:30:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "51f4c14420298d8a",
       "related": []
     },
     {
@@ -117,36 +187,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "137ae7b650c7cb00",
-      "related": []
-    },
-    {
-      "id": "5f971d5c24fee5fb",
-      "title": "AI 造成即時數據焦慮，現代領導者的核心能力變成「知道該忽略什麼」",
-      "url": "https://finance.technews.tw/2026/11/29/too-much-ai-data-becomes-decision-making-trap/",
-      "publishedAt": "2026-11-29T01:30:26Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5f971d5c24fee5fb",
-      "related": []
-    },
-    {
-      "id": "f8508238dab06506",
-      "title": "福寶科技獲緯創、台杉力挺，外骨骼機器人搶進長照 3.0 與全球市場",
-      "url": "https://technews.tw/2026/11/29/gogo-tech-wistron-taiwaniacapital-exoskeleton-robots-long-term-care-3-0-global-markets/",
-      "publishedAt": "2026-11-29T01:00:35Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f8508238dab06506",
-      "related": []
-    },
-    {
-      "id": "1c6df2abd871d6ac",
-      "title": "2.2 萬款未審查大語言模型橫掃五大平台，跨平台轉載後風險警示常消失",
-      "url": "https://infosecu.technews.tw/2026/11/29/concerns-proliferation-uncensored-ai-models/",
-      "publishedAt": "2026-11-29T00:30:01Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "1c6df2abd871d6ac",
       "related": []
     },
     {
@@ -217,36 +257,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "a625a3b3c87888f2",
-      "related": []
-    },
-    {
-      "id": "47bd20cafb12262b",
-      "title": "袋鼠金融平臺遭外部攻擊，部分使用者個資外洩",
-      "url": "https://www.ithome.com.tw/news/180841",
-      "publishedAt": "2026-11-27T02:11:51Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "47bd20cafb12262b",
-      "related": []
-    },
-    {
-      "id": "35dd550070ad15ee",
-      "title": "研究人員揭露已遭利用的Drupal重大漏洞Fail2Install細節",
-      "url": "https://www.ithome.com.tw/news/180838",
-      "publishedAt": "2026-11-27T02:11:42Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "35dd550070ad15ee",
-      "related": []
-    },
-    {
-      "id": "749dcd43e1c052f0",
-      "title": "中國及北韓駭客皆已於武器庫中加入ARTEX",
-      "url": "https://www.ithome.com.tw/news/180835",
-      "publishedAt": "2026-11-27T02:11:31Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "749dcd43e1c052f0",
       "related": []
     }
   ]
