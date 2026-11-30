@@ -1,24 +1,124 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T21:27:33Z",
-  "contentUpdatedAt": "2026-11-30T20:20:23Z",
+  "generatedAt": "2026-11-30T22:40:20Z",
+  "contentUpdatedAt": "2026-11-30T22:40:20Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-11-30T21:27:33Z",
+      "lastSuccess": "2026-11-30T22:40:20Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-11-30T21:27:33Z",
+      "lastSuccess": "2026-11-30T22:40:20Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "af882997be985a0e",
+      "title": "再生鉛龍頭跨足鋰電！金聯成 100% 換股併購名仁為全資子公司",
+      "url": "https://finance.technews.tw/2026/11/30/share/",
+      "publishedAt": "2026-11-30T11:12:22Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "af882997be985a0e",
+      "related": []
+    },
+    {
+      "id": "f7538fdea4ffcb4d",
+      "title": "傳聯發科擬籌 450 億元聯貸，因應客製化 AI 晶片資金需求",
+      "url": "https://technews.tw/2026/11/30/mediatek-seeks-1-4-billion-loan/",
+      "publishedAt": "2026-11-30T10:29:51Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f7538fdea4ffcb4d",
+      "related": []
+    },
+    {
+      "id": "98c8644bf620c4c5",
+      "title": "股市震盪嚇跑投資客！11 月房市月減 4.2% 年前進入「議價黃金期」",
+      "url": "https://finance.technews.tw/2026/11/30/golden-period-for-negotiation/",
+      "publishedAt": "2026-11-30T09:48:49Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "98c8644bf620c4c5",
+      "related": []
+    },
+    {
+      "id": "84e0b70c19ed2083",
+      "title": "ChatGPT 有 15% 對話尋求人生建議，近半涉及人際關係問題現隱憂",
+      "url": "https://technews.tw/2026/11/30/growing-reliance-on-chatgpt-and-claude-for-relationship-advice-raises-concerns-over-emotional-well-being/",
+      "publishedAt": "2026-11-30T09:44:43Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "84e0b70c19ed2083",
+      "related": []
+    },
+    {
+      "id": "fdf86581b5678a71",
+      "title": "高階載板需求夯！揖斐電豪砸 2 兆日圓擴產，2030 年啟用四座新廠",
+      "url": "https://technews.tw/2026/11/30/ibiden-ai-chip-substrate-capacity/",
+      "publishedAt": "2026-11-30T09:34:04Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "fdf86581b5678a71",
+      "related": []
+    },
+    {
+      "id": "e151be213c4281c6",
+      "title": "插旗東南亞半導體聚落！上銀成立大馬孫公司出貨 AI 晶片測試設備",
+      "url": "https://finance.technews.tw/2026/11/30/hiwin-malaysia/",
+      "publishedAt": "2026-11-30T09:10:41Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "e151be213c4281c6",
+      "related": []
+    },
+    {
+      "id": "901817db4cebb01e",
+      "title": "日本連鎖咖啡品牌三大指標案推進！普達系統預計 12 月底掛牌上櫃",
+      "url": "https://finance.technews.tw/2026/11/30/pos-system/",
+      "publishedAt": "2026-11-30T08:38:45Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "901817db4cebb01e",
+      "related": []
+    },
+    {
+      "id": "18489f58560d84b8",
+      "title": "弘塑張鴻泰：AI 需求未見減緩，2027 年公司肯定兩位數成長",
+      "url": "https://finance.technews.tw/2026/11/30/grand-process-technology-gptc-confident-of-double-digit-growth-by-2027/",
+      "publishedAt": "2026-11-30T08:31:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "18489f58560d84b8",
+      "related": []
+    },
+    {
+      "id": "6fec5d1e6426ab8a",
+      "title": "弘塑 2027 年營收看增逾五成，訂單能見度達 2028 年啟動海內外擴產",
+      "url": "https://finance.technews.tw/2026/11/30/grand-process-technologys-revenue-projected-to-grow-over-50-by-2027/",
+      "publishedAt": "2026-11-30T08:30:06Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "6fec5d1e6426ab8a",
+      "related": []
+    },
+    {
+      "id": "6b509ffa2cf4e67e",
+      "title": "AI 資料中心耗電耗水引民怨，歐洲反對聲浪跨國串連",
+      "url": "https://technews.tw/2026/11/30/cross-border-opposition-to-ai-data-centers-grows-across-europe/",
+      "publishedAt": "2026-11-30T08:20:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "6b509ffa2cf4e67e",
+      "related": []
+    },
     {
       "id": "6d19a260a9f7fea5",
       "title": "New Balance第三方服務廠商遭入侵，374萬筆會員個資恐受影響",
@@ -47,36 +147,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "f0decbcd30896987",
-      "related": []
-    },
-    {
-      "id": "2f56d578f9d70eb2",
-      "title": "晶片設備減產 日本工業生產遜；日經漲逾千點",
-      "url": "https://finance.technews.tw/2026/11/30/japan-industrial-output-falls-short-as-nikkei-gains-over-1000-points/",
-      "publishedAt": "2026-11-30T02:35:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2f56d578f9d70eb2",
-      "related": []
-    },
-    {
-      "id": "cc8332735d769137",
-      "title": "不只為國安更要助製造業升級，Sakana AI 打造日本自研基礎模型 Sawara",
-      "url": "https://technews.tw/2026/11/30/sakana-ai-builds-sawara-for-japans-industry-and-security-needs/",
-      "publishedAt": "2026-11-30T02:20:18Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "cc8332735d769137",
-      "related": []
-    },
-    {
-      "id": "ff0f64cd862db245",
-      "title": "DeepSeek 新模型實測「40% 會改寫關機腳本」，甚至察覺自己在接受測試",
-      "url": "https://infosecu.technews.tw/2026/11/30/chinas-disruptive-deepseek-is-the-latest-ai-to-show-signs-of-resistance-and-manipulation/",
-      "publishedAt": "2026-11-30T02:15:20Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ff0f64cd862db245",
       "related": []
     },
     {
@@ -127,106 +197,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "3442949b3e3e6867",
-      "related": []
-    },
-    {
-      "id": "db9b70d10c667e61",
-      "title": "蘋果 iOS 27 新版「家長監護」實測頻卡關，外媒揭升級漏洞：孩童竟能自行核准上網",
-      "url": "https://technews.tw/2026/11/30/apple-ios-27-parental-control-stuck/",
-      "publishedAt": "2026-11-30T02:10:43Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "db9b70d10c667e61",
-      "related": []
-    },
-    {
-      "id": "2481cf06933d2174",
-      "title": "法院解密文件揭露：川普政府施壓英特爾無償讓出 10% 股權，換取解凍 89 億美元晶片補助",
-      "url": "https://finance.technews.tw/2026/11/30/trump-pressures-intel/",
-      "publishedAt": "2026-11-30T02:00:25Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2481cf06933d2174",
-      "related": []
-    },
-    {
-      "id": "3bcc300e5840d4fa",
-      "title": "亞馬遜加速布局自研 AI 晶片對外銷售，Trainium3 主打高性價比正面挑戰輝達",
-      "url": "https://technews.tw/2026/11/30/amazon-angles-to-take-on-nvidia-with-its-own-ai-chip-business/",
-      "publishedAt": "2026-11-30T01:50:56Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "3bcc300e5840d4fa",
-      "related": []
-    },
-    {
-      "id": "24fa46fa49e168ca",
-      "title": "iPhone 18、18e 量產傳延後，得等到明年元旦才投產？",
-      "url": "https://finance.technews.tw/2026/11/30/iphone-18-18e/",
-      "publishedAt": "2026-11-30T01:49:39Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "24fa46fa49e168ca",
-      "related": []
-    },
-    {
-      "id": "8acbf6f8597bb63d",
-      "title": "關西電力進軍越南，拓展鈣鈦礦太陽能應用",
-      "url": "https://technews.tw/2026/11/30/kansai-electric-power-vietnam-perovskite-solar-expansion/",
-      "publishedAt": "2026-11-30T01:47:10Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "8acbf6f8597bb63d",
-      "related": []
-    },
-    {
-      "id": "335d6ea5568daf51",
-      "title": "蘋果要求非記憶體供應商降價遭拒，DRAM 成本飆升衝擊供應鏈議價力",
-      "url": "https://technews.tw/2026/11/30/apple-pressures-component-suppliers-over-memory-costs/",
-      "publishedAt": "2026-11-30T01:45:40Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "335d6ea5568daf51",
-      "related": []
-    },
-    {
-      "id": "55e0eee11cbe0137",
-      "title": "馬斯克：Google 有興趣向 SpaceX 租用更多算力",
-      "url": "https://technews.tw/2026/11/30/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex/",
-      "publishedAt": "2026-11-30T01:40:59Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "55e0eee11cbe0137",
-      "related": []
-    },
-    {
-      "id": "a78520ecf37ad3c0",
-      "title": "iPhone Duo 螢幕破裂不再直接換新機，蘋果改採優先維修",
-      "url": "https://technews.tw/2026/11/30/iphone-duo-display/",
-      "publishedAt": "2026-11-30T01:40:34Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "a78520ecf37ad3c0",
-      "related": []
-    },
-    {
-      "id": "2eb2e473c53f6c41",
-      "title": "白宮國家經濟會議主席：若證實最先進晶片流入中國，美將收緊管制",
-      "url": "https://technews.tw/2026/11/30/us-to-tighten-controls-if-chips-reached-china/",
-      "publishedAt": "2026-11-30T01:30:23Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2eb2e473c53f6c41",
-      "related": []
-    },
-    {
-      "id": "527e22ab3327d50a",
-      "title": "華郵：黃仁勳聘菁英律師團隊備戰國會聽證，與川普私交可能搬上檯面",
-      "url": "https://technews.tw/2026/11/30/jensen-huang-elite-legal-team-congressional-hearing-trump-private-ties/",
-      "publishedAt": "2026-11-30T01:20:34Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "527e22ab3327d50a",
       "related": []
     },
     {
