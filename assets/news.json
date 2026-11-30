@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T09:06:35Z",
-  "contentUpdatedAt": "2026-11-30T09:06:35Z",
+  "generatedAt": "2026-11-30T10:26:30Z",
+  "contentUpdatedAt": "2026-11-30T10:26:30Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-11-30T09:06:35Z",
+      "lastSuccess": "2026-11-30T10:26:30Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-11-30T09:06:35Z",
+      "lastSuccess": "2026-11-30T10:26:30Z",
       "ok": true
     }
   ],
@@ -161,7 +161,7 @@
     },
     {
       "id": "f0decbcd30896987",
-      "title": "Linux挖礦惡意軟體SANSAR可將GPU使用率偽裝為0%，藉此隱藏挖礦活動",
+      "title": "Linux挖礦惡意軟體套件SANSAR可將GPU使用率偽裝為0%，藉此隱藏挖礦活動",
       "url": "https://www.ithome.com.tw/news/180890",
       "publishedAt": "2026-11-30T04:11:14Z",
       "sourceId": "ithome",
@@ -211,7 +211,7 @@
     },
     {
       "id": "bc04fca1e2e7b252",
-      "title": "微軟提醒Windows Server 2016將於兩個月後終止支援，最後安全更新為2027年1月",
+      "title": "微軟提醒Windows Server 2016將終止支援，最後安全更新為2027年1月",
       "url": "https://www.ithome.com.tw/news/180888",
       "publishedAt": "2026-11-30T02:11:10Z",
       "sourceId": "ithome",
@@ -291,7 +291,7 @@
     },
     {
       "id": "b68eca2528a05c89",
-      "title": "Linux核心NFS伺服器爆出12年漏洞NFS2Root，未經驗證可遠端取得Root權限",
+      "title": "研究人員揭露重大漏洞NFS2Root，近12年Linux版本皆受影響",
       "url": "https://www.ithome.com.tw/news/180900",
       "publishedAt": "2026-11-29T20:11:25Z",
       "sourceId": "ithome",
