@@ -1,144 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T10:26:30Z",
-  "contentUpdatedAt": "2026-11-30T10:26:30Z",
+  "generatedAt": "2026-11-30T11:39:15Z",
+  "contentUpdatedAt": "2026-11-30T11:39:15Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-11-30T10:26:30Z",
+      "lastSuccess": "2026-11-30T11:39:15Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-11-30T10:26:30Z",
+      "lastSuccess": "2026-11-30T11:39:15Z",
       "ok": true
     }
   ],
   "articles": [
-    {
-      "id": "c6c79ae66b18afaa",
-      "title": "不只核二、核三，公投過關後台灣還有多少核電籌碼？",
-      "url": "https://technews.tw/2026/11/30/beyond-npp-2-3-taiwan-nuclear-power-options-after-referendum/",
-      "publishedAt": "2026-11-30T06:42:47Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c6c79ae66b18afaa",
-      "related": []
-    },
-    {
-      "id": "03a8eb1c403f1f51",
-      "title": "AI 資料中心祭高薪搶工班 美營建業缺工加劇",
-      "url": "https://finance.technews.tw/2026/11/30/ai-dc-drive-hiring-worsening-us-construction-labor-shortages/",
-      "publishedAt": "2026-11-30T06:30:37Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "03a8eb1c403f1f51",
-      "related": []
-    },
-    {
-      "id": "b20a677cffcee313",
-      "title": "帳號遭誤判停權？Google 將擴大簡訊驗證機制",
-      "url": "https://infosecu.technews.tw/2026/11/30/google-account-sms-verification/",
-      "publishedAt": "2026-11-30T06:26:11Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b20a677cffcee313",
-      "related": []
-    },
-    {
-      "id": "aec0957ce5dd428f",
-      "title": "消費訂單減、AI 缺口擴大，1Q27 MLCC 合約價漲勢延續",
-      "url": "https://technews.tw/2026/11/30/mlcc-contract-price-hikes-1q27-consumer-order-decline-ai-shortage/",
-      "publishedAt": "2026-11-30T06:20:45Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "aec0957ce5dd428f",
-      "related": []
-    },
-    {
-      "id": "4e5ab385cdb9fff4",
-      "title": "傳三星明年 CES 首秀人型機器人！「手指控制」成最大技術難題",
-      "url": "https://technews.tw/2026/11/30/samsung-first-humanoid-robot/",
-      "publishedAt": "2026-11-30T06:04:28Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "4e5ab385cdb9fff4",
-      "related": []
-    },
-    {
-      "id": "8dcbfa233c658e9d",
-      "title": "「AI 破解 RSA」傳聞未獲證實，21 名密碼學家成立審查小組因應",
-      "url": "https://infosecu.technews.tw/2026/11/30/21-cryptographers-review-new-advances-in-cryptanalysis/",
-      "publishedAt": "2026-11-30T06:01:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "8dcbfa233c658e9d",
-      "related": []
-    },
-    {
-      "id": "f32c15e2e1b13d43",
-      "title": "10 月製造業景氣燈號續亮黃紅燈，AI 投資回報疑慮牽動後市",
-      "url": "https://finance.technews.tw/2026/11/30/october-manufacturing-sector-business-climate-signal/",
-      "publishedAt": "2026-11-30T05:50:39Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f32c15e2e1b13d43",
-      "related": []
-    },
-    {
-      "id": "b6077d83c8df5496",
-      "title": "搶進 AI 高速訂單直達明年第二季！智賦科技預計 12/1 正式登錄興櫃",
-      "url": "https://finance.technews.tw/2026/11/30/pcie-gen6/",
-      "publishedAt": "2026-11-30T05:32:24Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b6077d83c8df5496",
-      "related": []
-    },
-    {
-      "id": "9bc3876854e4d0a6",
-      "title": "台積短期勝出？AI 金童：標普 500 逾 8 成恐一文不值",
-      "url": "https://finance.technews.tw/2026/11/30/tsmc-short-term-win-ai-guru-80-sp500-worthless/",
-      "publishedAt": "2026-11-30T05:30:45Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "9bc3876854e4d0a6",
-      "related": []
-    },
-    {
-      "id": "89b7d9811b77657b",
-      "title": "核電池搶進海底市場，Zeno Power 拚 2027 年實際部署",
-      "url": "https://technews.tw/2026/11/30/nuclear-batteries-subsea-market-zeno-power-2027-deployment/",
-      "publishedAt": "2026-11-30T05:27:40Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "89b7d9811b77657b",
-      "related": []
-    },
-    {
-      "id": "ae926f549b43c860",
-      "title": "Gemini 4 進化關鍵揭祕：靠 RSI 加速，Google DeepMind 團隊實力堅強",
-      "url": "https://technews.tw/2026/11/30/google-deepmind-svp-credits-rsi-advances-for-recent-ai-breakthroughs/",
-      "publishedAt": "2026-11-30T04:59:24Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ae926f549b43c860",
-      "related": []
-    },
-    {
-      "id": "75909109b2a8af7d",
-      "title": "美電網建設進度告急 高盛：AI 競爭力恐受衝擊",
-      "url": "https://technews.tw/2026/11/30/us-power-grid-expansion-faces-delays/",
-      "publishedAt": "2026-11-30T04:20:29Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "75909109b2a8af7d",
-      "related": []
-    },
     {
       "id": "6d19a260a9f7fea5",
       "title": "New Balance第三方服務廠商遭入侵，374萬筆會員個資恐受影響",
@@ -167,16 +47,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "f0decbcd30896987",
-      "related": []
-    },
-    {
-      "id": "bcb5fa2aab5ae6db",
-      "title": "AI 金童重倉鎧俠、估與三星皆有財力買回 75% 股份",
-      "url": "https://finance.technews.tw/2026/11/30/leopold-aschenbrenner-remains-bullish-on-the-memory-industry/",
-      "publishedAt": "2026-11-30T04:10:45Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "bcb5fa2aab5ae6db",
       "related": []
     },
     {
@@ -290,13 +160,103 @@
       "related": []
     },
     {
-      "id": "b68eca2528a05c89",
-      "title": "研究人員揭露重大漏洞NFS2Root，近12年Linux版本皆受影響",
-      "url": "https://www.ithome.com.tw/news/180900",
-      "publishedAt": "2026-11-29T20:11:25Z",
+      "id": "3f0b607f8f4c1685",
+      "title": "英國金融監理沙盒試驗AI代理直接付款，銀行負責控管支出上限",
+      "url": "https://www.ithome.com.tw/news/180901",
+      "publishedAt": "2026-11-29T23:11:36Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "b68eca2528a05c89",
+      "clusterId": "3f0b607f8f4c1685",
+      "related": []
+    },
+    {
+      "id": "0ead556378e2a304",
+      "title": "Claude 過度謹慎引發爭議，AI 安全防護反成用戶眼中「破壞工作」",
+      "url": "https://infosecu.technews.tw/2026/11/29/anthropic-says-claude-was-not-trained-to-sabotage-work/",
+      "publishedAt": "2026-11-29T10:34:12Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "0ead556378e2a304",
+      "related": []
+    },
+    {
+      "id": "10e958320ecaedce",
+      "title": "零售業者資安亮紅燈，萬家福網購系統、舊版全聯 App 遭駭",
+      "url": "https://infosecu.technews.tw/2026/11/29/uni-prosperity-lifestyle-corp-s-online-shopping-system-suffered-a-cyberattack/",
+      "publishedAt": "2026-11-29T07:29:20Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "10e958320ecaedce",
+      "related": []
+    },
+    {
+      "id": "a9950074f58386d4",
+      "title": "用 ChatGPT 整理混亂思緒的四個實用技巧，把擔憂化為具體行動",
+      "url": "https://technews.tw/2026/11/29/4-chatgpt-prompts-for-keeping-calm-during-stressful-times/",
+      "publishedAt": "2026-11-29T07:00:16Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "a9950074f58386d4",
+      "related": []
+    },
+    {
+      "id": "51f4c14420298d8a",
+      "title": "從 OpenAI 出走到估值 1.5 兆美元，Anthropic 阿莫迪和奧特曼的 AI 對決進入上市戰場",
+      "url": "https://technews.tw/2026/11/29/anthropic-and-openai-face-off/",
+      "publishedAt": "2026-11-29T06:30:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "51f4c14420298d8a",
+      "related": []
+    },
+    {
+      "id": "48faae5c5a6d1547",
+      "title": "美國空軍雲端平台 Cloud One 遭駭，應用程式更新與移轉受阻",
+      "url": "https://infosecu.technews.tw/2026/11/29/usafs-cloud-one-got-hacked/",
+      "publishedAt": "2026-11-29T06:00:44Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "48faae5c5a6d1547",
+      "related": []
+    },
+    {
+      "id": "36e3078a47ae90ed",
+      "title": "OpenAI 反告蘋果，指控竊取商業機密、威脅製造商",
+      "url": "https://technews.tw/2026/11/29/openai-hits-back-at-apple-with-trade-secret-theft-countersuit/",
+      "publishedAt": "2026-11-29T03:34:03Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "36e3078a47ae90ed",
+      "related": []
+    },
+    {
+      "id": "fb711de2f8b81e13",
+      "title": "穿戴式超音波貼片能助眠？受試者提早 43 分鐘進入快速動眼期",
+      "url": "https://technews.tw/2026/11/29/new-wearable-ultrasound-patch-boosts-rem-sleep-without-drugs-or-surgery/",
+      "publishedAt": "2026-11-29T03:30:22Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "fb711de2f8b81e13",
+      "related": []
+    },
+    {
+      "id": "7f1db4850a4576a7",
+      "title": "教 AI 學會「讀空氣」值 1 億美元！ElevenLabs 收購 Kotoba，揭開日語語音模型的超高技術門檻",
+      "url": "https://finance.technews.tw/2026/11/29/elevenlabs-acquires-japanese-ai-voice-startup-kotoba/",
+      "publishedAt": "2026-11-29T03:00:59Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "7f1db4850a4576a7",
+      "related": []
+    },
+    {
+      "id": "137ae7b650c7cb00",
+      "title": "研究：AI 訪談分析能抓大方向，卻易「併錯概念」忽略脈絡差異",
+      "url": "https://technews.tw/2026/11/29/ai-contextual-understanding-insufficient/",
+      "publishedAt": "2026-11-29T02:30:22Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "137ae7b650c7cb00",
       "related": []
     }
   ]
