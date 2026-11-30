@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T05:48:20Z",
-  "contentUpdatedAt": "2026-11-30T05:48:20Z",
+  "generatedAt": "2026-11-30T07:34:12Z",
+  "contentUpdatedAt": "2026-11-30T07:34:12Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-11-30T05:48:20Z",
+      "lastSuccess": "2026-11-30T07:34:12Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-11-30T05:48:20Z",
+      "lastSuccess": "2026-11-30T07:34:12Z",
       "ok": true
     }
   ],
@@ -27,6 +27,16 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "6d19a260a9f7fea5",
+      "related": []
+    },
+    {
+      "id": "4c160734b3a3baa4",
+      "title": "美國CISA警告GeoServer與Drupal漏洞遭到積極利用",
+      "url": "https://www.ithome.com.tw/news/180891",
+      "publishedAt": "2026-11-30T04:11:34Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "4c160734b3a3baa4",
       "related": []
     },
     {
@@ -150,33 +160,13 @@
       "related": []
     },
     {
-      "id": "c324aa830e09f02e",
-      "title": "Mandiant示警ASP.NET防CSRF函式庫重大漏洞遭利用，駭客可未經驗證遠端執行程式碼",
-      "url": "https://www.ithome.com.tw/news/180893",
-      "publishedAt": "2026-11-29T17:11:43Z",
+      "id": "1da433d5fa5ea5cc",
+      "title": "醫療AI如何融入日常照護？美國政府擬將AI主導的照護模式納入給付制度",
+      "url": "https://www.ithome.com.tw/news/180896",
+      "publishedAt": "2026-11-29T18:11:59Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "c324aa830e09f02e",
-      "related": []
-    },
-    {
-      "id": "3b14dbffc98e9572",
-      "title": "國際SASE廠商持續布局臺灣，Fortinet在臺自建資料中心正式啟用",
-      "url": "https://www.ithome.com.tw/news/180868",
-      "publishedAt": "2026-11-29T17:11:23Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "3b14dbffc98e9572",
-      "related": []
-    },
-    {
-      "id": "0ead556378e2a304",
-      "title": "Claude 過度謹慎引發爭議，AI 安全防護反成用戶眼中「破壞工作」",
-      "url": "https://infosecu.technews.tw/2026/11/29/anthropic-says-claude-was-not-trained-to-sabotage-work/",
-      "publishedAt": "2026-11-29T10:34:12Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "0ead556378e2a304",
+      "clusterId": "1da433d5fa5ea5cc",
       "related": []
     },
     {
@@ -257,6 +247,16 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "137ae7b650c7cb00",
+      "related": []
+    },
+    {
+      "id": "5f971d5c24fee5fb",
+      "title": "AI 造成即時數據焦慮，現代領導者的核心能力變成「知道該忽略什麼」",
+      "url": "https://finance.technews.tw/2026/11/29/too-much-ai-data-becomes-decision-making-trap/",
+      "publishedAt": "2026-11-29T01:30:26Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5f971d5c24fee5fb",
       "related": []
     }
   ]
