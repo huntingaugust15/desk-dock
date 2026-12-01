@@ -1,20 +1,27 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T15:45:02Z",
+  "generatedAt": "2026-12-01T17:56:03Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-01T15:45:02Z"
+      "checkedAt": "2026-12-01T17:56:03Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-01T15:45:02Z"
+      "checkedAt": "2026-12-01T17:56:03Z"
     }
   ],
   "partial": false,
   "articles": [
+    {
+      "id": "98edae4742ce0cec",
+      "title": "Arteta says Kroenke talks bring ‘a lot of clarity’ ahead of January",
+      "url": "https://arseblog.news/2026/12/arteta-says-kroenke-talks-bring-a-lot-of-clarity-ahead-of-january/",
+      "publishedAt": "2026-12-01T17:42:34Z",
+      "source": "Arseblog"
+    },
     {
       "id": "af048dbeb635270c",
       "title": "'He is perfect for them!' - Is Nusa the 'X factor' signing that Arsenal need?",
