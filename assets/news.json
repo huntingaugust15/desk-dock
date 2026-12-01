@@ -1,124 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T11:19:41Z",
-  "contentUpdatedAt": "2026-12-01T11:19:41Z",
+  "generatedAt": "2026-12-01T13:33:19Z",
+  "contentUpdatedAt": "2026-12-01T13:33:19Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-01T11:19:41Z",
+      "lastSuccess": "2026-12-01T13:33:19Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-01T11:19:41Z",
+      "lastSuccess": "2026-12-01T13:33:19Z",
       "ok": true
     }
   ],
   "articles": [
-    {
-      "id": "e749d1aa95485070",
-      "title": "麗升併日商 Restar 維特克 8 成股權！進補 50.3MW 拚 2027 年全台前十大",
-      "url": "https://finance.technews.tw/2026/12/01/restar/",
-      "publishedAt": "2026-12-01T08:34:11Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "e749d1aa95485070",
-      "related": []
-    },
-    {
-      "id": "e8787653e1fa0fd6",
-      "title": "川普 4 日將赴亞利桑那州出席台積電新廠動土典禮，傳黃仁勳與馬斯克將再度同台",
-      "url": "https://technews.tw/2026/12/01/trump-to-attend-tsmc-new-plant-groundbreaking-ceremony-in-arizona-on-the-4th/",
-      "publishedAt": "2026-12-01T08:15:30Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "e8787653e1fa0fd6",
-      "related": []
-    },
-    {
-      "id": "8aaf01ddfb6c9c6a",
-      "title": "AI 電力引爆大電流連接器剛需！貝爾威勒 12/3 以底價 409.23 元啟動競拍",
-      "url": "https://finance.technews.tw/2026/12/01/high-current-connectors/",
-      "publishedAt": "2026-12-01T08:02:44Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "8aaf01ddfb6c9c6a",
-      "related": []
-    },
-    {
-      "id": "e38d9be26fbfce66",
-      "title": "英國新雲端業者 Nscale 與騰訊、字節跳動算力租約，面臨美國晶片新規審查",
-      "url": "https://finance.technews.tw/2026/12/01/nscales-chinese-ai-deals-face-scrutiny-amid-new-us-chip-controls/",
-      "publishedAt": "2026-12-01T08:00:17Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "e38d9be26fbfce66",
-      "related": []
-    },
-    {
-      "id": "388936949be6dea8",
-      "title": "2027 年躉購費率搶先看：浮動式離岸風電入列，哪些海域有機會？",
-      "url": "https://technews.tw/2026/12/01/2027-fit-rates-floating-offshore-wind-sea-areas-potential/",
-      "publishedAt": "2026-12-01T07:54:38Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "388936949be6dea8",
-      "related": []
-    },
-    {
-      "id": "f7c62f6c8412ea8b",
-      "title": "台積電副總經理章勳明：富士電子材料新竹新廠縮短與台積電構想到實現距離",
-      "url": "https://technews.tw/2026/12/01/fuji-electronic-materials-new-hsinchu-plant-bridges-the-gap-between-concept-and-realization-for-tsmc/",
-      "publishedAt": "2026-12-01T07:50:23Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f7c62f6c8412ea8b",
-      "related": []
-    },
-    {
-      "id": "518495664c326635",
-      "title": "微軟 AI 執行長轟 Anthropic「保護 Claude 感受」非常危險：恐釀 AI 失控風險",
-      "url": "https://technews.tw/2026/12/01/microsoft-ai-ceo-blasts-anthropic/",
-      "publishedAt": "2026-12-01T07:50:11Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "518495664c326635",
-      "related": []
-    },
-    {
-      "id": "4f408769eec9139d",
-      "title": "三星重工攜手開發商造「浮動資料中心」，選址德州內陸河流避颶風",
-      "url": "https://technews.tw/2026/12/01/samsung-heavy-aims-for-worlds-first-large-floating-data-center/",
-      "publishedAt": "2026-12-01T07:40:28Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "4f408769eec9139d",
-      "related": []
-    },
-    {
-      "id": "5d8149318c5b213f",
-      "title": "輝達：推理模型加速自駕與機器人演進，工廠將見大量人型機器人",
-      "url": "https://technews.tw/2026/12/01/nvidia-inference-models-accelerate-autonomous-driving-robot-evolution-factories-will-see-mass-humanoid-robots/",
-      "publishedAt": "2026-12-01T07:20:44Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5d8149318c5b213f",
-      "related": []
-    },
-    {
-      "id": "8db56455982d2b44",
-      "title": "AI 商機熱 韓 11 月出口翻倍、全年首度破兆美元",
-      "url": "https://finance.technews.tw/2026/12/01/ai-boom-south-korea-november-exports-double-full-year-1-trillion/",
-      "publishedAt": "2026-12-01T07:10:25Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "8db56455982d2b44",
-      "related": []
-    },
     {
       "id": "7ff82fd182656864",
       "title": "新紡委外電商平臺發生資安事件，部分會員個資及交易記錄遭異常存取",
@@ -220,6 +120,16 @@
       "related": []
     },
     {
+      "id": "6fc94f3a16cc0ae3",
+      "title": "Anthropic揭露後量子密碼學潛在弱點，專家籲加速標準多元化",
+      "url": "https://www.ithome.com.tw/news/180936",
+      "publishedAt": "2026-12-01T00:12:22Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "6fc94f3a16cc0ae3",
+      "related": []
+    },
+    {
       "id": "296e9a9db7dd207e",
       "title": "21名國際密碼學專家成立獨立審查小組CIRG，協助因應密碼學機制遭破解的風險",
       "url": "https://www.ithome.com.tw/news/180897",
@@ -250,23 +160,113 @@
       "related": []
     },
     {
-      "id": "aac99466e777a7d6",
-      "title": "奈及利亞耗時9月打造國家級永續申報平臺，整合企業揭露及推動監管數位化",
-      "url": "https://www.ithome.com.tw/news/180933",
-      "publishedAt": "2026-11-30T22:12:18Z",
+      "id": "c743c2d4d7ba9e56",
+      "title": "60場機關資安稽核揭露四大面向六大缺失，物聯網安全設定問題最普遍",
+      "url": "https://www.ithome.com.tw/news/180935",
+      "publishedAt": "2026-11-30T23:12:09Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "aac99466e777a7d6",
+      "clusterId": "c743c2d4d7ba9e56",
       "related": []
     },
     {
-      "id": "2f4123b9e235fb9a",
-      "title": "IBM開源三款Granite文件處理模型，免OCR直接讀取頁面支援視覺檢索",
-      "url": "https://www.ithome.com.tw/news/180931",
-      "publishedAt": "2026-11-30T22:12:07Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "2f4123b9e235fb9a",
+      "id": "af882997be985a0e",
+      "title": "再生鉛龍頭跨足鋰電！金聯成 100% 換股併購名仁為全資子公司",
+      "url": "https://finance.technews.tw/2026/11/30/share/",
+      "publishedAt": "2026-11-30T11:12:22Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "af882997be985a0e",
+      "related": []
+    },
+    {
+      "id": "f7538fdea4ffcb4d",
+      "title": "傳聯發科擬籌 450 億元聯貸，因應客製化 AI 晶片資金需求",
+      "url": "https://technews.tw/2026/11/30/mediatek-seeks-1-4-billion-loan/",
+      "publishedAt": "2026-11-30T10:29:51Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f7538fdea4ffcb4d",
+      "related": []
+    },
+    {
+      "id": "98c8644bf620c4c5",
+      "title": "股市震盪嚇跑投資客！11 月房市月減 4.2% 年前進入「議價黃金期」",
+      "url": "https://finance.technews.tw/2026/11/30/golden-period-for-negotiation/",
+      "publishedAt": "2026-11-30T09:48:49Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "98c8644bf620c4c5",
+      "related": []
+    },
+    {
+      "id": "84e0b70c19ed2083",
+      "title": "ChatGPT 有 15% 對話尋求人生建議，近半涉及人際關係問題現隱憂",
+      "url": "https://technews.tw/2026/11/30/growing-reliance-on-chatgpt-and-claude-for-relationship-advice-raises-concerns-over-emotional-well-being/",
+      "publishedAt": "2026-11-30T09:44:43Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "84e0b70c19ed2083",
+      "related": []
+    },
+    {
+      "id": "fdf86581b5678a71",
+      "title": "高階載板需求夯！揖斐電豪砸 2 兆日圓擴產，2030 年啟用四座新廠",
+      "url": "https://technews.tw/2026/11/30/ibiden-ai-chip-substrate-capacity/",
+      "publishedAt": "2026-11-30T09:34:04Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "fdf86581b5678a71",
+      "related": []
+    },
+    {
+      "id": "e151be213c4281c6",
+      "title": "插旗東南亞半導體聚落！上銀成立大馬孫公司出貨 AI 晶片測試設備",
+      "url": "https://finance.technews.tw/2026/11/30/hiwin-malaysia/",
+      "publishedAt": "2026-11-30T09:10:41Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "e151be213c4281c6",
+      "related": []
+    },
+    {
+      "id": "901817db4cebb01e",
+      "title": "日本連鎖咖啡品牌三大指標案推進！普達系統預計 12 月底掛牌上櫃",
+      "url": "https://finance.technews.tw/2026/11/30/pos-system/",
+      "publishedAt": "2026-11-30T08:38:45Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "901817db4cebb01e",
+      "related": []
+    },
+    {
+      "id": "18489f58560d84b8",
+      "title": "弘塑張鴻泰：AI 需求未見減緩，2027 年公司肯定兩位數成長",
+      "url": "https://finance.technews.tw/2026/11/30/grand-process-technology-gptc-confident-of-double-digit-growth-by-2027/",
+      "publishedAt": "2026-11-30T08:31:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "18489f58560d84b8",
+      "related": []
+    },
+    {
+      "id": "6fec5d1e6426ab8a",
+      "title": "弘塑 2027 年營收看增逾五成，訂單能見度達 2028 年啟動海內外擴產",
+      "url": "https://finance.technews.tw/2026/11/30/grand-process-technologys-revenue-projected-to-grow-over-50-by-2027/",
+      "publishedAt": "2026-11-30T08:30:06Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "6fec5d1e6426ab8a",
+      "related": []
+    },
+    {
+      "id": "6b509ffa2cf4e67e",
+      "title": "AI 資料中心耗電耗水引民怨，歐洲反對聲浪跨國串連",
+      "url": "https://technews.tw/2026/11/30/cross-border-opposition-to-ai-data-centers-grows-across-europe/",
+      "publishedAt": "2026-11-30T08:20:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "6b509ffa2cf4e67e",
       "related": []
     }
   ]
