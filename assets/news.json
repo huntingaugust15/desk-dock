@@ -1,24 +1,64 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T03:57:05Z",
-  "contentUpdatedAt": "2026-12-01T03:57:05Z",
+  "generatedAt": "2026-12-01T06:14:08Z",
+  "contentUpdatedAt": "2026-12-01T06:14:08Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-01T03:57:05Z",
+      "lastSuccess": "2026-12-01T06:14:08Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-01T03:57:05Z",
+      "lastSuccess": "2026-12-01T06:14:08Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "7ff82fd182656864",
+      "title": "新紡委外電商平臺發生資安事件，部分會員個資及交易記錄遭異常存取",
+      "url": "https://www.ithome.com.tw/news/180916",
+      "publishedAt": "2026-12-01T04:12:46Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "7ff82fd182656864",
+      "related": []
+    },
+    {
+      "id": "6a866664a9540ad2",
+      "title": "雲端服務平臺pCloud密碼管理器遭網路攻擊，部分使用者電子郵件地址外洩並出現異常登入",
+      "url": "https://www.ithome.com.tw/news/180914",
+      "publishedAt": "2026-12-01T04:12:44Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "6a866664a9540ad2",
+      "related": []
+    },
+    {
+      "id": "0aba2ef11a551987",
+      "title": "新光人壽電子保單下載系統遭未經授權存取",
+      "url": "https://www.ithome.com.tw/news/180917",
+      "publishedAt": "2026-12-01T04:12:19Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "0aba2ef11a551987",
+      "related": []
+    },
+    {
+      "id": "d116a4cf53240823",
+      "title": "OpenAI與Anthropic再度呼籲放慢AI發展速度，避免超級智慧失控",
+      "url": "https://www.ithome.com.tw/news/180915",
+      "publishedAt": "2026-12-01T04:12:01Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "d116a4cf53240823",
+      "related": []
+    },
     {
       "id": "23c4589232f7c4bc",
       "title": "迪卡儂外部服務商遭入侵，逾13.7萬筆客戶電子郵件地址外洩",
@@ -27,6 +67,16 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "23c4589232f7c4bc",
+      "related": []
+    },
+    {
+      "id": "2d6c935e1ddac72e",
+      "title": "葡眾企業流程管理系統遭網路攻擊，部分會員資料遭未經授權存取",
+      "url": "https://www.ithome.com.tw/news/180913",
+      "publishedAt": "2026-12-01T03:12:35Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "2d6c935e1ddac72e",
       "related": []
     },
     {
@@ -90,6 +140,136 @@
       "related": []
     },
     {
+      "id": "728114dec9dc4186",
+      "title": "加拿大網域註冊商easyDNS遭駭，客戶個資與AWS存取金鑰外洩",
+      "url": "https://www.ithome.com.tw/news/180919",
+      "publishedAt": "2026-11-30T17:12:31Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "728114dec9dc4186",
+      "related": []
+    },
+    {
+      "id": "c6c79ae66b18afaa",
+      "title": "不只核二、核三，公投過關後台灣還有多少核電籌碼？",
+      "url": "https://technews.tw/2026/11/30/beyond-npp-2-3-taiwan-nuclear-power-options-after-referendum/",
+      "publishedAt": "2026-11-30T06:42:47Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "c6c79ae66b18afaa",
+      "related": []
+    },
+    {
+      "id": "03a8eb1c403f1f51",
+      "title": "AI 資料中心祭高薪搶工班 美營建業缺工加劇",
+      "url": "https://finance.technews.tw/2026/11/30/ai-dc-drive-hiring-worsening-us-construction-labor-shortages/",
+      "publishedAt": "2026-11-30T06:30:37Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "03a8eb1c403f1f51",
+      "related": []
+    },
+    {
+      "id": "b20a677cffcee313",
+      "title": "帳號遭誤判停權？Google 將擴大簡訊驗證機制",
+      "url": "https://infosecu.technews.tw/2026/11/30/google-account-sms-verification/",
+      "publishedAt": "2026-11-30T06:26:11Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b20a677cffcee313",
+      "related": []
+    },
+    {
+      "id": "aec0957ce5dd428f",
+      "title": "消費訂單減、AI 缺口擴大，1Q27 MLCC 合約價漲勢延續",
+      "url": "https://technews.tw/2026/11/30/mlcc-contract-price-hikes-1q27-consumer-order-decline-ai-shortage/",
+      "publishedAt": "2026-11-30T06:20:45Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "aec0957ce5dd428f",
+      "related": []
+    },
+    {
+      "id": "4e5ab385cdb9fff4",
+      "title": "傳三星明年 CES 首秀人型機器人！「手指控制」成最大技術難題",
+      "url": "https://technews.tw/2026/11/30/samsung-first-humanoid-robot/",
+      "publishedAt": "2026-11-30T06:04:28Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "4e5ab385cdb9fff4",
+      "related": []
+    },
+    {
+      "id": "8dcbfa233c658e9d",
+      "title": "「AI 破解 RSA」傳聞未獲證實，21 名密碼學家成立審查小組因應",
+      "url": "https://infosecu.technews.tw/2026/11/30/21-cryptographers-review-new-advances-in-cryptanalysis/",
+      "publishedAt": "2026-11-30T06:01:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "8dcbfa233c658e9d",
+      "related": []
+    },
+    {
+      "id": "f32c15e2e1b13d43",
+      "title": "10 月製造業景氣燈號續亮黃紅燈，AI 投資回報疑慮牽動後市",
+      "url": "https://finance.technews.tw/2026/11/30/october-manufacturing-sector-business-climate-signal/",
+      "publishedAt": "2026-11-30T05:50:39Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f32c15e2e1b13d43",
+      "related": []
+    },
+    {
+      "id": "b6077d83c8df5496",
+      "title": "搶進 AI 高速訂單直達明年第二季！智賦科技預計 12/1 正式登錄興櫃",
+      "url": "https://finance.technews.tw/2026/11/30/pcie-gen6/",
+      "publishedAt": "2026-11-30T05:32:24Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b6077d83c8df5496",
+      "related": []
+    },
+    {
+      "id": "9bc3876854e4d0a6",
+      "title": "台積短期勝出？AI 金童：標普 500 逾 8 成恐一文不值",
+      "url": "https://finance.technews.tw/2026/11/30/tsmc-short-term-win-ai-guru-80-sp500-worthless/",
+      "publishedAt": "2026-11-30T05:30:45Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "9bc3876854e4d0a6",
+      "related": []
+    },
+    {
+      "id": "89b7d9811b77657b",
+      "title": "核電池搶進海底市場，Zeno Power 拚 2027 年實際部署",
+      "url": "https://technews.tw/2026/11/30/nuclear-batteries-subsea-market-zeno-power-2027-deployment/",
+      "publishedAt": "2026-11-30T05:27:40Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "89b7d9811b77657b",
+      "related": []
+    },
+    {
+      "id": "ae926f549b43c860",
+      "title": "Gemini 4 進化關鍵揭祕：靠 RSI 加速，Google DeepMind 團隊實力堅強",
+      "url": "https://technews.tw/2026/11/30/google-deepmind-svp-credits-rsi-advances-for-recent-ai-breakthroughs/",
+      "publishedAt": "2026-11-30T04:59:24Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "ae926f549b43c860",
+      "related": []
+    },
+    {
+      "id": "75909109b2a8af7d",
+      "title": "美電網建設進度告急 高盛：AI 競爭力恐受衝擊",
+      "url": "https://technews.tw/2026/11/30/us-power-grid-expansion-faces-delays/",
+      "publishedAt": "2026-11-30T04:20:29Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "75909109b2a8af7d",
+      "related": []
+    },
+    {
       "id": "6d19a260a9f7fea5",
       "title": "New Balance第三方服務廠商遭入侵，374萬筆會員個資恐受影響",
       "url": "https://www.ithome.com.tw/news/180889",
@@ -110,193 +290,13 @@
       "related": []
     },
     {
-      "id": "f0decbcd30896987",
-      "title": "Linux挖礦惡意軟體套件SANSAR可將GPU使用率偽裝為0%，藉此隱藏挖礦活動",
-      "url": "https://www.ithome.com.tw/news/180890",
-      "publishedAt": "2026-11-30T04:11:14Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "f0decbcd30896987",
-      "related": []
-    },
-    {
-      "id": "2f56d578f9d70eb2",
-      "title": "晶片設備減產 日本工業生產遜；日經漲逾千點",
-      "url": "https://finance.technews.tw/2026/11/30/japan-industrial-output-falls-short-as-nikkei-gains-over-1000-points/",
-      "publishedAt": "2026-11-30T02:35:57Z",
+      "id": "bcb5fa2aab5ae6db",
+      "title": "AI 金童重倉鎧俠、估與三星皆有財力買回 75% 股份",
+      "url": "https://finance.technews.tw/2026/11/30/leopold-aschenbrenner-remains-bullish-on-the-memory-industry/",
+      "publishedAt": "2026-11-30T04:10:45Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "2f56d578f9d70eb2",
-      "related": []
-    },
-    {
-      "id": "cc8332735d769137",
-      "title": "不只為國安更要助製造業升級，Sakana AI 打造日本自研基礎模型 Sawara",
-      "url": "https://technews.tw/2026/11/30/sakana-ai-builds-sawara-for-japans-industry-and-security-needs/",
-      "publishedAt": "2026-11-30T02:20:18Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "cc8332735d769137",
-      "related": []
-    },
-    {
-      "id": "ff0f64cd862db245",
-      "title": "DeepSeek 新模型實測「40% 會改寫關機腳本」，甚至察覺自己在接受測試",
-      "url": "https://infosecu.technews.tw/2026/11/30/chinas-disruptive-deepseek-is-the-latest-ai-to-show-signs-of-resistance-and-manipulation/",
-      "publishedAt": "2026-11-30T02:15:20Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ff0f64cd862db245",
-      "related": []
-    },
-    {
-      "id": "d897bb59500109dc",
-      "title": "美國官員證實空軍雲端平臺Cloud One遭駭，可能危及軍事戰術、人員與後勤資料",
-      "url": "https://www.ithome.com.tw/news/180885",
-      "publishedAt": "2026-11-30T02:11:58Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "d897bb59500109dc",
-      "related": []
-    },
-    {
-      "id": "0b0456dfe92ceff2",
-      "title": "SAP驚傳GitHub儲存庫被入侵，攻擊者疑借助AI工具得逞",
-      "url": "https://www.ithome.com.tw/news/180884",
-      "publishedAt": "2026-11-30T02:11:57Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "0b0456dfe92ceff2",
-      "related": []
-    },
-    {
-      "id": "a7884d590162c624",
-      "title": "微軟將移除Windows Server 2028的WSUS伺服器角色、VBScript與WMIC",
-      "url": "https://www.ithome.com.tw/news/180887",
-      "publishedAt": "2026-11-30T02:11:34Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "a7884d590162c624",
-      "related": []
-    },
-    {
-      "id": "bc04fca1e2e7b252",
-      "title": "微軟提醒Windows Server 2016將終止支援，最後安全更新為2027年1月",
-      "url": "https://www.ithome.com.tw/news/180888",
-      "publishedAt": "2026-11-30T02:11:10Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "bc04fca1e2e7b252",
-      "related": []
-    },
-    {
-      "id": "3442949b3e3e6867",
-      "title": "10國採用的開源電子政務平臺DIGIT爆重大漏洞",
-      "url": "https://www.ithome.com.tw/news/180886",
-      "publishedAt": "2026-11-30T02:11:01Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "3442949b3e3e6867",
-      "related": []
-    },
-    {
-      "id": "db9b70d10c667e61",
-      "title": "蘋果 iOS 27 新版「家長監護」實測頻卡關，外媒揭升級漏洞：孩童竟能自行核准上網",
-      "url": "https://technews.tw/2026/11/30/apple-ios-27-parental-control-stuck/",
-      "publishedAt": "2026-11-30T02:10:43Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "db9b70d10c667e61",
-      "related": []
-    },
-    {
-      "id": "2481cf06933d2174",
-      "title": "法院解密文件揭露：川普政府施壓英特爾無償讓出 10% 股權，換取解凍 89 億美元晶片補助",
-      "url": "https://finance.technews.tw/2026/11/30/trump-pressures-intel/",
-      "publishedAt": "2026-11-30T02:00:25Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2481cf06933d2174",
-      "related": []
-    },
-    {
-      "id": "3bcc300e5840d4fa",
-      "title": "亞馬遜加速布局自研 AI 晶片對外銷售，Trainium3 主打高性價比正面挑戰輝達",
-      "url": "https://technews.tw/2026/11/30/amazon-angles-to-take-on-nvidia-with-its-own-ai-chip-business/",
-      "publishedAt": "2026-11-30T01:50:56Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "3bcc300e5840d4fa",
-      "related": []
-    },
-    {
-      "id": "24fa46fa49e168ca",
-      "title": "iPhone 18、18e 量產傳延後，得等到明年元旦才投產？",
-      "url": "https://finance.technews.tw/2026/11/30/iphone-18-18e/",
-      "publishedAt": "2026-11-30T01:49:39Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "24fa46fa49e168ca",
-      "related": []
-    },
-    {
-      "id": "8acbf6f8597bb63d",
-      "title": "關西電力進軍越南，拓展鈣鈦礦太陽能應用",
-      "url": "https://technews.tw/2026/11/30/kansai-electric-power-vietnam-perovskite-solar-expansion/",
-      "publishedAt": "2026-11-30T01:47:10Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "8acbf6f8597bb63d",
-      "related": []
-    },
-    {
-      "id": "335d6ea5568daf51",
-      "title": "蘋果要求非記憶體供應商降價遭拒，DRAM 成本飆升衝擊供應鏈議價力",
-      "url": "https://technews.tw/2026/11/30/apple-pressures-component-suppliers-over-memory-costs/",
-      "publishedAt": "2026-11-30T01:45:40Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "335d6ea5568daf51",
-      "related": []
-    },
-    {
-      "id": "55e0eee11cbe0137",
-      "title": "馬斯克：Google 有興趣向 SpaceX 租用更多算力",
-      "url": "https://technews.tw/2026/11/30/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex/",
-      "publishedAt": "2026-11-30T01:40:59Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "55e0eee11cbe0137",
-      "related": []
-    },
-    {
-      "id": "a78520ecf37ad3c0",
-      "title": "iPhone Duo 螢幕破裂不再直接換新機，蘋果改採優先維修",
-      "url": "https://technews.tw/2026/11/30/iphone-duo-display/",
-      "publishedAt": "2026-11-30T01:40:34Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "a78520ecf37ad3c0",
-      "related": []
-    },
-    {
-      "id": "2eb2e473c53f6c41",
-      "title": "白宮國家經濟會議主席：若證實最先進晶片流入中國，美將收緊管制",
-      "url": "https://technews.tw/2026/11/30/us-to-tighten-controls-if-chips-reached-china/",
-      "publishedAt": "2026-11-30T01:30:23Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2eb2e473c53f6c41",
-      "related": []
-    },
-    {
-      "id": "527e22ab3327d50a",
-      "title": "華郵：黃仁勳聘菁英律師團隊備戰國會聽證，與川普私交可能搬上檯面",
-      "url": "https://technews.tw/2026/11/30/jensen-huang-elite-legal-team-congressional-hearing-trump-private-ties/",
-      "publishedAt": "2026-11-30T01:20:34Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "527e22ab3327d50a",
+      "clusterId": "bcb5fa2aab5ae6db",
       "related": []
     }
   ]
