@@ -1,24 +1,44 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T01:37:14Z",
-  "contentUpdatedAt": "2026-12-01T01:37:14Z",
+  "generatedAt": "2026-12-01T03:57:05Z",
+  "contentUpdatedAt": "2026-12-01T03:57:05Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-01T01:37:14Z",
+      "lastSuccess": "2026-12-01T03:57:05Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-01T01:37:14Z",
+      "lastSuccess": "2026-12-01T03:57:05Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "23c4589232f7c4bc",
+      "title": "迪卡儂外部服務商遭入侵，逾13.7萬筆客戶電子郵件地址外洩",
+      "url": "https://www.ithome.com.tw/news/180912",
+      "publishedAt": "2026-12-01T03:12:46Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "23c4589232f7c4bc",
+      "related": []
+    },
+    {
+      "id": "3f899b9d2ada5013",
+      "title": "中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
+      "url": "https://www.ithome.com.tw/news/180911",
+      "publishedAt": "2026-12-01T02:12:32Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "3f899b9d2ada5013",
+      "related": []
+    },
     {
       "id": "a1bd17ab2dad75dc",
       "title": "Nvidia強化出口管制，將追蹤海外AI晶片部署位置",
@@ -277,26 +297,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "527e22ab3327d50a",
-      "related": []
-    },
-    {
-      "id": "067e6aad45b63fe9",
-      "title": "歐元區職場AI採用率媲美美國，但投資遠遠落後",
-      "url": "https://www.ithome.com.tw/news/180875",
-      "publishedAt": "2026-11-30T01:11:57Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "067e6aad45b63fe9",
-      "related": []
-    },
-    {
-      "id": "9977ed02c248c17c",
-      "title": "OpenAI控蘋果竊取其商業機密、阻止硬體供應商與其合作",
-      "url": "https://www.ithome.com.tw/news/180882",
-      "publishedAt": "2026-11-30T01:11:33Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "9977ed02c248c17c",
       "related": []
     }
   ]
