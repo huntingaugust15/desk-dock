@@ -1,142 +1,62 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T23:42:53Z",
-  "contentUpdatedAt": "2026-12-01T23:42:53Z",
+  "generatedAt": "2026-12-02T01:58:20Z",
+  "contentUpdatedAt": "2026-12-02T01:58:20Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-01T23:42:53Z",
+      "lastSuccess": "2026-12-02T01:58:20Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-01T23:42:53Z",
+      "lastSuccess": "2026-12-02T01:58:20Z",
       "ok": true
     }
   ],
   "articles": [
     {
-      "id": "375ac9ec3844c1f7",
-      "title": "傳黃仁勳擬撤換財務長、限期清空辦公室？經外媒查核：真實性存疑",
-      "url": "https://finance.technews.tw/2026/12/01/jensen-huang-colette-kress/",
-      "publishedAt": "2026-12-01T12:54:07Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "375ac9ec3844c1f7",
+      "id": "f882f2afaa88dbbd",
+      "title": "Meta Muse Charm正式在美發售，售價299美元",
+      "url": "https://www.ithome.com.tw/news/180938",
+      "publishedAt": "2026-12-02T01:12:12Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "f882f2afaa88dbbd",
       "related": []
     },
     {
-      "id": "2c08338cfc2fa8ec",
-      "title": "Nvidia AI 工廠邁入模組化時代，鴻海將率先於美國投產 DSX POD",
-      "url": "https://finance.technews.tw/2026/12/01/nvidia-ai-factory-foxconn-dsx-pod/",
-      "publishedAt": "2026-12-01T10:47:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2c08338cfc2fa8ec",
+      "id": "d47f3af02ea1269e",
+      "title": "Amazon推出1.1兆參數開放權重模型Ergo，鎖定軟體開發及AI代理人市場",
+      "url": "https://www.ithome.com.tw/news/180937",
+      "publishedAt": "2026-12-02T01:12:09Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "d47f3af02ea1269e",
       "related": []
     },
     {
-      "id": "589e0582d055e142",
-      "title": "HTC 再推實體 AI 產品，VIVEE 將於 12/3 在台開賣",
-      "url": "https://ccc.technews.tw/2026/12/01/htc-vivee-2/",
-      "publishedAt": "2026-12-01T10:36:25Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "589e0582d055e142",
+      "id": "6a9755918cb1da71",
+      "title": "Fortinet資安長展望2027年，企業資安須從預防攻擊走向營運韌性",
+      "url": "https://www.ithome.com.tw/news/180929",
+      "publishedAt": "2026-12-02T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "6a9755918cb1da71",
       "related": []
     },
     {
-      "id": "b7f11b0e8cb4b5b5",
-      "title": "AWS Quick 加入 AI 原生辦公工具，直接對上微軟、Google",
-      "url": "https://technews.tw/2026/12/01/aws-quick-s-new-ai-native-productivity-tools-transform-how-work-gets-done/",
-      "publishedAt": "2026-12-01T10:19:25Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b7f11b0e8cb4b5b5",
-      "related": []
-    },
-    {
-      "id": "38aad0ffe2ec829a",
-      "title": "白宮全息投影聖誕樹當著孩童面前熄滅，只剩金屬骨架",
-      "url": "https://ccc.technews.tw/2026/12/01/watch-the-white-house-hologram-christmas-tree-go-dark/",
-      "publishedAt": "2026-12-01T09:30:14Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "38aad0ffe2ec829a",
-      "related": []
-    },
-    {
-      "id": "5e19ead0ea1772ac",
-      "title": "牛津年度代表字出爐，Slopaganda 反映 AI 垃圾宣傳現象",
-      "url": "https://ccc.technews.tw/2026/12/01/oxford-word-year-slopaganda-ai-junk-propaganda-phenomenon/",
-      "publishedAt": "2026-12-01T09:20:47Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5e19ead0ea1772ac",
-      "related": []
-    },
-    {
-      "id": "f18b42176edfd61b",
-      "title": "微型核反應爐加速落地，NANO Nuclear 目標 2027 年下半年動工",
-      "url": "https://technews.tw/2026/12/01/micro-nuclear-reactors-accelerating-deployment-nano-nuclear-targets-2027-h2-groundbreaking/",
-      "publishedAt": "2026-12-01T09:13:50Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f18b42176edfd61b",
-      "related": []
-    },
-    {
-      "id": "f8ca171b7bad2785",
-      "title": "以基因定序破解未知感染導入全台 50 家醫院！亞洲準譯 12 月登錄興櫃",
-      "url": "https://finance.technews.tw/2026/12/01/tauns-laboratories/",
-      "publishedAt": "2026-12-01T09:03:19Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f8ca171b7bad2785",
-      "related": []
-    },
-    {
-      "id": "203805d1130ed7b0",
-      "title": "AI 先進封裝引爆測試商機，探針卡三雄業績創高、擴產衝刺",
-      "url": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production/",
-      "publishedAt": "2026-12-01T08:50:35Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "203805d1130ed7b0",
-      "related": []
-    },
-    {
-      "id": "5d9d2b471fb629fb",
-      "title": "台供應鏈業者資安投資不足，安碁：韌性十足但也很任性",
-      "url": "https://finance.technews.tw/2026/12/01/acsi-agentic-ai/",
-      "publishedAt": "2026-12-01T08:40:09Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5d9d2b471fb629fb",
-      "related": []
-    },
-    {
-      "id": "d37bf907efcbdaf1",
-      "title": "亞洲製造業活動維持擴張，AI 不確定性讓前景蒙上陰影",
-      "url": "https://technews.tw/2026/12/01/asia-growth-expected-to-slow-next-year/",
-      "publishedAt": "2026-12-01T08:40:08Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d37bf907efcbdaf1",
-      "related": []
-    },
-    {
-      "id": "6055e62741315d5c",
-      "title": "Google 搜尋大改造！內部藍圖曝轉型「個人知識 Agent」",
-      "url": "https://technews.tw/2026/12/01/google-eyes-the-next-evolution-of-search-as-a-personal-knowledge-agent/",
-      "publishedAt": "2026-12-01T08:39:54Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6055e62741315d5c",
+      "id": "6c5522f8ba8600e9",
+      "title": "趨勢科技預測2027年資安威脅，AI將加速網路攻擊，企業AI代理與雲端基礎設施也成攻擊目標",
+      "url": "https://www.ithome.com.tw/news/180907",
+      "publishedAt": "2026-12-02T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "6c5522f8ba8600e9",
       "related": []
     },
     {
@@ -147,6 +67,96 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "e749d1aa95485070",
+      "related": []
+    },
+    {
+      "id": "e8787653e1fa0fd6",
+      "title": "川普 4 日將赴亞利桑那州出席台積電新廠動土典禮，傳黃仁勳與馬斯克將再度同台",
+      "url": "https://technews.tw/2026/12/01/trump-to-attend-tsmc-new-plant-groundbreaking-ceremony-in-arizona-on-the-4th/",
+      "publishedAt": "2026-12-01T08:15:30Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "e8787653e1fa0fd6",
+      "related": []
+    },
+    {
+      "id": "8aaf01ddfb6c9c6a",
+      "title": "AI 電力引爆大電流連接器剛需！貝爾威勒 12/3 以底價 409.23 元啟動競拍",
+      "url": "https://finance.technews.tw/2026/12/01/high-current-connectors/",
+      "publishedAt": "2026-12-01T08:02:44Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "8aaf01ddfb6c9c6a",
+      "related": []
+    },
+    {
+      "id": "e38d9be26fbfce66",
+      "title": "英國新雲端業者 Nscale 與騰訊、字節跳動算力租約，面臨美國晶片新規審查",
+      "url": "https://finance.technews.tw/2026/12/01/nscales-chinese-ai-deals-face-scrutiny-amid-new-us-chip-controls/",
+      "publishedAt": "2026-12-01T08:00:17Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "e38d9be26fbfce66",
+      "related": []
+    },
+    {
+      "id": "388936949be6dea8",
+      "title": "2027 年躉購費率搶先看：浮動式離岸風電入列，哪些海域有機會？",
+      "url": "https://technews.tw/2026/12/01/2027-fit-rates-floating-offshore-wind-sea-areas-potential/",
+      "publishedAt": "2026-12-01T07:54:38Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "388936949be6dea8",
+      "related": []
+    },
+    {
+      "id": "f7c62f6c8412ea8b",
+      "title": "台積電副總經理章勳明：富士電子材料新竹新廠縮短與台積電構想到實現距離",
+      "url": "https://technews.tw/2026/12/01/fuji-electronic-materials-new-hsinchu-plant-bridges-the-gap-between-concept-and-realization-for-tsmc/",
+      "publishedAt": "2026-12-01T07:50:23Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f7c62f6c8412ea8b",
+      "related": []
+    },
+    {
+      "id": "518495664c326635",
+      "title": "微軟 AI 執行長轟 Anthropic「保護 Claude 感受」非常危險：恐釀 AI 失控風險",
+      "url": "https://technews.tw/2026/12/01/microsoft-ai-ceo-blasts-anthropic/",
+      "publishedAt": "2026-12-01T07:50:11Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "518495664c326635",
+      "related": []
+    },
+    {
+      "id": "4f408769eec9139d",
+      "title": "三星重工攜手開發商造「浮動資料中心」，選址德州內陸河流避颶風",
+      "url": "https://technews.tw/2026/12/01/samsung-heavy-aims-for-worlds-first-large-floating-data-center/",
+      "publishedAt": "2026-12-01T07:40:28Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "4f408769eec9139d",
+      "related": []
+    },
+    {
+      "id": "5d8149318c5b213f",
+      "title": "輝達：推理模型加速自駕與機器人演進，工廠將見大量人型機器人",
+      "url": "https://technews.tw/2026/12/01/nvidia-inference-models-accelerate-autonomous-driving-robot-evolution-factories-will-see-mass-humanoid-robots/",
+      "publishedAt": "2026-12-01T07:20:44Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5d8149318c5b213f",
+      "related": []
+    },
+    {
+      "id": "8db56455982d2b44",
+      "title": "AI 商機熱 韓 11 月出口翻倍、全年首度破兆美元",
+      "url": "https://finance.technews.tw/2026/12/01/ai-boom-south-korea-november-exports-double-full-year-1-trillion/",
+      "publishedAt": "2026-12-01T07:10:25Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "8db56455982d2b44",
       "related": []
     },
     {
@@ -257,46 +267,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "40b51ef400f421e0",
-      "related": []
-    },
-    {
-      "id": "6fc94f3a16cc0ae3",
-      "title": "Anthropic揭露後量子密碼學潛在弱點，專家籲加速標準多元化",
-      "url": "https://www.ithome.com.tw/news/180936",
-      "publishedAt": "2026-12-01T00:12:22Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "6fc94f3a16cc0ae3",
-      "related": []
-    },
-    {
-      "id": "296e9a9db7dd207e",
-      "title": "21名國際密碼學專家成立獨立審查小組CIRG，協助因應密碼學機制遭破解的風險",
-      "url": "https://www.ithome.com.tw/news/180897",
-      "publishedAt": "2026-12-01T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "296e9a9db7dd207e",
-      "related": []
-    },
-    {
-      "id": "74f6ad92a9ed4385",
-      "title": "工具整合不易、資安事件偵測不彰成為企業運用市售威脅情資的主要挑戰",
-      "url": "https://www.ithome.com.tw/news/180892",
-      "publishedAt": "2026-12-01T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "74f6ad92a9ed4385",
-      "related": []
-    },
-    {
-      "id": "00528809c541e9ae",
-      "title": "柏克萊研究揭AI降低網路犯罪門檻，助長身分冒用與大規模詐騙",
-      "url": "https://www.ithome.com.tw/news/180867",
-      "publishedAt": "2026-12-01T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "00528809c541e9ae",
       "related": []
     }
   ]
