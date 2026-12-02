@@ -1,154 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T11:50:18Z",
-  "contentUpdatedAt": "2026-12-02T11:50:18Z",
+  "generatedAt": "2026-12-02T14:07:33Z",
+  "contentUpdatedAt": "2026-12-02T14:07:33Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-02T11:50:18Z",
+      "lastSuccess": "2026-12-02T14:07:33Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-02T11:50:18Z",
+      "lastSuccess": "2026-12-02T14:07:33Z",
       "ok": true
     }
   ],
   "articles": [
-    {
-      "id": "c4fe765af5bd483d",
-      "title": "AWS 擴大自研 Graviton5 布局，促 Arm 伺服器市占年底有望破 60%",
-      "url": "https://technews.tw/2026/12/02/aws-graviton5-arm/",
-      "publishedAt": "2026-12-02T10:04:37Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c4fe765af5bd483d",
-      "related": []
-    },
-    {
-      "id": "b50540ee394a0ff2",
-      "title": "DeepSeek 開源昇騰推理程式碼，軟硬整合助攻中國 AI 轉向本土算力",
-      "url": "https://technews.tw/2026/12/02/deepseek-open-sources-code-to-run-ai-models-on-huawei-chips-amid-us-nvidia-scrutiny/",
-      "publishedAt": "2026-12-02T10:00:19Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b50540ee394a0ff2",
-      "related": []
-    },
-    {
-      "id": "f07ea162e7074523",
-      "title": "精湛印度訂單助 11 月營收增 34.5%！明年子公司再添中國被動元件業務",
-      "url": "https://finance.technews.tw/2026/12/02/fastener-sorting-machine/",
-      "publishedAt": "2026-12-02T09:22:59Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f07ea162e7074523",
-      "related": []
-    },
-    {
-      "id": "c35c8d73dc50bb47",
-      "title": "西門子與輝達打造 100 MW 資料中心藍圖，電力部署時間最多縮短 50%",
-      "url": "https://technews.tw/2026/12/02/siemens-nvidia-100mw-datacenter-blueprint-power-deployment-50-percent/",
-      "publishedAt": "2026-12-02T09:16:40Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c35c8d73dc50bb47",
-      "related": []
-    },
-    {
-      "id": "2bc0afb5742d9b5c",
-      "title": "Google 駁斥出售 TPU 導致落後說，強調持續投入 AI 研發",
-      "url": "https://technews.tw/2026/12/02/google-denies-tpu-sales-put-it-at-a-disadvantage/",
-      "publishedAt": "2026-12-02T09:10:03Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2bc0afb5742d9b5c",
-      "related": []
-    },
-    {
-      "id": "05e9b7f7bf5456fa",
-      "title": "玖鼎前三季賺 2.88 元！明年手握 11.8 億台電訂單、攜東邦攻日本換表標案",
-      "url": "https://finance.technews.tw/2026/12/02/jemic/",
-      "publishedAt": "2026-12-02T08:51:10Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "05e9b7f7bf5456fa",
-      "related": []
-    },
-    {
-      "id": "0f99c123814a304e",
-      "title": "個資外洩暴增 31 倍，日本大創 23 元「密碼管理筆記本」被搶到斷貨",
-      "url": "https://infosecu.technews.tw/2026/12/02/data-leaks-surge-daiso-password-notebook-sells-out/",
-      "publishedAt": "2026-12-02T08:50:21Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "0f99c123814a304e",
-      "related": []
-    },
-    {
-      "id": "bf938c46f4b613ec",
-      "title": "美議員：川普要求輝達捐款蓋宴會廳，數月後准 H200 晶片銷中",
-      "url": "https://technews.tw/2026/12/02/us-lawmaker-trump-nvidia-donation-approves-h200-china/",
-      "publishedAt": "2026-12-02T08:40:27Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "bf938c46f4b613ec",
-      "related": []
-    },
-    {
-      "id": "068c9c6c8b4853eb",
-      "title": "智通投資 SKYVAST 卡位馬國 AIDC 聚落！威剛長約先鎖死過半容量",
-      "url": "https://finance.technews.tw/2026/12/02/skyvast/",
-      "publishedAt": "2026-12-02T08:36:31Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "068c9c6c8b4853eb",
-      "related": []
-    },
-    {
-      "id": "b15620b8fa716ff5",
-      "title": "告別盲目快轉，NBA 推 AI 戰報幫跨時區球迷挑重播",
-      "url": "https://technews.tw/2026/12/02/nba-ai-recaps-cross-time-zone-fans/",
-      "publishedAt": "2026-12-02T08:30:45Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b15620b8fa716ff5",
-      "related": []
-    },
-    {
-      "id": "bbb22c787c161929",
-      "title": "企業 IT 人力吃緊，華碩調查揭三大設備維運難題",
-      "url": "https://technews.tw/2026/12/02/asus-business-laptop/",
-      "publishedAt": "2026-12-02T08:22:13Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "bbb22c787c161929",
-      "related": []
-    },
-    {
-      "id": "ad30325f3c887580",
-      "title": "紐時：輝達先進晶片伺服器流向中企，三家公司皆與黃樂有關",
-      "url": "https://technews.tw/2026/12/02/nyt-three-huang-linked-firms-supply-nvidia-servers-to-china/",
-      "publishedAt": "2026-12-02T08:20:08Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ad30325f3c887580",
-      "related": []
-    },
-    {
-      "id": "8197c009f66ae59f",
-      "title": "慧榮科技加入 NVIDIA MGX AI 工廠生態系，為 AI 基礎設施提供高可靠度開機儲存",
-      "url": "https://technews.tw/2026/12/02/silicon-motion-joins-nvidia-mgx-ai-factory-ecosystem/",
-      "publishedAt": "2026-12-02T08:15:23Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "8197c009f66ae59f",
-      "related": []
-    },
     {
       "id": "a3b9dfa1f205de27",
       "title": "RubyGems.org修補重大漏洞，防範具套件發布API金鑰者藉此觸發遠端程式碼執行",
@@ -297,6 +167,136 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "53dc04dcba0de229",
+      "related": []
+    },
+    {
+      "id": "375ac9ec3844c1f7",
+      "title": "傳黃仁勳擬撤換財務長、限期清空辦公室？經外媒查核：真實性存疑",
+      "url": "https://finance.technews.tw/2026/12/01/jensen-huang-colette-kress/",
+      "publishedAt": "2026-12-01T12:54:07Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "375ac9ec3844c1f7",
+      "related": []
+    },
+    {
+      "id": "2c08338cfc2fa8ec",
+      "title": "Nvidia AI 工廠邁入模組化時代，鴻海將率先於美國投產 DSX POD",
+      "url": "https://finance.technews.tw/2026/12/01/nvidia-ai-factory-foxconn-dsx-pod/",
+      "publishedAt": "2026-12-01T10:47:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "2c08338cfc2fa8ec",
+      "related": []
+    },
+    {
+      "id": "589e0582d055e142",
+      "title": "HTC 再推實體 AI 產品，VIVEE 將於 12/3 在台開賣",
+      "url": "https://ccc.technews.tw/2026/12/01/htc-vivee-2/",
+      "publishedAt": "2026-12-01T10:36:25Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "589e0582d055e142",
+      "related": []
+    },
+    {
+      "id": "b7f11b0e8cb4b5b5",
+      "title": "AWS Quick 加入 AI 原生辦公工具，直接對上微軟、Google",
+      "url": "https://technews.tw/2026/12/01/aws-quick-s-new-ai-native-productivity-tools-transform-how-work-gets-done/",
+      "publishedAt": "2026-12-01T10:19:25Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b7f11b0e8cb4b5b5",
+      "related": []
+    },
+    {
+      "id": "38aad0ffe2ec829a",
+      "title": "白宮全息投影聖誕樹當著孩童面前熄滅，只剩金屬骨架",
+      "url": "https://ccc.technews.tw/2026/12/01/watch-the-white-house-hologram-christmas-tree-go-dark/",
+      "publishedAt": "2026-12-01T09:30:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "38aad0ffe2ec829a",
+      "related": []
+    },
+    {
+      "id": "5e19ead0ea1772ac",
+      "title": "牛津年度代表字出爐，Slopaganda 反映 AI 垃圾宣傳現象",
+      "url": "https://ccc.technews.tw/2026/12/01/oxford-word-year-slopaganda-ai-junk-propaganda-phenomenon/",
+      "publishedAt": "2026-12-01T09:20:47Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5e19ead0ea1772ac",
+      "related": []
+    },
+    {
+      "id": "f18b42176edfd61b",
+      "title": "微型核反應爐加速落地，NANO Nuclear 目標 2027 年下半年動工",
+      "url": "https://technews.tw/2026/12/01/micro-nuclear-reactors-accelerating-deployment-nano-nuclear-targets-2027-h2-groundbreaking/",
+      "publishedAt": "2026-12-01T09:13:50Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f18b42176edfd61b",
+      "related": []
+    },
+    {
+      "id": "f8ca171b7bad2785",
+      "title": "以基因定序破解未知感染導入全台 50 家醫院！亞洲準譯 12 月登錄興櫃",
+      "url": "https://finance.technews.tw/2026/12/01/tauns-laboratories/",
+      "publishedAt": "2026-12-01T09:03:19Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f8ca171b7bad2785",
+      "related": []
+    },
+    {
+      "id": "203805d1130ed7b0",
+      "title": "AI 先進封裝引爆測試商機，探針卡三雄業績創高、擴產衝刺",
+      "url": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production/",
+      "publishedAt": "2026-12-01T08:50:35Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "203805d1130ed7b0",
+      "related": []
+    },
+    {
+      "id": "5d9d2b471fb629fb",
+      "title": "台供應鏈業者資安投資不足，安碁：韌性十足但也很任性",
+      "url": "https://finance.technews.tw/2026/12/01/acsi-agentic-ai/",
+      "publishedAt": "2026-12-01T08:40:09Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5d9d2b471fb629fb",
+      "related": []
+    },
+    {
+      "id": "d37bf907efcbdaf1",
+      "title": "亞洲製造業活動維持擴張，AI 不確定性讓前景蒙上陰影",
+      "url": "https://technews.tw/2026/12/01/asia-growth-expected-to-slow-next-year/",
+      "publishedAt": "2026-12-01T08:40:08Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "d37bf907efcbdaf1",
+      "related": []
+    },
+    {
+      "id": "6055e62741315d5c",
+      "title": "Google 搜尋大改造！內部藍圖曝轉型「個人知識 Agent」",
+      "url": "https://technews.tw/2026/12/01/google-eyes-the-next-evolution-of-search-as-a-personal-knowledge-agent/",
+      "publishedAt": "2026-12-01T08:39:54Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "6055e62741315d5c",
+      "related": []
+    },
+    {
+      "id": "e749d1aa95485070",
+      "title": "麗升併日商 Restar 維特克 8 成股權！進補 50.3MW 拚 2027 年全台前十大",
+      "url": "https://finance.technews.tw/2026/12/01/restar/",
+      "publishedAt": "2026-12-01T08:34:11Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "e749d1aa95485070",
       "related": []
     }
   ]
