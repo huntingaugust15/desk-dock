@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T08:26:36Z",
-  "contentUpdatedAt": "2026-12-03T08:26:36Z",
+  "generatedAt": "2026-12-03T11:05:21Z",
+  "contentUpdatedAt": "2026-12-03T11:05:21Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-03T08:26:36Z",
+      "lastSuccess": "2026-12-03T11:05:21Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-03T08:26:36Z",
+      "lastSuccess": "2026-12-03T11:05:21Z",
       "ok": true
     }
   ],
@@ -151,7 +151,7 @@
     },
     {
       "id": "fa38c1a64133b81e",
-      "title": "鴻海證實資訊系統遭到攻擊而發生資料外洩，駭客聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
+      "title": "鴻海證實資訊系統遭到攻擊，駭客先前聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
       "url": "https://www.ithome.com.tw/news/180986",
       "publishedAt": "2026-12-03T03:12:54Z",
       "sourceId": "ithome",
@@ -260,23 +260,23 @@
       "related": []
     },
     {
-      "id": "51d980a21e0bcd61",
-      "title": "HPE利用CXL技術讓DDR4記憶體可延用於新伺服器，從硬體架構推動IT設備循環利用",
-      "url": "https://www.ithome.com.tw/news/181001",
-      "publishedAt": "2026-12-02T20:12:54Z",
+      "id": "57f6fa5e291d42cc",
+      "title": "AWS推出Greenlight，將企業規範轉為可驗證的AI代理人行為政策",
+      "url": "https://www.ithome.com.tw/news/181002",
+      "publishedAt": "2026-12-02T22:12:46Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "51d980a21e0bcd61",
+      "clusterId": "57f6fa5e291d42cc",
       "related": []
     },
     {
-      "id": "19c857e924abfe23",
-      "title": "AI公司Perplexity遭遇AI自主攻擊，駭客企圖竊取雲端憑證",
-      "url": "https://www.ithome.com.tw/news/180999",
-      "publishedAt": "2026-12-02T19:12:05Z",
+      "id": "101b7916f99004aa",
+      "title": "GitHub Actions安全新制生效，公開儲存庫高權限PR工作流程須明確授權",
+      "url": "https://www.ithome.com.tw/news/181006",
+      "publishedAt": "2026-12-02T22:12:27Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "19c857e924abfe23",
+      "clusterId": "101b7916f99004aa",
       "related": []
     }
   ]
