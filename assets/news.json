@@ -1,24 +1,94 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T00:59:14Z",
-  "contentUpdatedAt": "2026-12-03T00:59:14Z",
+  "generatedAt": "2026-12-03T03:36:13Z",
+  "contentUpdatedAt": "2026-12-03T03:36:13Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-03T00:59:14Z",
+      "lastSuccess": "2026-12-03T03:36:13Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-03T00:59:14Z",
+      "lastSuccess": "2026-12-03T03:36:13Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "894b8bbb7620e66e",
+      "title": "ChatGPT Dots在歐洲經濟區、英國等市場上線",
+      "url": "https://www.ithome.com.tw/news/180989",
+      "publishedAt": "2026-12-03T03:12:57Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "894b8bbb7620e66e",
+      "related": []
+    },
+    {
+      "id": "e3b74b2cec7d514a",
+      "title": "美國證實多家AI業者已發現現行密碼技術的潛在弱點",
+      "url": "https://www.ithome.com.tw/news/180987",
+      "publishedAt": "2026-12-03T03:12:47Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "e3b74b2cec7d514a",
+      "related": []
+    },
+    {
+      "id": "9c5c95bfd0b0dad2",
+      "title": "HPE修補COP網管平臺21個漏洞，包含兩個CVSS滿分的憑證漏洞",
+      "url": "https://www.ithome.com.tw/news/180988",
+      "publishedAt": "2026-12-03T03:12:11Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "9c5c95bfd0b0dad2",
+      "related": []
+    },
+    {
+      "id": "1312ac17fedd12de",
+      "title": "Google發布Chrome 158電腦版與安卓版更新，修補229個漏洞",
+      "url": "https://www.ithome.com.tw/news/180973",
+      "publishedAt": "2026-12-03T02:12:50Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "1312ac17fedd12de",
+      "related": []
+    },
+    {
+      "id": "ab31bad29daaf984",
+      "title": "Bluesky底層協定AT Protocol新增Spaces，支援跨App群組資料共享",
+      "url": "https://www.ithome.com.tw/news/180968",
+      "publishedAt": "2026-12-03T02:12:25Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "ab31bad29daaf984",
+      "related": []
+    },
+    {
+      "id": "b2bf0f738f8ba4bd",
+      "title": "Google Gemini Tasks常駐AI代理人擴大免費開放",
+      "url": "https://www.ithome.com.tw/news/180982",
+      "publishedAt": "2026-12-03T02:12:24Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "b2bf0f738f8ba4bd",
+      "related": []
+    },
+    {
+      "id": "4aa3e2e8272ed841",
+      "title": "敵對勢力已開始蒐集加密資料，美國籲加速採用後量子密碼學",
+      "url": "https://www.ithome.com.tw/news/180976",
+      "publishedAt": "2026-12-03T02:12:20Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "4aa3e2e8272ed841",
+      "related": []
+    },
     {
       "id": "488d3c14f74de109",
       "title": "賽門鐵克揭2027年資安威脅趨勢，AI自主攻擊、憑證竊取與影子AI成焦點",
@@ -37,136 +107,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "0c5e60e555e35e5d",
-      "related": []
-    },
-    {
-      "id": "adecdb0150455e75",
-      "title": "當 Apple Intelligence 遇上輔助使用，AI 如何協助身心障礙父母育兒？",
-      "url": "https://technews.tw/2026/12/02/2026-apple-idpd/",
-      "publishedAt": "2026-12-02T14:00:20Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "adecdb0150455e75",
-      "related": []
-    },
-    {
-      "id": "9ee0fe324c6034f0",
-      "title": "YouTube 年度回顧全球上線，熱門創作者、音樂影片一次看",
-      "url": "https://technews.tw/2026/12/02/youtube-recap-2026-is-rolling-out-globally/",
-      "publishedAt": "2026-12-02T10:49:01Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "9ee0fe324c6034f0",
-      "related": []
-    },
-    {
-      "id": "c4fe765af5bd483d",
-      "title": "AWS 擴大自研 Graviton5 布局，促 Arm 伺服器市占年底有望破 60%",
-      "url": "https://technews.tw/2026/12/02/aws-graviton5-arm/",
-      "publishedAt": "2026-12-02T10:04:37Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c4fe765af5bd483d",
-      "related": []
-    },
-    {
-      "id": "b50540ee394a0ff2",
-      "title": "DeepSeek 開源昇騰推理程式碼，軟硬整合助攻中國 AI 轉向本土算力",
-      "url": "https://technews.tw/2026/12/02/deepseek-open-sources-code-to-run-ai-models-on-huawei-chips-amid-us-nvidia-scrutiny/",
-      "publishedAt": "2026-12-02T10:00:19Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b50540ee394a0ff2",
-      "related": []
-    },
-    {
-      "id": "87ead0c0dded9b88",
-      "title": "黃仁勳赴聽證會免驚！多頭總司令張錫喊台股落入委屈價 2027 年拚 6 萬",
-      "url": "https://finance.technews.tw/2026/12/02/price-of-injustice/",
-      "publishedAt": "2026-12-02T09:56:07Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "87ead0c0dded9b88",
-      "related": []
-    },
-    {
-      "id": "f07ea162e7074523",
-      "title": "精湛印度訂單助 11 月營收增 34.5%！明年子公司再添中國被動元件業務",
-      "url": "https://finance.technews.tw/2026/12/02/fastener-sorting-machine/",
-      "publishedAt": "2026-12-02T09:22:59Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f07ea162e7074523",
-      "related": []
-    },
-    {
-      "id": "c35c8d73dc50bb47",
-      "title": "西門子與輝達打造 100 MW 資料中心藍圖，電力部署時間最多縮短 50%",
-      "url": "https://technews.tw/2026/12/02/siemens-nvidia-100mw-datacenter-blueprint-power-deployment-50-percent/",
-      "publishedAt": "2026-12-02T09:16:40Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c35c8d73dc50bb47",
-      "related": []
-    },
-    {
-      "id": "2bc0afb5742d9b5c",
-      "title": "Google 駁斥出售 TPU 導致落後說，強調持續投入 AI 研發",
-      "url": "https://technews.tw/2026/12/02/google-denies-tpu-sales-put-it-at-a-disadvantage/",
-      "publishedAt": "2026-12-02T09:10:03Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2bc0afb5742d9b5c",
-      "related": []
-    },
-    {
-      "id": "05e9b7f7bf5456fa",
-      "title": "玖鼎前三季賺 2.88 元！明年手握 11.8 億台電訂單、攜東邦攻日本換表標案",
-      "url": "https://finance.technews.tw/2026/12/02/jemic/",
-      "publishedAt": "2026-12-02T08:51:10Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "05e9b7f7bf5456fa",
-      "related": []
-    },
-    {
-      "id": "0f99c123814a304e",
-      "title": "個資外洩暴增 31 倍，日本大創 23 元「密碼管理筆記本」被搶到斷貨",
-      "url": "https://infosecu.technews.tw/2026/12/02/data-leaks-surge-daiso-password-notebook-sells-out/",
-      "publishedAt": "2026-12-02T08:50:21Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "0f99c123814a304e",
-      "related": []
-    },
-    {
-      "id": "bf938c46f4b613ec",
-      "title": "美議員：川普要求輝達捐款蓋宴會廳，數月後准 H200 晶片銷中",
-      "url": "https://technews.tw/2026/12/02/us-lawmaker-trump-nvidia-donation-approves-h200-china/",
-      "publishedAt": "2026-12-02T08:40:27Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "bf938c46f4b613ec",
-      "related": []
-    },
-    {
-      "id": "068c9c6c8b4853eb",
-      "title": "智通投資 SKYVAST 卡位馬國 AIDC 聚落！威剛長約先鎖死過半容量",
-      "url": "https://finance.technews.tw/2026/12/02/skyvast/",
-      "publishedAt": "2026-12-02T08:36:31Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "068c9c6c8b4853eb",
-      "related": []
-    },
-    {
-      "id": "b15620b8fa716ff5",
-      "title": "告別盲目快轉，NBA 推 AI 戰報幫跨時區球迷挑重播",
-      "url": "https://technews.tw/2026/12/02/nba-ai-recaps-cross-time-zone-fans/",
-      "publishedAt": "2026-12-02T08:30:45Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b15620b8fa716ff5",
       "related": []
     },
     {
@@ -230,73 +170,123 @@
       "related": []
     },
     {
-      "id": "34611e06398e3d0b",
-      "title": "國內非製造業逾8成碳排來自用電，資服業、電信業能源間接排放占逾9成",
-      "url": "https://www.ithome.com.tw/news/180940",
-      "publishedAt": "2026-12-02T02:12:18Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "34611e06398e3d0b",
+      "id": "f05627ed75156086",
+      "title": "蘋果 App Store 出現假冒網路工具的間諜軟體，上架時間超過半年",
+      "url": "https://infosecu.technews.tw/2026/12/02/a-spyware-app-was-reportedly-on-the-app-store-for-six-months/",
+      "publishedAt": "2026-12-01T23:30:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f05627ed75156086",
       "related": []
     },
     {
-      "id": "a0017e2a18222587",
-      "title": "訂位平臺inline公告遭外部攻擊，部分顧客訂位資料遭未經授權存取",
-      "url": "https://www.ithome.com.tw/news/180941",
-      "publishedAt": "2026-12-02T02:12:07Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "a0017e2a18222587",
+      "id": "8c27e5d064dadb46",
+      "title": "紐約新創 Aescape 結合實體 AI 與機器人推「自適應身體療法」，百萬數據精準重塑身體恢復體驗",
+      "url": "https://technews.tw/2026/12/02/aescape-smart-robot-helps-body-repair/",
+      "publishedAt": "2026-12-01T23:20:43Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "8c27e5d064dadb46",
       "related": []
     },
     {
-      "id": "f882f2afaa88dbbd",
-      "title": "Meta Muse Charm正式在美發售，售價299美元",
-      "url": "https://www.ithome.com.tw/news/180938",
-      "publishedAt": "2026-12-02T01:12:12Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "f882f2afaa88dbbd",
+      "id": "0986b0125ba3c09a",
+      "title": "用量看中國、能力看海外，AI 模型市場呈現兩極分化",
+      "url": "https://technews.tw/2026/12/02/chinese-ai-models-lead-usage-on-openrouter/",
+      "publishedAt": "2026-12-01T23:10:20Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "0986b0125ba3c09a",
       "related": []
     },
     {
-      "id": "d47f3af02ea1269e",
-      "title": "Amazon推出1.1兆參數開放權重模型Ergo，鎖定軟體開發及AI代理人市場",
-      "url": "https://www.ithome.com.tw/news/180937",
-      "publishedAt": "2026-12-02T01:12:09Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "d47f3af02ea1269e",
+      "id": "375ac9ec3844c1f7",
+      "title": "傳黃仁勳擬撤換財務長、限期清空辦公室？經外媒查核：真實性存疑",
+      "url": "https://finance.technews.tw/2026/12/01/jensen-huang-colette-kress/",
+      "publishedAt": "2026-12-01T12:54:07Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "375ac9ec3844c1f7",
       "related": []
     },
     {
-      "id": "6a9755918cb1da71",
-      "title": "展望2027年，Fortinet資安長呼籲資安須從預防攻擊走向營運韌性",
-      "url": "https://www.ithome.com.tw/news/180929",
-      "publishedAt": "2026-12-02T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "6a9755918cb1da71",
+      "id": "2c08338cfc2fa8ec",
+      "title": "Nvidia AI 工廠邁入模組化時代，鴻海將率先於美國投產 DSX POD",
+      "url": "https://finance.technews.tw/2026/12/01/nvidia-ai-factory-foxconn-dsx-pod/",
+      "publishedAt": "2026-12-01T10:47:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "2c08338cfc2fa8ec",
       "related": []
     },
     {
-      "id": "6c5522f8ba8600e9",
-      "title": "AI加速網路攻擊，趨勢科技預測2027年企業AI代理與雲端基礎設施也成攻擊目標",
-      "url": "https://www.ithome.com.tw/news/180907",
-      "publishedAt": "2026-12-02T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "6c5522f8ba8600e9",
+      "id": "589e0582d055e142",
+      "title": "HTC 再推實體 AI 產品，VIVEE 將於 12/3 在台開賣",
+      "url": "https://ccc.technews.tw/2026/12/01/htc-vivee-2/",
+      "publishedAt": "2026-12-01T10:36:25Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "589e0582d055e142",
       "related": []
     },
     {
-      "id": "54d5810305d54f92",
-      "title": "研究人員示範劫持Kokoro模型Hugging Face帳號手法，僅需重新註冊網域",
-      "url": "https://www.ithome.com.tw/news/180969",
-      "publishedAt": "2026-12-01T22:12:09Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "54d5810305d54f92",
+      "id": "b7f11b0e8cb4b5b5",
+      "title": "AWS Quick 加入 AI 原生辦公工具，直接對上微軟、Google",
+      "url": "https://technews.tw/2026/12/01/aws-quick-s-new-ai-native-productivity-tools-transform-how-work-gets-done/",
+      "publishedAt": "2026-12-01T10:19:25Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b7f11b0e8cb4b5b5",
+      "related": []
+    },
+    {
+      "id": "38aad0ffe2ec829a",
+      "title": "白宮全息投影聖誕樹當著孩童面前熄滅，只剩金屬骨架",
+      "url": "https://ccc.technews.tw/2026/12/01/watch-the-white-house-hologram-christmas-tree-go-dark/",
+      "publishedAt": "2026-12-01T09:30:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "38aad0ffe2ec829a",
+      "related": []
+    },
+    {
+      "id": "5e19ead0ea1772ac",
+      "title": "牛津年度代表字出爐，Slopaganda 反映 AI 垃圾宣傳現象",
+      "url": "https://ccc.technews.tw/2026/12/01/oxford-word-year-slopaganda-ai-junk-propaganda-phenomenon/",
+      "publishedAt": "2026-12-01T09:20:47Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5e19ead0ea1772ac",
+      "related": []
+    },
+    {
+      "id": "f18b42176edfd61b",
+      "title": "微型核反應爐加速落地，NANO Nuclear 目標 2027 年下半年動工",
+      "url": "https://technews.tw/2026/12/01/micro-nuclear-reactors-accelerating-deployment-nano-nuclear-targets-2027-h2-groundbreaking/",
+      "publishedAt": "2026-12-01T09:13:50Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f18b42176edfd61b",
+      "related": []
+    },
+    {
+      "id": "f8ca171b7bad2785",
+      "title": "以基因定序破解未知感染導入全台 50 家醫院！亞洲準譯 12 月登錄興櫃",
+      "url": "https://finance.technews.tw/2026/12/01/tauns-laboratories/",
+      "publishedAt": "2026-12-01T09:03:19Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f8ca171b7bad2785",
+      "related": []
+    },
+    {
+      "id": "203805d1130ed7b0",
+      "title": "AI 先進封裝引爆測試商機，探針卡三雄業績創高、擴產衝刺",
+      "url": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production/",
+      "publishedAt": "2026-12-01T08:50:35Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "203805d1130ed7b0",
       "related": []
     }
   ]
