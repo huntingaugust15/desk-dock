@@ -1,24 +1,134 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T19:55:21Z",
-  "contentUpdatedAt": "2026-12-03T19:55:21Z",
+  "generatedAt": "2026-12-03T21:54:12Z",
+  "contentUpdatedAt": "2026-12-03T21:54:12Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-03T19:55:21Z",
+      "lastSuccess": "2026-12-03T21:54:12Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-03T19:55:21Z",
+      "lastSuccess": "2026-12-03T21:54:12Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "d7e0085ce109a366",
+      "title": "韓國 12/15 推免費公共 AI 服務，國際評測卻打臉「九成效能」說法",
+      "url": "https://technews.tw/2026/12/03/south-korea-ai-evaluation-lags/",
+      "publishedAt": "2026-12-03T06:20:17Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "d7e0085ce109a366",
+      "related": []
+    },
+    {
+      "id": "7597e5e2544b8594",
+      "title": "產發署首度揮軍醫療科技展！智合醫、睿傳數據端出黑科技把醫院搬回家",
+      "url": "https://technews.tw/2026/12/03/double-sieve/",
+      "publishedAt": "2026-12-03T06:16:13Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "7597e5e2544b8594",
+      "related": []
+    },
+    {
+      "id": "9be2441b615c6134",
+      "title": "蘋果、OpenAI 等八大科技巨頭罕見聯手，力挺美政府加速推動後量子密碼標準",
+      "url": "https://infosecu.technews.tw/2026/12/03/us-post-quantum-cryptography/",
+      "publishedAt": "2026-12-03T06:10:30Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "9be2441b615c6134",
+      "related": []
+    },
+    {
+      "id": "28682fa16ea49075",
+      "title": "防堵晶片換標籤走私漏洞，專家：台廠應導入機器視覺辨識機制",
+      "url": "https://technews.tw/2026/12/03/taiwanese-manufacturers-urged-to-adopt-machine-vision-to-prevent-chip-origin-fraud/",
+      "publishedAt": "2026-12-03T06:00:33Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "28682fa16ea49075",
+      "related": []
+    },
+    {
+      "id": "6b5c1d74bddc7c61",
+      "title": "AI 代理加速資安攻防，駭客鎖定漏洞最快僅 87 秒",
+      "url": "https://infosecu.technews.tw/2026/12/03/ai-agents-accelerate-cybersecurity-hackers-target-vulnerabilities-87-seconds/",
+      "publishedAt": "2026-12-03T06:00:10Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "6b5c1d74bddc7c61",
+      "related": []
+    },
+    {
+      "id": "d1cdd0edff424931",
+      "title": "邁威爾 CEO 稱專用 UALink 交換器沒市場 Astera 崩",
+      "url": "https://finance.technews.tw/2026/12/03/marvell-ceo-says-ualink-switches-have-no-market-sending-astera-shares-tumbling/",
+      "publishedAt": "2026-12-03T05:40:51Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "d1cdd0edff424931",
+      "related": []
+    },
+    {
+      "id": "6b8dc76d3bbf1969",
+      "title": "電網還沒到位？AI 資料中心走向先發電、後併網",
+      "url": "https://technews.tw/2026/12/03/ai-data-centers-generate-own-power-grid-not-ready/",
+      "publishedAt": "2026-12-03T05:31:46Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "6b8dc76d3bbf1969",
+      "related": []
+    },
+    {
+      "id": "b4411163c6e6001a",
+      "title": "議員爆輝達併邁倫科技與中共祕密協議，承諾不將關鍵技術移美",
+      "url": "https://technews.tw/2026/12/03/councilor-nvidia-secret-agreement-ccp-mellanox-no-tech-transfer-us/",
+      "publishedAt": "2026-12-03T05:30:37Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b4411163c6e6001a",
+      "related": []
+    },
+    {
+      "id": "c912ab9cec1cbe7f",
+      "title": "佳世達醫療科技展秀三大 AI 科技！董座陳其宏曝藥局邁向「超商化」整併",
+      "url": "https://finance.technews.tw/2026/12/03/pharmacies/",
+      "publishedAt": "2026-12-03T05:21:19Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "c912ab9cec1cbe7f",
+      "related": []
+    },
+    {
+      "id": "5c5e39492bb145b7",
+      "title": "資料中心客戶「現在」就要貨 Sandisk 不擔心現貨價跌",
+      "url": "https://technews.tw/2026/12/03/sandisk-in-spotlight-as-ceo-cautions-against-declining-nand-spot-prices-at-ubs-event/",
+      "publishedAt": "2026-12-03T04:50:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5c5e39492bb145b7",
+      "related": []
+    },
+    {
+      "id": "28d09a244b6dd8fe",
+      "title": "AI 耗電有解？AWS 攜新創向腦細胞取經、AI 生成快 10 倍",
+      "url": "https://technews.tw/2026/12/03/mischief-1-aws-tbc/",
+      "publishedAt": "2026-12-03T04:40:03Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "28d09a244b6dd8fe",
+      "related": []
+    },
     {
       "id": "268829f0a5cc30c9",
       "title": "Docker沙箱存在漏洞，攻擊者可利用惡意AI代理套件更新竊取開發者API憑證",
@@ -167,136 +277,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "101b7916f99004aa",
-      "related": []
-    },
-    {
-      "id": "adecdb0150455e75",
-      "title": "當 Apple Intelligence 遇上輔助使用，AI 如何協助身心障礙父母育兒？",
-      "url": "https://technews.tw/2026/12/02/2026-apple-idpd/",
-      "publishedAt": "2026-12-02T14:00:20Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "adecdb0150455e75",
-      "related": []
-    },
-    {
-      "id": "9ee0fe324c6034f0",
-      "title": "YouTube 年度回顧全球上線，熱門創作者、音樂影片一次看",
-      "url": "https://technews.tw/2026/12/02/youtube-recap-2026-is-rolling-out-globally/",
-      "publishedAt": "2026-12-02T10:49:01Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "9ee0fe324c6034f0",
-      "related": []
-    },
-    {
-      "id": "c4fe765af5bd483d",
-      "title": "AWS 擴大自研 Graviton5 布局，促 Arm 伺服器市占年底有望破 60%",
-      "url": "https://technews.tw/2026/12/02/aws-graviton5-arm/",
-      "publishedAt": "2026-12-02T10:04:37Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c4fe765af5bd483d",
-      "related": []
-    },
-    {
-      "id": "b50540ee394a0ff2",
-      "title": "DeepSeek 開源昇騰推理程式碼，軟硬整合助攻中國 AI 轉向本土算力",
-      "url": "https://technews.tw/2026/12/02/deepseek-open-sources-code-to-run-ai-models-on-huawei-chips-amid-us-nvidia-scrutiny/",
-      "publishedAt": "2026-12-02T10:00:19Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b50540ee394a0ff2",
-      "related": []
-    },
-    {
-      "id": "87ead0c0dded9b88",
-      "title": "黃仁勳赴聽證會免驚！多頭總司令張錫喊台股落入委屈價 2027 年拚 6 萬",
-      "url": "https://finance.technews.tw/2026/12/02/price-of-injustice/",
-      "publishedAt": "2026-12-02T09:56:07Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "87ead0c0dded9b88",
-      "related": []
-    },
-    {
-      "id": "f07ea162e7074523",
-      "title": "精湛印度訂單助 11 月營收增 34.5%！明年子公司再添中國被動元件業務",
-      "url": "https://finance.technews.tw/2026/12/02/fastener-sorting-machine/",
-      "publishedAt": "2026-12-02T09:22:59Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f07ea162e7074523",
-      "related": []
-    },
-    {
-      "id": "c35c8d73dc50bb47",
-      "title": "西門子與輝達打造 100 MW 資料中心藍圖，電力部署時間最多縮短 50%",
-      "url": "https://technews.tw/2026/12/02/siemens-nvidia-100mw-datacenter-blueprint-power-deployment-50-percent/",
-      "publishedAt": "2026-12-02T09:16:40Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c35c8d73dc50bb47",
-      "related": []
-    },
-    {
-      "id": "2bc0afb5742d9b5c",
-      "title": "Google 駁斥出售 TPU 導致落後說，強調持續投入 AI 研發",
-      "url": "https://technews.tw/2026/12/02/google-denies-tpu-sales-put-it-at-a-disadvantage/",
-      "publishedAt": "2026-12-02T09:10:03Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2bc0afb5742d9b5c",
-      "related": []
-    },
-    {
-      "id": "05e9b7f7bf5456fa",
-      "title": "玖鼎前三季賺 2.88 元！明年手握 11.8 億台電訂單、攜東邦攻日本換表標案",
-      "url": "https://finance.technews.tw/2026/12/02/jemic/",
-      "publishedAt": "2026-12-02T08:51:10Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "05e9b7f7bf5456fa",
-      "related": []
-    },
-    {
-      "id": "0f99c123814a304e",
-      "title": "個資外洩暴增 31 倍，日本大創 23 元「密碼管理筆記本」被搶到斷貨",
-      "url": "https://infosecu.technews.tw/2026/12/02/data-leaks-surge-daiso-password-notebook-sells-out/",
-      "publishedAt": "2026-12-02T08:50:21Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "0f99c123814a304e",
-      "related": []
-    },
-    {
-      "id": "bf938c46f4b613ec",
-      "title": "美議員：川普要求輝達捐款蓋宴會廳，數月後准 H200 晶片銷中",
-      "url": "https://technews.tw/2026/12/02/us-lawmaker-trump-nvidia-donation-approves-h200-china/",
-      "publishedAt": "2026-12-02T08:40:27Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "bf938c46f4b613ec",
-      "related": []
-    },
-    {
-      "id": "068c9c6c8b4853eb",
-      "title": "智通投資 SKYVAST 卡位馬國 AIDC 聚落！威剛長約先鎖死過半容量",
-      "url": "https://finance.technews.tw/2026/12/02/skyvast/",
-      "publishedAt": "2026-12-02T08:36:31Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "068c9c6c8b4853eb",
-      "related": []
-    },
-    {
-      "id": "b15620b8fa716ff5",
-      "title": "告別盲目快轉，NBA 推 AI 戰報幫跨時區球迷挑重播",
-      "url": "https://technews.tw/2026/12/02/nba-ai-recaps-cross-time-zone-fans/",
-      "publishedAt": "2026-12-02T08:30:45Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b15620b8fa716ff5",
       "related": []
     }
   ]
