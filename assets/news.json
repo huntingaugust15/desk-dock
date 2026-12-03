@@ -1,24 +1,44 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T22:49:00Z",
-  "contentUpdatedAt": "2026-12-02T22:49:00Z",
+  "generatedAt": "2026-12-03T00:59:14Z",
+  "contentUpdatedAt": "2026-12-03T00:59:14Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-02T22:49:00Z",
+      "lastSuccess": "2026-12-03T00:59:14Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-02T22:49:00Z",
+      "lastSuccess": "2026-12-03T00:59:14Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "488d3c14f74de109",
+      "title": "賽門鐵克揭2027年資安威脅趨勢，AI自主攻擊、憑證竊取與影子AI成焦點",
+      "url": "https://www.ithome.com.tw/news/180952",
+      "publishedAt": "2026-12-03T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "488d3c14f74de109",
+      "related": []
+    },
+    {
+      "id": "0c5e60e555e35e5d",
+      "title": "卡巴斯基揭2027年AI資安趨勢，AI代理降低網路攻擊技術門檻，vibe coding衍生企業內部供應鏈風險",
+      "url": "https://www.ithome.com.tw/news/180942",
+      "publishedAt": "2026-12-03T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "0c5e60e555e35e5d",
+      "related": []
+    },
     {
       "id": "adecdb0150455e75",
       "title": "當 Apple Intelligence 遇上輔助使用，AI 如何協助身心障礙父母育兒？",
@@ -277,26 +297,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "54d5810305d54f92",
-      "related": []
-    },
-    {
-      "id": "24cc8f5abefa76a3",
-      "title": "日本大型發電公司JERA證實遭駭客入侵，428筆資料外流但供電未受影響",
-      "url": "https://www.ithome.com.tw/news/180967",
-      "publishedAt": "2026-12-01T21:12:38Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "24cc8f5abefa76a3",
-      "related": []
-    },
-    {
-      "id": "53dc04dcba0de229",
-      "title": "英國將派遣AI專家進駐5個地方政府，利用AI與跨機關資料共享改造公共服務",
-      "url": "https://www.ithome.com.tw/news/180961",
-      "publishedAt": "2026-12-01T20:12:55Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "53dc04dcba0de229",
       "related": []
     }
   ]
