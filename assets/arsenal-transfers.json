@@ -1,20 +1,27 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T14:19:43Z",
+  "generatedAt": "2026-12-04T15:38:33Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-04T14:19:43Z"
+      "checkedAt": "2026-12-04T15:38:33Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-04T14:19:43Z"
+      "checkedAt": "2026-12-04T15:38:33Z"
     }
   ],
   "partial": false,
   "articles": [
+    {
+      "id": "d95ae025b2301df0",
+      "title": "Arteta shuts down Dowman loan talk & issues derby fitness update",
+      "url": "https://arseblog.news/2026/12/dowman-nld-fitness-update/",
+      "publishedAt": "2026-12-04T14:30:01Z",
+      "source": "Arseblog"
+    },
     {
       "id": "5403e4420de20b1e",
       "title": "Arsenal latest: No plans to send Dowman on loan, says Arteta",
