@@ -1,164 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T19:03:57Z",
-  "contentUpdatedAt": "2026-12-04T19:03:57Z",
+  "generatedAt": "2026-12-04T20:11:31Z",
+  "contentUpdatedAt": "2026-12-04T20:11:31Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-04T19:03:57Z",
+      "lastSuccess": "2026-12-04T20:11:31Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-04T19:03:57Z",
+      "lastSuccess": "2026-12-04T20:11:31Z",
       "ok": true
     }
   ],
   "articles": [
-    {
-      "id": "6a1d5d6d419f6c02",
-      "title": "AI 業者租用過多算力，開始轉售閒置 GPU",
-      "url": "https://finance.technews.tw/2026/12/04/some-ai-devs-are-realizing-they-rented-way-too-much-compute-want-to-resell-it/",
-      "publishedAt": "2026-12-04T07:30:13Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6a1d5d6d419f6c02",
-      "related": []
-    },
-    {
-      "id": "9746d0cccbbf944f",
-      "title": "駁 AI 泡沫化，AWS 高層：AI 代理推升算力需求、趨勢加速",
-      "url": "https://technews.tw/2026/12/04/aws-exec-ai-agents-drive-computing-demand/",
-      "publishedAt": "2026-12-04T07:25:12Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "9746d0cccbbf944f",
-      "related": []
-    },
-    {
-      "id": "2fcba15acdc48d43",
-      "title": "OpenAI 公開 AI 對齊三大評測機制，模型越聰明越容易出現「評測感知」",
-      "url": "https://technews.tw/2026/12/04/openai-ai-alignment-evaluation/",
-      "publishedAt": "2026-12-04T07:20:52Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2fcba15acdc48d43",
-      "related": []
-    },
-    {
-      "id": "326b7c9c7eb277b8",
-      "title": "比特幣升級恐耗數年、存亡拉警報 Strategy 慘套牢",
-      "url": "https://finance.technews.tw/2026/12/04/bitcoin-upgrade-years-survival-alarm-strategy-heavy-losses/",
-      "publishedAt": "2026-12-04T07:15:19Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "326b7c9c7eb277b8",
-      "related": []
-    },
-    {
-      "id": "c879ce2c752684dd",
-      "title": "AWS 蓋機房像寫軟體，資料中心建置期縮至 12 個月",
-      "url": "https://technews.tw/2026/12/04/aws-data-center-construction-12-months/",
-      "publishedAt": "2026-12-04T07:10:17Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c879ce2c752684dd",
-      "related": []
-    },
-    {
-      "id": "cffecfe37d40d268",
-      "title": "後量子加密告急 銀行恐需巨資升級、吃光 AI 紅利",
-      "url": "https://infosecu.technews.tw/2026/12/04/banks-brace-for-multibillion-dollar-bill-to-accelerate-cyber-security-overhaul/",
-      "publishedAt": "2026-12-04T07:00:45Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "cffecfe37d40d268",
-      "related": []
-    },
-    {
-      "id": "b41d81dc92422a80",
-      "title": "黃仁勳陷爭議股價重挫，傳輝達加碼股票獎勵留住人才",
-      "url": "https://finance.technews.tw/2026/12/04/jensen-huang-controversy-stock-drop-nvidia-talent-retention/",
-      "publishedAt": "2026-12-04T06:50:14Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b41d81dc92422a80",
-      "related": []
-    },
-    {
-      "id": "fab0dcbe0b8d0307",
-      "title": "金融業警惕斷網風險 傳真機、Nokia 手機成備案",
-      "url": "https://finance.technews.tw/2026/12/04/amundi-warns-of-internet-outage-risks-turns-to-fax-machines-and-basic-phones-as-backup/",
-      "publishedAt": "2026-12-04T06:40:35Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "fab0dcbe0b8d0307",
-      "related": []
-    },
-    {
-      "id": "9b5ca12dc987025f",
-      "title": "傳黃仁勳曾擁美國高階安全許可，可接觸國家核武機密",
-      "url": "https://technews.tw/2026/12/04/jensen-huang-security-clearance-nuclear-secrets/",
-      "publishedAt": "2026-12-04T06:35:13Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "9b5ca12dc987025f",
-      "related": []
-    },
-    {
-      "id": "528a36a94ac18dda",
-      "title": "台灣主權 AI 語料庫規模增約 10 倍，鴻海等業者申請使用",
-      "url": "https://technews.tw/2026/12/04/taiwan-sovereign-ai-corpus-10x-growth-hon-hai-applications/",
-      "publishedAt": "2026-12-04T06:30:20Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "528a36a94ac18dda",
-      "related": []
-    },
-    {
-      "id": "c82f36ab07a27125",
-      "title": "黃仁勳赴美參院作證，手寫備忘紙條「嚴重錯誤」曝光",
-      "url": "https://technews.tw/2026/12/04/jensen-huang-senate-testimony-handwritten-note-mistake/",
-      "publishedAt": "2026-12-04T06:25:06Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c82f36ab07a27125",
-      "related": []
-    },
-    {
-      "id": "036bf583a9085fc1",
-      "title": "科技巨頭促升級加密技術，AWS：自研晶片早已就緒",
-      "url": "https://technews.tw/2026/12/04/tech-giants-push-encryption-upgrades-aws-custom-chips-ready/",
-      "publishedAt": "2026-12-04T06:20:20Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "036bf583a9085fc1",
-      "related": []
-    },
-    {
-      "id": "1996546b342b4f8e",
-      "title": "MiniMax 今盤中飆近 48%，M4 搭華為昇騰效能亮眼",
-      "url": "https://technews.tw/2026/12/04/minimax-m4/",
-      "publishedAt": "2026-12-04T06:15:40Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "1996546b342b4f8e",
-      "related": []
-    },
-    {
-      "id": "ba8e9c083fad8918",
-      "title": "AI 疑慮已反映 花旗看好明年美股上探 8,300 點",
-      "url": "https://finance.technews.tw/2026/12/04/ai-concerns-priced-in-citi-bullish-us-stocks-8300/",
-      "publishedAt": "2026-12-04T06:10:17Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ba8e9c083fad8918",
-      "related": []
-    },
     {
       "id": "00b051fae573a21c",
       "title": "英國擬禁止公共部門及關鍵基礎設施支付勒索贖金",
@@ -280,6 +140,16 @@
       "related": []
     },
     {
+      "id": "04f7ae0b1cae9e0d",
+      "title": "瑞薩傳收購夏普龜山第 2 工廠、生產 AI 半導體",
+      "url": "https://technews.tw/2026/12/04/renesas-set-to-buy-shuttered-sharp-lcd-plant-to-make-chips-for-ai-servers/",
+      "publishedAt": "2026-12-04T00:15:27Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "04f7ae0b1cae9e0d",
+      "related": []
+    },
+    {
       "id": "0c5f14d6b69179d6",
       "title": "歐盟初步認定Meta防堵詐騙廣告不力，最高恐罰全球年營收6%",
       "url": "https://www.ithome.com.tw/news/181009",
@@ -307,6 +177,106 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "b0b4fb1ace80f15d",
+      "related": []
+    },
+    {
+      "id": "4f7dfb88302a49d6",
+      "title": "銀行砸重金買 AI 監控卻卡關，「資料未整頓、人才沒轉型」成兩大隱形瓶頸",
+      "url": "https://finance.technews.tw/2026/12/04/banking-ai-transformation-challenges/",
+      "publishedAt": "2026-12-04T00:10:15Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "4f7dfb88302a49d6",
+      "related": []
+    },
+    {
+      "id": "f089bf4e5531c44d",
+      "title": "整合超導電路與商用 CMOS 技術，imec、Great Sky 合作開發超導 AI 晶片",
+      "url": "https://technews.tw/2026/12/04/great-sky-imec-superconducting-ai-chips/",
+      "publishedAt": "2026-12-04T00:04:35Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f089bf4e5531c44d",
+      "related": []
+    },
+    {
+      "id": "7623aef9476eb809",
+      "title": "台灣 GDP 成長率上看 13.28%，AI 紅利為何未必人人有感？",
+      "url": "https://finance.technews.tw/2026/12/04/taiwan-gdp-growth-13-28-percent-ai-dividend-not-everyone/",
+      "publishedAt": "2026-12-04T00:00:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "7623aef9476eb809",
+      "related": []
+    },
+    {
+      "id": "bea186ca26ab08d4",
+      "title": "農業廢棄物改送生質能源廠，印度燒稻草大減",
+      "url": "https://technews.tw/2026/12/04/indian-farmers-sell-paddy-stubble-to-biomass-firms-reduce-burning/",
+      "publishedAt": "2026-12-03T23:30:59Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "bea186ca26ab08d4",
+      "related": []
+    },
+    {
+      "id": "f700e22ede098b36",
+      "title": "新創 Alike 完成 550 萬美元種子輪募資，串接 Claude Code 與 Cursor 建立 AI 代理協作機制",
+      "url": "https://technews.tw/2026/12/04/alike-ai-agent-collaboration/",
+      "publishedAt": "2026-12-03T23:20:41Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f700e22ede098b36",
+      "related": []
+    },
+    {
+      "id": "b4c2f8652120c7f4",
+      "title": "更新 iOS 版 Google Authenticator 5.2.2 會當機，官方修補前請關閉 App 自動更新",
+      "url": "https://technews.tw/2026/12/04/google-authenticator-update-crashes-on-ios-while-new-translate-icon-rolls-out/",
+      "publishedAt": "2026-12-03T23:10:36Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b4c2f8652120c7f4",
+      "related": []
+    },
+    {
+      "id": "b8fd4dadc5bb0ca7",
+      "title": "台積電 CoPoS 封裝趨勢，材料布局面板級聚醯亞胺挺台系設備與檢測商機",
+      "url": "https://finance.technews.tw/2026/12/04/tsmc-copos-packaging-trends/",
+      "publishedAt": "2026-12-03T23:00:35Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b8fd4dadc5bb0ca7",
+      "related": []
+    },
+    {
+      "id": "a017d57e2b514ac1",
+      "title": "無人僚機邁向服役，美國空軍中將擔心飛行員被資料淹沒",
+      "url": "https://technews.tw/2026/12/04/usaf-general-worrys-that-cca-swarms-will-flood-pilots-with-too-much-info/",
+      "publishedAt": "2026-12-03T23:00:33Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "a017d57e2b514ac1",
+      "related": []
+    },
+    {
+      "id": "5f0da1de40d8e285",
+      "title": "Gemini 代理新增「電商購物」與「代打電話」，擴大 AI 代理場景",
+      "url": "https://technews.tw/2026/12/04/gemini-agents-new-e-commerce-shopping-phone-calls-expand-ai-scenarios/",
+      "publishedAt": "2026-12-03T23:00:04Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5f0da1de40d8e285",
+      "related": []
+    },
+    {
+      "id": "b46288a6a1a5bfbb",
+      "title": "台積電先進製程布局再跨一步！龍潭科學園區三期核定，目標 2028 年底取得用地",
+      "url": "https://technews.tw/2026/12/03/phase-3-of-longtan-science-park-approved/",
+      "publishedAt": "2026-12-03T12:15:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b46288a6a1a5bfbb",
       "related": []
     }
   ]
