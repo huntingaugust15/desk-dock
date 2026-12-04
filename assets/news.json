@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T05:10:55Z",
-  "contentUpdatedAt": "2026-12-04T05:10:55Z",
+  "generatedAt": "2026-12-04T06:33:04Z",
+  "contentUpdatedAt": "2026-12-04T06:33:04Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-04T05:10:55Z",
+      "lastSuccess": "2026-12-04T06:33:04Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-04T05:10:55Z",
+      "lastSuccess": "2026-12-04T06:33:04Z",
       "ok": true
     }
   ],
@@ -130,6 +130,16 @@
       "related": []
     },
     {
+      "id": "04f7ae0b1cae9e0d",
+      "title": "瑞薩傳收購夏普龜山第 2 工廠、生產 AI 半導體",
+      "url": "https://technews.tw/2026/12/04/renesas-set-to-buy-shuttered-sharp-lcd-plant-to-make-chips-for-ai-servers/",
+      "publishedAt": "2026-12-04T00:15:27Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "04f7ae0b1cae9e0d",
+      "related": []
+    },
+    {
       "id": "0c5f14d6b69179d6",
       "title": "歐盟初步認定Meta防堵詐騙廣告不力，最高恐罰全球年營收6%",
       "url": "https://www.ithome.com.tw/news/181009",
@@ -170,103 +180,103 @@
       "related": []
     },
     {
-      "id": "3797d2d3170ee62b",
+      "id": "4f7dfb88302a49d6",
+      "title": "銀行砸重金買 AI 監控卻卡關，「資料未整頓、人才沒轉型」成兩大隱形瓶頸",
+      "url": "https://finance.technews.tw/2026/12/04/banking-ai-transformation-challenges/",
+      "publishedAt": "2026-12-04T00:10:15Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "4f7dfb88302a49d6",
+      "related": []
+    },
+    {
+      "id": "f089bf4e5531c44d",
+      "title": "整合超導電路與商用 CMOS 技術，imec、Great Sky 合作開發超導 AI 晶片",
+      "url": "https://technews.tw/2026/12/04/great-sky-imec-superconducting-ai-chips/",
+      "publishedAt": "2026-12-04T00:04:35Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f089bf4e5531c44d",
+      "related": []
+    },
+    {
+      "id": "7623aef9476eb809",
+      "title": "台灣 GDP 成長率上看 13.28%，AI 紅利為何未必人人有感？",
+      "url": "https://finance.technews.tw/2026/12/04/taiwan-gdp-growth-13-28-percent-ai-dividend-not-everyone/",
+      "publishedAt": "2026-12-04T00:00:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "7623aef9476eb809",
+      "related": []
+    },
+    {
+      "id": "bea186ca26ab08d4",
+      "title": "農業廢棄物改送生質能源廠，印度燒稻草大減",
+      "url": "https://technews.tw/2026/12/04/indian-farmers-sell-paddy-stubble-to-biomass-firms-reduce-burning/",
+      "publishedAt": "2026-12-03T23:30:59Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "bea186ca26ab08d4",
+      "related": []
+    },
+    {
+      "id": "f700e22ede098b36",
+      "title": "新創 Alike 完成 550 萬美元種子輪募資，串接 Claude Code 與 Cursor 建立 AI 代理協作機制",
+      "url": "https://technews.tw/2026/12/04/alike-ai-agent-collaboration/",
+      "publishedAt": "2026-12-03T23:20:41Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f700e22ede098b36",
+      "related": []
+    },
+    {
+      "id": "b4c2f8652120c7f4",
+      "title": "更新 iOS 版 Google Authenticator 5.2.2 會當機，官方修補前請關閉 App 自動更新",
+      "url": "https://technews.tw/2026/12/04/google-authenticator-update-crashes-on-ios-while-new-translate-icon-rolls-out/",
+      "publishedAt": "2026-12-03T23:10:36Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b4c2f8652120c7f4",
+      "related": []
+    },
+    {
+      "id": "b8fd4dadc5bb0ca7",
+      "title": "台積電 CoPoS 封裝趨勢，材料布局面板級聚醯亞胺挺台系設備與檢測商機",
+      "url": "https://finance.technews.tw/2026/12/04/tsmc-copos-packaging-trends/",
+      "publishedAt": "2026-12-03T23:00:35Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b8fd4dadc5bb0ca7",
+      "related": []
+    },
+    {
+      "id": "a017d57e2b514ac1",
+      "title": "無人僚機邁向服役，美國空軍中將擔心飛行員被資料淹沒",
+      "url": "https://technews.tw/2026/12/04/usaf-general-worrys-that-cca-swarms-will-flood-pilots-with-too-much-info/",
+      "publishedAt": "2026-12-03T23:00:33Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "a017d57e2b514ac1",
+      "related": []
+    },
+    {
+      "id": "5f0da1de40d8e285",
+      "title": "Gemini 代理新增「電商購物」與「代打電話」，擴大 AI 代理場景",
+      "url": "https://technews.tw/2026/12/04/gemini-agents-new-e-commerce-shopping-phone-calls-expand-ai-scenarios/",
+      "publishedAt": "2026-12-03T23:00:04Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5f0da1de40d8e285",
+      "related": []
+    },
+    {
+      "id": "b46288a6a1a5bfbb",
       "title": "台積電先進製程布局再跨一步！龍潭科學園區三期核定，目標 2028 年底取得用地",
-      "url": "https://finance.technews.tw/2026/12/03/phase-3-of-longtan-science-park-approved/",
+      "url": "https://technews.tw/2026/12/03/phase-3-of-longtan-science-park-approved/",
       "publishedAt": "2026-12-03T12:15:57Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "3797d2d3170ee62b",
-      "related": []
-    },
-    {
-      "id": "3c567121c2a3cc49",
-      "title": "記憶體頻寬持續卡關！特斯拉傳取消車用 AI4.5 晶片，可能以 AI5 / AI6 補位",
-      "url": "https://technews.tw/2026/12/03/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues/",
-      "publishedAt": "2026-12-03T10:00:02Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "3c567121c2a3cc49",
-      "related": []
-    },
-    {
-      "id": "8913e551fe0ac2ca",
-      "title": "2027 年 AI 資本支出暴增六成！大華銀投信點名六大關鍵零組件受惠",
-      "url": "https://finance.technews.tw/2026/12/03/optical-communication/",
-      "publishedAt": "2026-12-03T09:36:32Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "8913e551fe0ac2ca",
-      "related": []
-    },
-    {
-      "id": "ac55fd0a671dd489",
-      "title": "AI 規模化部署不只需要算力，「存力」也成企業投資重點",
-      "url": "https://finance.technews.tw/2026/12/03/netapp-insight-taipei-2026-ai/",
-      "publishedAt": "2026-12-03T09:26:54Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ac55fd0a671dd489",
-      "related": []
-    },
-    {
-      "id": "0ef27237276e5d41",
-      "title": "企業 AI 代理部署速度超越資安治理，僅 2% 導入專屬身分安全工具",
-      "url": "https://finance.technews.tw/2026/12/03/sailpoint-identity-security-2/",
-      "publishedAt": "2026-12-03T09:17:47Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "0ef27237276e5d41",
-      "related": []
-    },
-    {
-      "id": "5abe923d188855c8",
-      "title": "年增 365%！南亞科 11 月營收續刷新高，屏東 3D 晶圓封測廠動土",
-      "url": "https://technews.tw/2026/12/03/nanya-2026-11-renenue/",
-      "publishedAt": "2026-12-03T09:03:15Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5abe923d188855c8",
-      "related": []
-    },
-    {
-      "id": "14f787124eade072",
-      "title": "後量子加密成關鍵 美促 AI、晶片商升級 SEALSQ 飆",
-      "url": "https://infosecu.technews.tw/2026/12/03/trump-plans-to-accelerate-pqc-sending-sealsq-shares-surging/",
-      "publishedAt": "2026-12-03T08:40:28Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "14f787124eade072",
-      "related": []
-    },
-    {
-      "id": "19e82d9147ed2e47",
-      "title": "AI 次世代基因定序解密上百癌症基因！柏瑞醫癌症精準檢測落地三總、高醫",
-      "url": "https://technews.tw/2026/12/03/ai-ngs/",
-      "publishedAt": "2026-12-03T08:32:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "19e82d9147ed2e47",
-      "related": []
-    },
-    {
-      "id": "56fdb34d3481fc88",
-      "title": "AI 機器人進醫院最大瓶頸竟是電梯？AI 創新獎三強揭智慧醫療落地難題",
-      "url": "https://technews.tw/2026/12/03/innozone/",
-      "publishedAt": "2026-12-03T08:09:43Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "56fdb34d3481fc88",
-      "related": []
-    },
-    {
-      "id": "94c2fab5ec9825fb",
-      "title": "XBOX 開放零售主機當開發機，取消概念審核加速遊戲上架",
-      "url": "https://ccc.technews.tw/2026/12/03/game-makers-can-now-build-and-test-games-on-the-xbox-they-already-own/",
-      "publishedAt": "2026-12-03T08:00:51Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "94c2fab5ec9825fb",
+      "clusterId": "b46288a6a1a5bfbb",
       "related": []
     }
   ]
