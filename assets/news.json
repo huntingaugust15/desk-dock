@@ -1,152 +1,112 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T15:46:19Z",
-  "contentUpdatedAt": "2026-12-05T15:46:19Z",
+  "generatedAt": "2026-12-05T16:49:35Z",
+  "contentUpdatedAt": "2026-12-05T16:49:35Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-05T15:46:19Z",
+      "lastSuccess": "2026-12-05T16:49:35Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-05T15:46:19Z",
+      "lastSuccess": "2026-12-05T16:49:35Z",
       "ok": true
     }
   ],
   "articles": [
     {
+      "id": "286b6cb33fa25039",
+      "title": "AI 應用建構工具改寫軟體誕生方式，非工程師也能開發迫使企業重塑資安防線",
+      "url": "https://finance.technews.tw/2026/12/05/ai-app-builders-rewrite-software-creation-non-engineers-cybersecurity/",
+      "publishedAt": "2026-12-05T08:00:09Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "286b6cb33fa25039",
+      "related": []
+    },
+    {
+      "id": "b1913b9feb7430f3",
+      "title": "一邊華府拷問黃仁勳、一邊川普挺台積電！鳳凰城 2,650 億美元擴建大典登場，五大看點一次掌握",
+      "url": "https://technews.tw/2026/12/05/tsmc-expansion-ceremony-phoenix-highlights-chip-landscape/",
+      "publishedAt": "2026-12-05T07:30:38Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b1913b9feb7430f3",
+      "related": []
+    },
+    {
+      "id": "53a74fbc779cd8bb",
+      "title": "沉睡近 17 年的 300 枚比特幣轉址，研究：較像為量子風險升級保管",
+      "url": "https://infosecu.technews.tw/2026/12/05/bitcoin-dormant-for-nearly-17-years-moves-possibly-to-reduce-quantum-risks/",
+      "publishedAt": "2026-12-05T05:30:42Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "53a74fbc779cd8bb",
+      "related": []
+    },
+    {
+      "id": "54aa37557ab6dd06",
+      "title": "智慧手錶的睡眠數據準不準？研究：判斷睡著或清醒很可靠，睡眠分期仍有落差",
+      "url": "https://technews.tw/2026/12/05/the-accuracy-of-fitbit-apple-watch-and-other-sleep-trackers-might-surprise-you/",
+      "publishedAt": "2026-12-05T05:00:00Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "54aa37557ab6dd06",
+      "related": []
+    },
+    {
+      "id": "eadca6c8c1a2f683",
+      "title": "台積電在美投資累計 2,650 億美元！魏哲家幽默回：每見一次面，就得追加 1,000 億美元",
+      "url": "https://technews.tw/2026/12/05/tsmc-arizona-fab-21-p5/",
+      "publishedAt": "2026-12-05T03:48:35Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "eadca6c8c1a2f683",
+      "related": []
+    },
+    {
       "id": "45cb7c6cc7c6714f",
       "title": "數產署釐清AI語音資料集爭議，示範語料未用於模型訓練，修正授權資訊後改採CC0重新釋出",
       "url": "https://www.ithome.com.tw/news/181049",
-      "publishedAt": "2026-12-05T03:12:49Z",
+      "publishedAt": "2026-12-05T03:12:01Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "45cb7c6cc7c6714f",
       "related": []
     },
     {
-      "id": "76f6dce9d72d93ae",
-      "title": "神盾以換股加現金收購創星電路設計 95% 股權，搶攻 AI 與智慧記憶體版圖",
-      "url": "https://finance.technews.tw/2026/12/04/egis-acquires-95-stake-in-chuangxing-circuit-design-via-stock-and-cash-deal/",
-      "publishedAt": "2026-12-04T13:20:20Z",
+      "id": "cf5b4d9e61d8e7a4",
+      "title": "「沒多餘晶圓了！」魏哲家幽默點名三大設備商：先找他們要設備",
+      "url": "https://technews.tw/2026/12/05/tsmc-cc-wei-talk-about-the-supply-chain-shortage/",
+      "publishedAt": "2026-12-05T03:08:59Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "76f6dce9d72d93ae",
+      "clusterId": "cf5b4d9e61d8e7a4",
       "related": []
     },
     {
-      "id": "3e92b14dc364f8d0",
-      "title": "馬斯克再挺哥們！嘲諷黃仁勳國會聽證會根本是作秀，若自己上場會格外精彩",
-      "url": "https://finance.technews.tw/2026/12/04/mocking-jensen-huangs-congressional-hearing-as-nothing-more-than-a-stunt/",
-      "publishedAt": "2026-12-04T11:15:03Z",
+      "id": "ba339c81f705275e",
+      "title": "Lawsnote 二審逆轉全部無罪！法院認定法規沿革不具創作性，一審 1 億元賠償一併駁回",
+      "url": "https://technews.tw/2026/12/05/lawsnote-found-not-guilty-on-all-charges-in-appeal-trial/",
+      "publishedAt": "2026-12-05T03:00:41Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "3e92b14dc364f8d0",
+      "clusterId": "ba339c81f705275e",
       "related": []
     },
     {
-      "id": "6b41c553b654f1f1",
-      "title": "吳東亮領台新新光金 8 地標聖誕點燈！銀行整併前林淑真籲防詐「認明官網」",
-      "url": "https://finance.technews.tw/2026/12/04/verify-the-official-website/",
-      "publishedAt": "2026-12-04T10:21:36Z",
+      "id": "e738dd840e64be70",
+      "title": "黃仁勳 12/10 再赴國會！將出席眾議院情報委員會閉門聽證",
+      "url": "https://technews.tw/2026/12/05/jensen-huang-1210-congress/",
+      "publishedAt": "2026-12-05T02:42:58Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "6b41c553b654f1f1",
-      "related": []
-    },
-    {
-      "id": "0f526c62b9668879",
-      "title": "Anthropic 論文並未破解 RSA 加密！掀網路風波後反加速後量子密碼遷移",
-      "url": "https://infosecu.technews.tw/2026/12/04/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies/",
-      "publishedAt": "2026-12-04T09:50:26Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "0f526c62b9668879",
-      "related": []
-    },
-    {
-      "id": "bd044284bdbc0b01",
-      "title": "台積電獲准赴日投資 18.8 億美元，與 Sony 合攻影像感測器",
-      "url": "https://finance.technews.tw/2026/12/04/tsmc-approved-japan-investment-sony-image-sensors/",
-      "publishedAt": "2026-12-04T09:40:48Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "bd044284bdbc0b01",
-      "related": []
-    },
-    {
-      "id": "e02a590662f64fec",
-      "title": "NAND 景氣復甦卻未受惠！SK 海力士市占、獲利與產能布局全面落後",
-      "url": "https://finance.technews.tw/2026/12/04/fails-to-benefit-despite-nand-market-recovery/",
-      "publishedAt": "2026-12-04T08:45:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "e02a590662f64fec",
-      "related": []
-    },
-    {
-      "id": "b0cfc5a0b489c00c",
-      "title": "馬斯克鬆口 Optimus 最快 2027 年見，挪出 Model S / X 產能拚年產百萬台",
-      "url": "https://finance.technews.tw/2026/12/04/tesla-optimus-mass-production-2027/",
-      "publishedAt": "2026-12-04T08:30:46Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b0cfc5a0b489c00c",
-      "related": []
-    },
-    {
-      "id": "ad549f8a44a6ae30",
-      "title": "川普政府 AI 任務小組訂安全期限，六大實驗室年底前須聘外部稽核",
-      "url": "https://technews.tw/2026/12/04/white-house-ai-accord-first-safety-deadlines-set/",
-      "publishedAt": "2026-12-04T08:20:00Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ad549f8a44a6ae30",
-      "related": []
-    },
-    {
-      "id": "a002b1117009dc92",
-      "title": "英特爾先進封裝 EMIB、Foveros 與玻璃載板並進，CPO 規劃三代技術藍圖",
-      "url": "https://finance.technews.tw/2026/12/04/intel-advances-emib-foveros-and-glass-substrates-in-parallel/",
-      "publishedAt": "2026-12-04T08:15:58Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "a002b1117009dc92",
-      "related": []
-    },
-    {
-      "id": "c6c46794420c1ead",
-      "title": "AI 伺服器引爆高階記憶體商機，三星改寫韓國紀錄奪史上最高出口獎",
-      "url": "https://technews.tw/2026/12/04/samsung-exports-surpass-200-billion-south-korea-record/",
-      "publishedAt": "2026-12-04T08:10:07Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c6c46794420c1ead",
-      "related": []
-    },
-    {
-      "id": "6ae3d199c489ee00",
-      "title": "美國強化晶片管制、期中選舉結果添資料中心建置變數，AI 供應鏈成長動能恐承壓",
-      "url": "https://technews.tw/2026/12/04/us-chip-controls-midterm-variables-data-center-ai-supply-chain-pressure/",
-      "publishedAt": "2026-12-04T08:05:47Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6ae3d199c489ee00",
-      "related": []
-    },
-    {
-      "id": "a7d2d599098cfd4c",
-      "title": "英特爾宣布 EMIB 出貨突破 1.5 億顆！加速 2027 年先進封裝量產與 CPO 布局",
-      "url": "https://technews.tw/2026/12/04/intel-announces-emib-shipments-surpass-150-million-units/",
-      "publishedAt": "2026-12-04T08:00:58Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "a7d2d599098cfd4c",
+      "clusterId": "e738dd840e64be70",
       "related": []
     },
     {
