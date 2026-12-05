@@ -1,144 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T23:29:01Z",
-  "contentUpdatedAt": "2026-12-04T23:29:01Z",
+  "generatedAt": "2026-12-05T00:29:48Z",
+  "contentUpdatedAt": "2026-12-05T00:29:48Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-04T23:29:01Z",
+      "lastSuccess": "2026-12-05T00:29:48Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-04T23:29:01Z",
+      "lastSuccess": "2026-12-05T00:29:48Z",
       "ok": true
     }
   ],
   "articles": [
-    {
-      "id": "76f6dce9d72d93ae",
-      "title": "神盾以換股加現金收購創星電路設計 95% 股權，搶攻 AI 與智慧記憶體版圖",
-      "url": "https://finance.technews.tw/2026/12/04/egis-acquires-95-stake-in-chuangxing-circuit-design-via-stock-and-cash-deal/",
-      "publishedAt": "2026-12-04T13:20:20Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "76f6dce9d72d93ae",
-      "related": []
-    },
-    {
-      "id": "3e92b14dc364f8d0",
-      "title": "馬斯克再挺哥們！嘲諷黃仁勳國會聽證會根本是作秀，若自己上場會格外精彩",
-      "url": "https://finance.technews.tw/2026/12/04/mocking-jensen-huangs-congressional-hearing-as-nothing-more-than-a-stunt/",
-      "publishedAt": "2026-12-04T11:15:03Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "3e92b14dc364f8d0",
-      "related": []
-    },
-    {
-      "id": "6b41c553b654f1f1",
-      "title": "吳東亮領台新新光金 8 地標聖誕點燈！銀行整併前林淑真籲防詐「認明官網」",
-      "url": "https://finance.technews.tw/2026/12/04/verify-the-official-website/",
-      "publishedAt": "2026-12-04T10:21:36Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6b41c553b654f1f1",
-      "related": []
-    },
-    {
-      "id": "0f526c62b9668879",
-      "title": "Anthropic 論文並未破解 RSA 加密！掀網路風波後反加速後量子密碼遷移",
-      "url": "https://infosecu.technews.tw/2026/12/04/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies/",
-      "publishedAt": "2026-12-04T09:50:26Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "0f526c62b9668879",
-      "related": []
-    },
-    {
-      "id": "bd044284bdbc0b01",
-      "title": "台積電獲准赴日投資 18.8 億美元，與 Sony 合攻影像感測器",
-      "url": "https://finance.technews.tw/2026/12/04/tsmc-approved-japan-investment-sony-image-sensors/",
-      "publishedAt": "2026-12-04T09:40:48Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "bd044284bdbc0b01",
-      "related": []
-    },
-    {
-      "id": "e02a590662f64fec",
-      "title": "NAND 景氣復甦卻未受惠！SK 海力士市占、獲利與產能布局全面落後",
-      "url": "https://finance.technews.tw/2026/12/04/fails-to-benefit-despite-nand-market-recovery/",
-      "publishedAt": "2026-12-04T08:45:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "e02a590662f64fec",
-      "related": []
-    },
-    {
-      "id": "b0cfc5a0b489c00c",
-      "title": "馬斯克鬆口 Optimus 最快 2027 年見，挪出 Model S / X 產能拚年產百萬台",
-      "url": "https://finance.technews.tw/2026/12/04/tesla-optimus-mass-production-2027/",
-      "publishedAt": "2026-12-04T08:30:46Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b0cfc5a0b489c00c",
-      "related": []
-    },
-    {
-      "id": "ad549f8a44a6ae30",
-      "title": "川普政府 AI 任務小組訂安全期限，六大實驗室年底前須聘外部稽核",
-      "url": "https://technews.tw/2026/12/04/white-house-ai-accord-first-safety-deadlines-set/",
-      "publishedAt": "2026-12-04T08:20:00Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ad549f8a44a6ae30",
-      "related": []
-    },
-    {
-      "id": "a002b1117009dc92",
-      "title": "英特爾先進封裝 EMIB、Foveros 與玻璃載板並進，CPO 規劃三代技術藍圖",
-      "url": "https://finance.technews.tw/2026/12/04/intel-advances-emib-foveros-and-glass-substrates-in-parallel/",
-      "publishedAt": "2026-12-04T08:15:58Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "a002b1117009dc92",
-      "related": []
-    },
-    {
-      "id": "c6c46794420c1ead",
-      "title": "AI 伺服器引爆高階記憶體商機，三星改寫韓國紀錄奪史上最高出口獎",
-      "url": "https://technews.tw/2026/12/04/samsung-exports-surpass-200-billion-south-korea-record/",
-      "publishedAt": "2026-12-04T08:10:07Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c6c46794420c1ead",
-      "related": []
-    },
-    {
-      "id": "6ae3d199c489ee00",
-      "title": "美國強化晶片管制、期中選舉結果添資料中心建置變數，AI 供應鏈成長動能恐承壓",
-      "url": "https://technews.tw/2026/12/04/us-chip-controls-midterm-variables-data-center-ai-supply-chain-pressure/",
-      "publishedAt": "2026-12-04T08:05:47Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6ae3d199c489ee00",
-      "related": []
-    },
-    {
-      "id": "a7d2d599098cfd4c",
-      "title": "英特爾宣布 EMIB 出貨突破 1.5 億顆！加速 2027 年先進封裝量產與 CPO 布局",
-      "url": "https://technews.tw/2026/12/04/intel-announces-emib-shipments-surpass-150-million-units/",
-      "publishedAt": "2026-12-04T08:00:58Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "a7d2d599098cfd4c",
-      "related": []
-    },
     {
       "id": "00b051fae573a21c",
       "title": "英國擬禁止公共部門及關鍵基礎設施支付勒索贖金",
@@ -260,6 +140,16 @@
       "related": []
     },
     {
+      "id": "04f7ae0b1cae9e0d",
+      "title": "瑞薩傳收購夏普龜山第 2 工廠、生產 AI 半導體",
+      "url": "https://technews.tw/2026/12/04/renesas-set-to-buy-shuttered-sharp-lcd-plant-to-make-chips-for-ai-servers/",
+      "publishedAt": "2026-12-04T00:15:27Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "04f7ae0b1cae9e0d",
+      "related": []
+    },
+    {
       "id": "0c5f14d6b69179d6",
       "title": "歐盟初步認定Meta防堵詐騙廣告不力，最高恐罰全球年營收6%",
       "url": "https://www.ithome.com.tw/news/181009",
@@ -287,6 +177,106 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "b0b4fb1ace80f15d",
+      "related": []
+    },
+    {
+      "id": "4f7dfb88302a49d6",
+      "title": "銀行砸重金買 AI 監控卻卡關，「資料未整頓、人才沒轉型」成兩大隱形瓶頸",
+      "url": "https://finance.technews.tw/2026/12/04/banking-ai-transformation-challenges/",
+      "publishedAt": "2026-12-04T00:10:15Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "4f7dfb88302a49d6",
+      "related": []
+    },
+    {
+      "id": "f089bf4e5531c44d",
+      "title": "整合超導電路與商用 CMOS 技術，imec、Great Sky 合作開發超導 AI 晶片",
+      "url": "https://technews.tw/2026/12/04/great-sky-imec-superconducting-ai-chips/",
+      "publishedAt": "2026-12-04T00:04:35Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f089bf4e5531c44d",
+      "related": []
+    },
+    {
+      "id": "7623aef9476eb809",
+      "title": "台灣 GDP 成長率上看 13.28%，AI 紅利為何未必人人有感？",
+      "url": "https://finance.technews.tw/2026/12/04/taiwan-gdp-growth-13-28-percent-ai-dividend-not-everyone/",
+      "publishedAt": "2026-12-04T00:00:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "7623aef9476eb809",
+      "related": []
+    },
+    {
+      "id": "bea186ca26ab08d4",
+      "title": "農業廢棄物改送生質能源廠，印度燒稻草大減",
+      "url": "https://technews.tw/2026/12/04/indian-farmers-sell-paddy-stubble-to-biomass-firms-reduce-burning/",
+      "publishedAt": "2026-12-03T23:30:59Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "bea186ca26ab08d4",
+      "related": []
+    },
+    {
+      "id": "f700e22ede098b36",
+      "title": "新創 Alike 完成 550 萬美元種子輪募資，串接 Claude Code 與 Cursor 建立 AI 代理協作機制",
+      "url": "https://technews.tw/2026/12/04/alike-ai-agent-collaboration/",
+      "publishedAt": "2026-12-03T23:20:41Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f700e22ede098b36",
+      "related": []
+    },
+    {
+      "id": "b4c2f8652120c7f4",
+      "title": "更新 iOS 版 Google Authenticator 5.2.2 會當機，官方修補前請關閉 App 自動更新",
+      "url": "https://technews.tw/2026/12/04/google-authenticator-update-crashes-on-ios-while-new-translate-icon-rolls-out/",
+      "publishedAt": "2026-12-03T23:10:36Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b4c2f8652120c7f4",
+      "related": []
+    },
+    {
+      "id": "b8fd4dadc5bb0ca7",
+      "title": "台積電 CoPoS 封裝趨勢，材料布局面板級聚醯亞胺挺台系設備與檢測商機",
+      "url": "https://finance.technews.tw/2026/12/04/tsmc-copos-packaging-trends/",
+      "publishedAt": "2026-12-03T23:00:35Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b8fd4dadc5bb0ca7",
+      "related": []
+    },
+    {
+      "id": "a017d57e2b514ac1",
+      "title": "無人僚機邁向服役，美國空軍中將擔心飛行員被資料淹沒",
+      "url": "https://technews.tw/2026/12/04/usaf-general-worrys-that-cca-swarms-will-flood-pilots-with-too-much-info/",
+      "publishedAt": "2026-12-03T23:00:33Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "a017d57e2b514ac1",
+      "related": []
+    },
+    {
+      "id": "5f0da1de40d8e285",
+      "title": "Gemini 代理新增「電商購物」與「代打電話」，擴大 AI 代理場景",
+      "url": "https://technews.tw/2026/12/04/gemini-agents-new-e-commerce-shopping-phone-calls-expand-ai-scenarios/",
+      "publishedAt": "2026-12-03T23:00:04Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5f0da1de40d8e285",
+      "related": []
+    },
+    {
+      "id": "b46288a6a1a5bfbb",
+      "title": "台積電先進製程布局再跨一步！龍潭科學園區三期核定，目標 2028 年底取得用地",
+      "url": "https://technews.tw/2026/12/03/phase-3-of-longtan-science-park-approved/",
+      "publishedAt": "2026-12-03T12:15:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b46288a6a1a5bfbb",
       "related": []
     }
   ]
