@@ -1,24 +1,114 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T09:27:44Z",
-  "contentUpdatedAt": "2026-12-05T09:27:44Z",
+  "generatedAt": "2026-12-05T10:29:13Z",
+  "contentUpdatedAt": "2026-12-05T10:29:13Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-05T09:27:44Z",
+      "lastSuccess": "2026-12-05T10:29:13Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-05T09:27:44Z",
+      "lastSuccess": "2026-12-05T10:29:13Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "eb1f0a463c0e4a29",
+      "title": "英特爾財務長透露晶圓代工客戶有意入股，持續推進 Intel 18A、14A",
+      "url": "https://technews.tw/2026/12/05/intel-foundry-cfo/",
+      "publishedAt": "2026-12-05T02:28:50Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "eb1f0a463c0e4a29",
+      "related": []
+    },
+    {
+      "id": "3f7458d658f9bf99",
+      "title": "它讓台積電找上昔日對手代工，半導體新熱點矽中介層誰受惠？",
+      "url": "https://finance.technews.tw/2026/12/05/tsmc-former-rival-foundry-silicon-interposer-benefits/",
+      "publishedAt": "2026-12-05T02:00:56Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "3f7458d658f9bf99",
+      "related": []
+    },
+    {
+      "id": "6f65de0206ca690d",
+      "title": "董事會調查黃仁勳及出口管制違規疑雲，輝達延後發布季度財報",
+      "url": "https://finance.technews.tw/2026/12/05/nvidia-ceo-huang-sec/",
+      "publishedAt": "2026-12-05T01:06:47Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "6f65de0206ca690d",
+      "related": []
+    },
+    {
+      "id": "052c027ad9316a55",
+      "title": "從「底片霸主」變身台積電關鍵盟友！富士軟片砸 50 億重押台灣，劍指全球半導體材料龍頭",
+      "url": "https://technews.tw/2026/12/05/fujifilm-aims-to-become-a-global-leader-in-cmp-slurries/",
+      "publishedAt": "2026-12-05T01:00:30Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "052c027ad9316a55",
+      "related": []
+    },
+    {
+      "id": "1f429bd0e4dbec7b",
+      "title": "「隨便丟就賺五倍！」記憶體爆年底拋售潮、現貨 3 週跌逾 2 成，原廠與模組廠獲利神話開始分家",
+      "url": "https://finance.technews.tw/2026/12/05/memory-prices-supply-chain-profits-turning-point/",
+      "publishedAt": "2026-12-05T00:00:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "1f429bd0e4dbec7b",
+      "related": []
+    },
+    {
+      "id": "85e4db8e600be387",
+      "title": "台積電亞利桑那州新廠動土，川普對魏哲家稱讚指全球權力與資源重返美國",
+      "url": "https://finance.technews.tw/2026/12/05/tsmc-breaks-ground-on-new-arizona-plant/",
+      "publishedAt": "2026-12-04T23:10:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "85e4db8e600be387",
+      "related": []
+    },
+    {
+      "id": "7e8fe3c1a40c1671",
+      "title": "AI 看世界的方式和大腦不同，「反向測試」揭露關鍵落差",
+      "url": "https://technews.tw/2026/12/05/ai-may-not-work-like-the-human-brain-after-all/",
+      "publishedAt": "2026-12-04T16:00:52Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "7e8fe3c1a40c1671",
+      "related": []
+    },
+    {
+      "id": "b242e8009fa266cc",
+      "title": "華邦電 11 月營收突破 300 億元大關創新高，前 11 個月年增超過 200%",
+      "url": "https://finance.technews.tw/2026/12/04/winbonds-november-revenue-surpasses-nt30-billion-mark-hitting-a-new-high/",
+      "publishedAt": "2026-12-04T13:40:29Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b242e8009fa266cc",
+      "related": []
+    },
+    {
+      "id": "76f6dce9d72d93ae",
+      "title": "神盾以換股加現金收購創星電路設計 95% 股權，搶攻 AI 與智慧記憶體版圖",
+      "url": "https://finance.technews.tw/2026/12/04/egis-acquires-95-stake-in-chuangxing-circuit-design-via-stock-and-cash-deal/",
+      "publishedAt": "2026-12-04T13:20:20Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "76f6dce9d72d93ae",
+      "related": []
+    },
     {
       "id": "3e92b14dc364f8d0",
       "title": "馬斯克再挺哥們！嘲諷黃仁勳國會聽證會根本是作秀，若自己上場會格外精彩",
@@ -47,96 +137,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "0f526c62b9668879",
-      "related": []
-    },
-    {
-      "id": "bd044284bdbc0b01",
-      "title": "台積電獲准赴日投資 18.8 億美元，與 Sony 合攻影像感測器",
-      "url": "https://finance.technews.tw/2026/12/04/tsmc-approved-japan-investment-sony-image-sensors/",
-      "publishedAt": "2026-12-04T09:40:48Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "bd044284bdbc0b01",
-      "related": []
-    },
-    {
-      "id": "e02a590662f64fec",
-      "title": "NAND 景氣復甦卻未受惠！SK 海力士市占、獲利與產能布局全面落後",
-      "url": "https://finance.technews.tw/2026/12/04/fails-to-benefit-despite-nand-market-recovery/",
-      "publishedAt": "2026-12-04T08:45:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "e02a590662f64fec",
-      "related": []
-    },
-    {
-      "id": "b0cfc5a0b489c00c",
-      "title": "馬斯克鬆口 Optimus 最快 2027 年見，挪出 Model S / X 產能拚年產百萬台",
-      "url": "https://finance.technews.tw/2026/12/04/tesla-optimus-mass-production-2027/",
-      "publishedAt": "2026-12-04T08:30:46Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b0cfc5a0b489c00c",
-      "related": []
-    },
-    {
-      "id": "ad549f8a44a6ae30",
-      "title": "川普政府 AI 任務小組訂安全期限，六大實驗室年底前須聘外部稽核",
-      "url": "https://technews.tw/2026/12/04/white-house-ai-accord-first-safety-deadlines-set/",
-      "publishedAt": "2026-12-04T08:20:00Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ad549f8a44a6ae30",
-      "related": []
-    },
-    {
-      "id": "a002b1117009dc92",
-      "title": "英特爾先進封裝 EMIB、Foveros 與玻璃載板並進，CPO 規劃三代技術藍圖",
-      "url": "https://finance.technews.tw/2026/12/04/intel-advances-emib-foveros-and-glass-substrates-in-parallel/",
-      "publishedAt": "2026-12-04T08:15:58Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "a002b1117009dc92",
-      "related": []
-    },
-    {
-      "id": "c6c46794420c1ead",
-      "title": "AI 伺服器引爆高階記憶體商機，三星改寫韓國紀錄奪史上最高出口獎",
-      "url": "https://technews.tw/2026/12/04/samsung-exports-surpass-200-billion-south-korea-record/",
-      "publishedAt": "2026-12-04T08:10:07Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c6c46794420c1ead",
-      "related": []
-    },
-    {
-      "id": "6ae3d199c489ee00",
-      "title": "美國強化晶片管制、期中選舉結果添資料中心建置變數，AI 供應鏈成長動能恐承壓",
-      "url": "https://technews.tw/2026/12/04/us-chip-controls-midterm-variables-data-center-ai-supply-chain-pressure/",
-      "publishedAt": "2026-12-04T08:05:47Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6ae3d199c489ee00",
-      "related": []
-    },
-    {
-      "id": "a7d2d599098cfd4c",
-      "title": "英特爾宣布 EMIB 出貨突破 1.5 億顆！加速 2027 年先進封裝量產與 CPO 布局",
-      "url": "https://technews.tw/2026/12/04/intel-announces-emib-shipments-surpass-150-million-units/",
-      "publishedAt": "2026-12-04T08:00:58Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "a7d2d599098cfd4c",
-      "related": []
-    },
-    {
-      "id": "2d94195b6ca99136",
-      "title": "美光與桃園工會最新協商未達共識，提出新獎酬方案盼下週一前回覆",
-      "url": "https://technews.tw/2026/12/04/micron-and-taoyuan-union-fail-to-reach-consensus-in-latest-negotiations/",
-      "publishedAt": "2026-12-04T07:50:56Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2d94195b6ca99136",
       "related": []
     },
     {
