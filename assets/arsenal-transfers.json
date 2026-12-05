@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T07:08:00Z",
+  "generatedAt": "2026-12-05T08:32:02Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-05T07:08:00Z"
+      "checkedAt": "2026-12-05T08:32:02Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-05T07:08:00Z"
+      "checkedAt": "2026-12-05T08:32:02Z"
     }
   ],
   "partial": false,
@@ -21,13 +21,6 @@
       "url": "https://arseblog.news/2026/12/dowman-nld-fitness-update/",
       "publishedAt": "2026-12-04T14:30:01Z",
       "source": "Arseblog"
-    },
-    {
-      "id": "5403e4420de20b1e",
-      "title": "Arsenal latest: No plans to send Dowman on loan, says Arteta",
-      "url": "https://www.skysports.com/football/live-blog/11670/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "publishedAt": "2026-12-02T23:20:00Z",
-      "source": "Sky Sports"
     },
     {
       "id": "98edae4742ce0cec",
