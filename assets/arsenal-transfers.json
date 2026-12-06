@@ -1,20 +1,27 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T19:53:38Z",
+  "generatedAt": "2026-12-06T20:49:54Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-06T19:53:38Z"
+      "checkedAt": "2026-12-06T20:49:54Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-06T19:53:38Z"
+      "checkedAt": "2026-12-06T20:49:54Z"
     }
   ],
   "partial": false,
   "articles": [
+    {
+      "id": "bce335492d705ab7",
+      "title": "Transfer Centre LIVE! January will be important for Arsenal, says Wright",
+      "url": "https://www.skysports.com/football/live-blog/11670/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "publishedAt": "2026-12-06T20:30:00Z",
+      "source": "Sky Sports"
+    },
     {
       "id": "d95ae025b2301df0",
       "title": "Arteta shuts down Dowman loan talk & issues derby fitness update",
