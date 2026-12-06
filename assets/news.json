@@ -1,24 +1,94 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T07:49:41Z",
-  "contentUpdatedAt": "2026-12-06T06:27:44Z",
+  "generatedAt": "2026-12-06T08:51:24Z",
+  "contentUpdatedAt": "2026-12-06T08:51:24Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-06T07:49:41Z",
+      "lastSuccess": "2026-12-06T08:51:24Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-06T07:49:41Z",
+      "lastSuccess": "2026-12-06T08:51:24Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "5c25a61daba56d8a",
+      "title": "除了記憶體漲價，iPhone 18 量產延後傳與 Ternus 決策有關",
+      "url": "https://finance.technews.tw/2026/12/06/iphone-18-mass-production-delay/",
+      "publishedAt": "2026-12-06T02:43:56Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5c25a61daba56d8a",
+      "related": []
+    },
+    {
+      "id": "8aa7bf6df2e026c3",
+      "title": "庫克現身台積電美國廠動土典禮，重申台積電合作布局",
+      "url": "https://finance.technews.tw/2026/12/06/tim-cook-tsmc/",
+      "publishedAt": "2026-12-06T02:33:09Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "8aa7bf6df2e026c3",
+      "related": []
+    },
+    {
+      "id": "516f043ab6df76d3",
+      "title": "xAI 三創辦成員創立 Epochal，用 30 年網路史打造預測決策模型",
+      "url": "https://technews.tw/2026/12/06/former-xai-founders-are-launching-a-predictive-ai-startup-called-epochal/",
+      "publishedAt": "2026-12-06T02:30:15Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "516f043ab6df76d3",
+      "related": []
+    },
+    {
+      "id": "dc70a1edc1f913c5",
+      "title": "有 AI 就不用再死記了？劍橋學者堅持要學生「背書」的理由是這個",
+      "url": "https://technews.tw/2026/12/06/cambridge-professor-explains-why-students-need-facts-in-the-ai-era/",
+      "publishedAt": "2026-12-06T02:00:31Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "dc70a1edc1f913c5",
+      "related": []
+    },
+    {
+      "id": "aa4f2e97cf18cdef",
+      "title": "《刺胳針》大型試驗揭曉：機器人輔助換膝關節與傳統手術無顯著差異，首年不具成本效益",
+      "url": "https://technews.tw/2026/12/06/worlds-largest-trial-of-robotic-knee-replacement-reveals-surprising-results/",
+      "publishedAt": "2026-12-06T01:30:08Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "aa4f2e97cf18cdef",
+      "related": []
+    },
+    {
+      "id": "f7f49b970f750d4e",
+      "title": "美國封鎖境外算力！AI 新雲風暴來襲，台廠供應鏈如何接招？",
+      "url": "https://technews.tw/2026/12/06/nvidia-general-counsel-attends-closed-door-congressional-hearing/",
+      "publishedAt": "2026-12-06T01:00:06Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f7f49b970f750d4e",
+      "related": []
+    },
+    {
+      "id": "69c13094a621f400",
+      "title": "營收創次高、股價卻腰斬！聯電 2026 雲霄飛車背後，為何市場對 2027 轉型仍存疑慮？",
+      "url": "https://finance.technews.tw/2026/12/06/umc-stock-price-volatility-operations-2027-transformation-challenges/",
+      "publishedAt": "2026-12-06T00:00:05Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "69c13094a621f400",
+      "related": []
+    },
     {
       "id": "286b6cb33fa25039",
       "title": "AI 應用建構工具改寫軟體誕生方式，非工程師也能開發迫使企業重塑資安防線",
@@ -30,46 +100,6 @@
       "related": []
     },
     {
-      "id": "b1913b9feb7430f3",
-      "title": "一邊華府拷問黃仁勳、一邊川普挺台積電！鳳凰城 2,650 億美元擴建大典登場，五大看點一次掌握",
-      "url": "https://technews.tw/2026/12/05/tsmc-expansion-ceremony-phoenix-highlights-chip-landscape/",
-      "publishedAt": "2026-12-05T07:30:38Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b1913b9feb7430f3",
-      "related": []
-    },
-    {
-      "id": "53a74fbc779cd8bb",
-      "title": "沉睡近 17 年的 300 枚比特幣轉址，研究：較像為量子風險升級保管",
-      "url": "https://infosecu.technews.tw/2026/12/05/bitcoin-dormant-for-nearly-17-years-moves-possibly-to-reduce-quantum-risks/",
-      "publishedAt": "2026-12-05T05:30:42Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "53a74fbc779cd8bb",
-      "related": []
-    },
-    {
-      "id": "54aa37557ab6dd06",
-      "title": "智慧手錶的睡眠數據準不準？研究：判斷睡著或清醒很可靠，睡眠分期仍有落差",
-      "url": "https://technews.tw/2026/12/05/the-accuracy-of-fitbit-apple-watch-and-other-sleep-trackers-might-surprise-you/",
-      "publishedAt": "2026-12-05T05:00:00Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "54aa37557ab6dd06",
-      "related": []
-    },
-    {
-      "id": "eadca6c8c1a2f683",
-      "title": "台積電在美投資累計 2,650 億美元！魏哲家幽默回：每見一次面，就得追加 1,000 億美元",
-      "url": "https://technews.tw/2026/12/05/tsmc-arizona-fab-21-p5/",
-      "publishedAt": "2026-12-05T03:48:35Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "eadca6c8c1a2f683",
-      "related": []
-    },
-    {
       "id": "45cb7c6cc7c6714f",
       "title": "數產署釐清AI語音資料集爭議，示範語料未用於模型訓練，修正授權資訊後改採CC0重新釋出",
       "url": "https://www.ithome.com.tw/news/181049",
@@ -77,36 +107,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "45cb7c6cc7c6714f",
-      "related": []
-    },
-    {
-      "id": "cf5b4d9e61d8e7a4",
-      "title": "「沒多餘晶圓了！」魏哲家幽默點名三大設備商：先找他們要設備",
-      "url": "https://technews.tw/2026/12/05/tsmc-cc-wei-talk-about-the-supply-chain-shortage/",
-      "publishedAt": "2026-12-05T03:08:59Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "cf5b4d9e61d8e7a4",
-      "related": []
-    },
-    {
-      "id": "ba339c81f705275e",
-      "title": "Lawsnote 二審逆轉全部無罪！法院認定法規沿革不具創作性，一審 1 億元賠償一併駁回",
-      "url": "https://technews.tw/2026/12/05/lawsnote-found-not-guilty-on-all-charges-in-appeal-trial/",
-      "publishedAt": "2026-12-05T03:00:41Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ba339c81f705275e",
-      "related": []
-    },
-    {
-      "id": "e738dd840e64be70",
-      "title": "黃仁勳 12/10 再赴國會！將出席眾議院情報委員會閉門聽證",
-      "url": "https://technews.tw/2026/12/05/jensen-huang-1210-congress/",
-      "publishedAt": "2026-12-05T02:42:58Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "e738dd840e64be70",
       "related": []
     },
     {
