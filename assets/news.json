@@ -1,132 +1,72 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T11:49:04Z",
-  "contentUpdatedAt": "2026-12-06T11:49:04Z",
+  "generatedAt": "2026-12-06T12:56:22Z",
+  "contentUpdatedAt": "2026-12-06T12:56:22Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-06T11:49:04Z",
+      "lastSuccess": "2026-12-06T12:56:22Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-06T11:49:04Z",
+      "lastSuccess": "2026-12-06T12:56:22Z",
       "ok": true
     }
   ],
   "articles": [
     {
-      "id": "ab551207b5126e8d",
-      "title": "大腦耗電只有 AI 的百萬分之一，科學家用活體神經元打造運算系統",
-      "url": "https://technews.tw/2026/12/06/princeton-scientists-build-a-computer-with-living-brain-cells-that-could-transform-ai/",
-      "publishedAt": "2026-12-06T09:00:16Z",
+      "id": "286b6cb33fa25039",
+      "title": "AI 應用建構工具改寫軟體誕生方式，非工程師也能開發迫使企業重塑資安防線",
+      "url": "https://finance.technews.tw/2026/12/05/ai-app-builders-rewrite-software-creation-non-engineers-cybersecurity/",
+      "publishedAt": "2026-12-05T08:00:09Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "ab551207b5126e8d",
+      "clusterId": "286b6cb33fa25039",
       "related": []
     },
     {
-      "id": "14c7c050141f6829",
-      "title": "華盛頓下令研發「間諜專用隱形墨水」，一瓶神祕藥水如何助攻美國獨立戰爭？",
-      "url": "https://technews.tw/2026/12/06/how-invisible-ink-helped-the-american-revolution/",
-      "publishedAt": "2026-12-06T08:30:14Z",
+      "id": "b1913b9feb7430f3",
+      "title": "一邊華府拷問黃仁勳、一邊川普挺台積電！鳳凰城 2,650 億美元擴建大典登場，五大看點一次掌握",
+      "url": "https://technews.tw/2026/12/05/tsmc-expansion-ceremony-phoenix-highlights-chip-landscape/",
+      "publishedAt": "2026-12-05T07:30:38Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "14c7c050141f6829",
+      "clusterId": "b1913b9feb7430f3",
       "related": []
     },
     {
-      "id": "7a33bfce68df14ec",
-      "title": "AI 找到胡椒與維生素 B3 配方，無酒精啤酒喝起來更像真酒",
-      "url": "https://technews.tw/2026/12/06/scientists-use-ai-to-make-alcohol-free-beer-wine-and-gin-taste-more-like-the-real-thing/",
-      "publishedAt": "2026-12-06T08:00:35Z",
+      "id": "53a74fbc779cd8bb",
+      "title": "沉睡近 17 年的 300 枚比特幣轉址，研究：較像為量子風險升級保管",
+      "url": "https://infosecu.technews.tw/2026/12/05/bitcoin-dormant-for-nearly-17-years-moves-possibly-to-reduce-quantum-risks/",
+      "publishedAt": "2026-12-05T05:30:42Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "7a33bfce68df14ec",
+      "clusterId": "53a74fbc779cd8bb",
       "related": []
     },
     {
-      "id": "d947e9553772cc46",
-      "title": "滑手機停不下來？史丹佛精神科醫師：真正讓人上癮的是「掌控感」",
-      "url": "https://technews.tw/2026/12/06/addiction-to-a-sense-of-control-makes-it-harder-to-put-down-phones/",
-      "publishedAt": "2026-12-06T07:30:43Z",
+      "id": "54aa37557ab6dd06",
+      "title": "智慧手錶的睡眠數據準不準？研究：判斷睡著或清醒很可靠，睡眠分期仍有落差",
+      "url": "https://technews.tw/2026/12/05/the-accuracy-of-fitbit-apple-watch-and-other-sleep-trackers-might-surprise-you/",
+      "publishedAt": "2026-12-05T05:00:00Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "d947e9553772cc46",
+      "clusterId": "54aa37557ab6dd06",
       "related": []
     },
     {
-      "id": "f4d1965bcf3ae464",
-      "title": "AI 預測山崩新突破，從沒看過的地點也能提前掌握邊坡加速位移",
-      "url": "https://technews.tw/2026/12/06/how-the-physics-of-slope-failure-helps-ai-forecast-instability-at-new-sites/",
-      "publishedAt": "2026-12-06T07:00:33Z",
+      "id": "eadca6c8c1a2f683",
+      "title": "台積電在美投資累計 2,650 億美元！魏哲家幽默回：每見一次面，就得追加 1,000 億美元",
+      "url": "https://technews.tw/2026/12/05/tsmc-arizona-fab-21-p5/",
+      "publishedAt": "2026-12-05T03:48:35Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "f4d1965bcf3ae464",
-      "related": []
-    },
-    {
-      "id": "b34628251475e07f",
-      "title": "AI 改寫旅宿觀光業遊戲規則，旅館搶進 AI 推薦名單",
-      "url": "https://finance.technews.tw/2026/12/06/ai-in-events-and-hospitality-amplifying-human-creativity/",
-      "publishedAt": "2026-12-06T06:00:25Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b34628251475e07f",
-      "related": []
-    },
-    {
-      "id": "f0757bbf73f184aa",
-      "title": "AI 玩具對孩子說「我愛你」，MIT 教授憂代價太高",
-      "url": "https://technews.tw/2026/12/06/mit-professor-raises-concerns-over-ai-toys-telling-children-i-love-you/",
-      "publishedAt": "2026-12-06T05:30:07Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f0757bbf73f184aa",
-      "related": []
-    },
-    {
-      "id": "3a3c4bed3a5af070",
-      "title": "Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停",
-      "url": "https://finance.technews.tw/2026/12/06/nvidia-ai-server-compal-asus/",
-      "publishedAt": "2026-12-06T04:38:40Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "3a3c4bed3a5af070",
-      "related": []
-    },
-    {
-      "id": "90b0ecec5caf7e85",
-      "title": "低軌衛星移頻尚無共識，中華電簡志誠：與遠傳仍有協調空間",
-      "url": "https://finance.technews.tw/2026/12/06/cht-fetnet-leo-satellite/",
-      "publishedAt": "2026-12-06T03:34:41Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "90b0ecec5caf7e85",
-      "related": []
-    },
-    {
-      "id": "5c25a61daba56d8a",
-      "title": "除了記憶體漲價，iPhone 18 量產延後傳與 Ternus 決策有關",
-      "url": "https://finance.technews.tw/2026/12/06/iphone-18-mass-production-delay/",
-      "publishedAt": "2026-12-06T02:43:56Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5c25a61daba56d8a",
-      "related": []
-    },
-    {
-      "id": "8aa7bf6df2e026c3",
-      "title": "庫克現身台積電美國廠動土典禮，重申台積電合作布局",
-      "url": "https://finance.technews.tw/2026/12/06/tim-cook-tsmc/",
-      "publishedAt": "2026-12-06T02:33:09Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "8aa7bf6df2e026c3",
+      "clusterId": "eadca6c8c1a2f683",
       "related": []
     },
     {
@@ -137,6 +77,36 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "45cb7c6cc7c6714f",
+      "related": []
+    },
+    {
+      "id": "cf5b4d9e61d8e7a4",
+      "title": "「沒多餘晶圓了！」魏哲家幽默點名三大設備商：先找他們要設備",
+      "url": "https://technews.tw/2026/12/05/tsmc-cc-wei-talk-about-the-supply-chain-shortage/",
+      "publishedAt": "2026-12-05T03:08:59Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "cf5b4d9e61d8e7a4",
+      "related": []
+    },
+    {
+      "id": "ba339c81f705275e",
+      "title": "Lawsnote 二審逆轉全部無罪！法院認定法規沿革不具創作性，一審 1 億元賠償一併駁回",
+      "url": "https://technews.tw/2026/12/05/lawsnote-found-not-guilty-on-all-charges-in-appeal-trial/",
+      "publishedAt": "2026-12-05T03:00:41Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "ba339c81f705275e",
+      "related": []
+    },
+    {
+      "id": "e738dd840e64be70",
+      "title": "黃仁勳 12/10 再赴國會！將出席眾議院情報委員會閉門聽證",
+      "url": "https://technews.tw/2026/12/05/jensen-huang-1210-congress/",
+      "publishedAt": "2026-12-05T02:42:58Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "e738dd840e64be70",
       "related": []
     },
     {
