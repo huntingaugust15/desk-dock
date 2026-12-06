@@ -1,20 +1,27 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T20:49:54Z",
+  "generatedAt": "2026-12-06T21:47:23Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-06T20:49:54Z"
+      "checkedAt": "2026-12-06T21:47:23Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-06T20:49:54Z"
+      "checkedAt": "2026-12-06T21:47:23Z"
     }
   ],
   "partial": false,
   "articles": [
+    {
+      "id": "de99828136ec0582",
+      "title": "Arteta defends Arsenal's winless run amid calls for January signings",
+      "url": "https://www.skysports.com/football/news/11670/13620989/arsenal-boss-mikel-arteta-defends-gunners-five-match-winless-run-amid-calls-for-signings-in-january-transfer-window",
+      "publishedAt": "2026-12-06T21:15:00Z",
+      "source": "Sky Sports"
+    },
     {
       "id": "bce335492d705ab7",
       "title": "Transfer Centre LIVE! January will be important for Arsenal, says Wright",
