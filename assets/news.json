@@ -1,24 +1,104 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T09:52:48Z",
-  "contentUpdatedAt": "2026-12-06T09:52:48Z",
+  "generatedAt": "2026-12-06T10:53:00Z",
+  "contentUpdatedAt": "2026-12-06T10:53:00Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-06T09:52:48Z",
+      "lastSuccess": "2026-12-06T10:53:00Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-06T09:52:48Z",
+      "lastSuccess": "2026-12-06T10:53:00Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "5c25a61daba56d8a",
+      "title": "除了記憶體漲價，iPhone 18 量產延後傳與 Ternus 決策有關",
+      "url": "https://finance.technews.tw/2026/12/06/iphone-18-mass-production-delay/",
+      "publishedAt": "2026-12-06T02:43:56Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5c25a61daba56d8a",
+      "related": []
+    },
+    {
+      "id": "8aa7bf6df2e026c3",
+      "title": "庫克現身台積電美國廠動土典禮，重申台積電合作布局",
+      "url": "https://finance.technews.tw/2026/12/06/tim-cook-tsmc/",
+      "publishedAt": "2026-12-06T02:33:09Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "8aa7bf6df2e026c3",
+      "related": []
+    },
+    {
+      "id": "516f043ab6df76d3",
+      "title": "xAI 三創辦成員創立 Epochal，用 30 年網路史打造預測決策模型",
+      "url": "https://technews.tw/2026/12/06/former-xai-founders-are-launching-a-predictive-ai-startup-called-epochal/",
+      "publishedAt": "2026-12-06T02:30:15Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "516f043ab6df76d3",
+      "related": []
+    },
+    {
+      "id": "dc70a1edc1f913c5",
+      "title": "有 AI 就不用再死記了？劍橋學者堅持要學生「背書」的理由是這個",
+      "url": "https://technews.tw/2026/12/06/cambridge-professor-explains-why-students-need-facts-in-the-ai-era/",
+      "publishedAt": "2026-12-06T02:00:31Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "dc70a1edc1f913c5",
+      "related": []
+    },
+    {
+      "id": "aa4f2e97cf18cdef",
+      "title": "《刺胳針》大型試驗揭曉：機器人輔助換膝關節與傳統手術無顯著差異，首年不具成本效益",
+      "url": "https://technews.tw/2026/12/06/worlds-largest-trial-of-robotic-knee-replacement-reveals-surprising-results/",
+      "publishedAt": "2026-12-06T01:30:08Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "aa4f2e97cf18cdef",
+      "related": []
+    },
+    {
+      "id": "f7f49b970f750d4e",
+      "title": "美國封鎖境外算力！AI 新雲風暴來襲，台廠供應鏈如何接招？",
+      "url": "https://technews.tw/2026/12/06/nvidia-general-counsel-attends-closed-door-congressional-hearing/",
+      "publishedAt": "2026-12-06T01:00:06Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f7f49b970f750d4e",
+      "related": []
+    },
+    {
+      "id": "69c13094a621f400",
+      "title": "營收創次高、股價卻腰斬！聯電 2026 雲霄飛車背後，為何市場對 2027 轉型仍存疑慮？",
+      "url": "https://finance.technews.tw/2026/12/06/umc-stock-price-volatility-operations-2027-transformation-challenges/",
+      "publishedAt": "2026-12-06T00:00:05Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "69c13094a621f400",
+      "related": []
+    },
+    {
+      "id": "286b6cb33fa25039",
+      "title": "AI 應用建構工具改寫軟體誕生方式，非工程師也能開發迫使企業重塑資安防線",
+      "url": "https://finance.technews.tw/2026/12/05/ai-app-builders-rewrite-software-creation-non-engineers-cybersecurity/",
+      "publishedAt": "2026-12-05T08:00:09Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "286b6cb33fa25039",
+      "related": []
+    },
     {
       "id": "45cb7c6cc7c6714f",
       "title": "數產署釐清AI語音資料集爭議，示範語料未用於模型訓練，修正授權資訊後改採CC0重新釋出",
@@ -27,126 +107,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "45cb7c6cc7c6714f",
-      "related": []
-    },
-    {
-      "id": "eb1f0a463c0e4a29",
-      "title": "英特爾財務長透露晶圓代工客戶有意入股，持續推進 Intel 18A、14A",
-      "url": "https://technews.tw/2026/12/05/intel-foundry-cfo/",
-      "publishedAt": "2026-12-05T02:28:50Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "eb1f0a463c0e4a29",
-      "related": []
-    },
-    {
-      "id": "3f7458d658f9bf99",
-      "title": "它讓台積電找上昔日對手代工，半導體新熱點矽中介層誰受惠？",
-      "url": "https://finance.technews.tw/2026/12/05/tsmc-former-rival-foundry-silicon-interposer-benefits/",
-      "publishedAt": "2026-12-05T02:00:56Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "3f7458d658f9bf99",
-      "related": []
-    },
-    {
-      "id": "6f65de0206ca690d",
-      "title": "董事會調查黃仁勳及出口管制違規疑雲，輝達延後發布季度財報",
-      "url": "https://finance.technews.tw/2026/12/05/nvidia-ceo-huang-sec/",
-      "publishedAt": "2026-12-05T01:06:47Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6f65de0206ca690d",
-      "related": []
-    },
-    {
-      "id": "052c027ad9316a55",
-      "title": "從「底片霸主」變身台積電關鍵盟友！富士軟片砸 50 億重押台灣，劍指全球半導體材料龍頭",
-      "url": "https://technews.tw/2026/12/05/fujifilm-aims-to-become-a-global-leader-in-cmp-slurries/",
-      "publishedAt": "2026-12-05T01:00:30Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "052c027ad9316a55",
-      "related": []
-    },
-    {
-      "id": "1f429bd0e4dbec7b",
-      "title": "「隨便丟就賺五倍！」記憶體爆年底拋售潮、現貨 3 週跌逾 2 成，原廠與模組廠獲利神話開始分家",
-      "url": "https://finance.technews.tw/2026/12/05/memory-prices-supply-chain-profits-turning-point/",
-      "publishedAt": "2026-12-05T00:00:14Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "1f429bd0e4dbec7b",
-      "related": []
-    },
-    {
-      "id": "85e4db8e600be387",
-      "title": "台積電亞利桑那州新廠動土，川普對魏哲家稱讚指全球權力與資源重返美國",
-      "url": "https://finance.technews.tw/2026/12/05/tsmc-breaks-ground-on-new-arizona-plant/",
-      "publishedAt": "2026-12-04T23:10:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "85e4db8e600be387",
-      "related": []
-    },
-    {
-      "id": "7e8fe3c1a40c1671",
-      "title": "AI 看世界的方式和大腦不同，「反向測試」揭露關鍵落差",
-      "url": "https://technews.tw/2026/12/05/ai-may-not-work-like-the-human-brain-after-all/",
-      "publishedAt": "2026-12-04T16:00:52Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "7e8fe3c1a40c1671",
-      "related": []
-    },
-    {
-      "id": "b242e8009fa266cc",
-      "title": "華邦電 11 月營收突破 300 億元大關創新高，前 11 個月年增超過 200%",
-      "url": "https://finance.technews.tw/2026/12/04/winbonds-november-revenue-surpasses-nt30-billion-mark-hitting-a-new-high/",
-      "publishedAt": "2026-12-04T13:40:29Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b242e8009fa266cc",
-      "related": []
-    },
-    {
-      "id": "76f6dce9d72d93ae",
-      "title": "神盾以換股加現金收購創星電路設計 95% 股權，搶攻 AI 與智慧記憶體版圖",
-      "url": "https://finance.technews.tw/2026/12/04/egis-acquires-95-stake-in-chuangxing-circuit-design-via-stock-and-cash-deal/",
-      "publishedAt": "2026-12-04T13:20:20Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "76f6dce9d72d93ae",
-      "related": []
-    },
-    {
-      "id": "3e92b14dc364f8d0",
-      "title": "馬斯克再挺哥們！嘲諷黃仁勳國會聽證會根本是作秀，若自己上場會格外精彩",
-      "url": "https://finance.technews.tw/2026/12/04/mocking-jensen-huangs-congressional-hearing-as-nothing-more-than-a-stunt/",
-      "publishedAt": "2026-12-04T11:15:03Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "3e92b14dc364f8d0",
-      "related": []
-    },
-    {
-      "id": "6b41c553b654f1f1",
-      "title": "吳東亮領台新新光金 8 地標聖誕點燈！銀行整併前林淑真籲防詐「認明官網」",
-      "url": "https://finance.technews.tw/2026/12/04/verify-the-official-website/",
-      "publishedAt": "2026-12-04T10:21:36Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6b41c553b654f1f1",
-      "related": []
-    },
-    {
-      "id": "0f526c62b9668879",
-      "title": "Anthropic 論文並未破解 RSA 加密！掀網路風波後反加速後量子密碼遷移",
-      "url": "https://infosecu.technews.tw/2026/12/04/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies/",
-      "publishedAt": "2026-12-04T09:50:26Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "0f526c62b9668879",
       "related": []
     },
     {
