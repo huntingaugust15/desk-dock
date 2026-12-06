@@ -1,54 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T14:01:34Z",
-  "contentUpdatedAt": "2026-12-06T14:01:34Z",
+  "generatedAt": "2026-12-06T14:49:54Z",
+  "contentUpdatedAt": "2026-12-06T14:49:54Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-06T14:01:34Z",
+      "lastSuccess": "2026-12-06T14:49:54Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-06T14:01:34Z",
+      "lastSuccess": "2026-12-06T14:49:54Z",
       "ok": true
     }
   ],
   "articles": [
-    {
-      "id": "f0757bbf73f184aa",
-      "title": "AI 玩具對孩子說「我愛你」，MIT 教授憂代價太高",
-      "url": "https://technews.tw/2026/12/06/mit-professor-raises-concerns-over-ai-toys-telling-children-i-love-you/",
-      "publishedAt": "2026-12-06T05:30:07Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f0757bbf73f184aa",
-      "related": []
-    },
-    {
-      "id": "3a3c4bed3a5af070",
-      "title": "Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停",
-      "url": "https://finance.technews.tw/2026/12/06/nvidia-ai-server-compal-asus/",
-      "publishedAt": "2026-12-06T04:38:40Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "3a3c4bed3a5af070",
-      "related": []
-    },
-    {
-      "id": "90b0ecec5caf7e85",
-      "title": "低軌衛星移頻尚無共識，中華電簡志誠：與遠傳仍有協調空間",
-      "url": "https://finance.technews.tw/2026/12/06/cht-fetnet-leo-satellite/",
-      "publishedAt": "2026-12-06T03:34:41Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "90b0ecec5caf7e85",
-      "related": []
-    },
     {
       "id": "5c25a61daba56d8a",
       "title": "除了記憶體漲價，iPhone 18 量產延後傳與 Ternus 決策有關",
@@ -117,6 +87,16 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "69c13094a621f400",
+      "related": []
+    },
+    {
+      "id": "286b6cb33fa25039",
+      "title": "AI 應用建構工具改寫軟體誕生方式，非工程師也能開發迫使企業重塑資安防線",
+      "url": "https://finance.technews.tw/2026/12/05/ai-app-builders-rewrite-software-creation-non-engineers-cybersecurity/",
+      "publishedAt": "2026-12-05T08:00:09Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "286b6cb33fa25039",
       "related": []
     },
     {

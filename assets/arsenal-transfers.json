@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T14:01:34Z",
+  "generatedAt": "2026-12-06T14:49:54Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-06T14:01:34Z"
+      "checkedAt": "2026-12-06T14:49:54Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-06T14:01:34Z"
+      "checkedAt": "2026-12-06T14:49:54Z"
     }
   ],
   "partial": false,
