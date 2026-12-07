@@ -1,23 +1,23 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T14:44:58Z",
+  "generatedAt": "2026-12-07T16:07:32Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-07T14:44:58Z"
+      "checkedAt": "2026-12-07T16:07:32Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-07T14:44:58Z"
+      "checkedAt": "2026-12-07T16:07:32Z"
     }
   ],
   "partial": false,
   "articles": [
     {
       "id": "bce335492d705ab7",
-      "title": "Transfer Centre LIVE! Arsenal and Brighton eyeing young Milan forward",
+      "title": "Transfer Centre LIVE! Arsenal interested in two Serie A forwards",
       "url": "https://www.skysports.com/football/live-blog/11670/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
       "publishedAt": "2026-12-07T13:50:00Z",
       "source": "Sky Sports"
