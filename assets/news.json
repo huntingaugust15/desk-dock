@@ -1,104 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T13:15:42Z",
-  "contentUpdatedAt": "2026-12-07T13:15:42Z",
+  "generatedAt": "2026-12-07T14:44:56Z",
+  "contentUpdatedAt": "2026-12-07T14:44:56Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-07T13:15:42Z",
+      "lastSuccess": "2026-12-07T14:44:56Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-07T13:15:42Z",
+      "lastSuccess": "2026-12-07T14:44:56Z",
       "ok": true
     }
   ],
   "articles": [
-    {
-      "id": "77210185c5b3c7f7",
-      "title": "中國若參與，Anthropic 執行長支持全球暫停 AI 發展",
-      "url": "https://technews.tw/2026/12/07/anthropic-ceo-supports-global-ai-moratorium-china-participation/",
-      "publishedAt": "2026-12-07T10:00:21Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "77210185c5b3c7f7",
-      "related": []
-    },
-    {
-      "id": "9f0ab98c4663fab7",
-      "title": "全台最大地熱案場獲准籌設，結元能源與科技龍頭洽談售電",
-      "url": "https://technews.tw/2026/12/07/taiwan-largest-geothermal-project-approved-chieh-yuan-energy-power-sales/",
-      "publishedAt": "2026-12-07T09:13:56Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "9f0ab98c4663fab7",
-      "related": []
-    },
-    {
-      "id": "122d9943370e90f7",
-      "title": "台積電創收盤第三大跌點，市值蒸發 3.11 兆元",
-      "url": "https://finance.technews.tw/2026/12/07/tsmc-third-largest-drop-3-trillion-market-value/",
-      "publishedAt": "2026-12-07T08:45:55Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "122d9943370e90f7",
-      "related": []
-    },
-    {
-      "id": "c7f39ece6b230210",
-      "title": "崇越海外營收大躍進，11 月營收年增逾五成",
-      "url": "https://finance.technews.tw/2026/12/07/topcos-overseas-revenue-surges/",
-      "publishedAt": "2026-12-07T08:40:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c7f39ece6b230210",
-      "related": []
-    },
-    {
-      "id": "600f4081aa8d8c70",
-      "title": "科技巨頭搶進馬來西亞綠電市場，亞馬遜簽下最長 30 年購電協議",
-      "url": "https://technews.tw/2026/12/07/tech-giants-malaysia-green-energy-amazon-30-year-ppa/",
-      "publishedAt": "2026-12-07T08:38:22Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "600f4081aa8d8c70",
-      "related": []
-    },
-    {
-      "id": "5d3be38d1626ac99",
-      "title": "與輝達執行長黃仁勳同名，24 歲新加坡學生 LinkedIn 自嘲爆紅順勢助攻 AI 新創",
-      "url": "https://ccc.technews.tw/2026/12/07/singapore-young-jensen-huang-viral/",
-      "publishedAt": "2026-12-07T08:30:13Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5d3be38d1626ac99",
-      "related": []
-    },
-    {
-      "id": "f198732bdf050a93",
-      "title": "韓國 AI 代理 Pickle 爆紅引業者緊張，Naver、酷澎、韓國鐵道公社相繼封鎖致科技部出面協調",
-      "url": "https://infosecu.technews.tw/2026/12/07/south-korean-platforms-restrict-pickle-as-ai-agent-risks-mount/",
-      "publishedAt": "2026-12-07T08:20:48Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f198732bdf050a93",
-      "related": []
-    },
-    {
-      "id": "0a32f54ec00462ca",
-      "title": "馬斯克與比爾蓋茲口水戰升溫，為 DOGE 刪減 USAID 預算與媒體捐款隔空交火",
-      "url": "https://technews.tw/2026/12/07/elon-musk-bill-gates-clash/",
-      "publishedAt": "2026-12-07T08:10:42Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "0a32f54ec00462ca",
-      "related": []
-    },
     {
       "id": "725d2329f8bd6a33",
       "title": "Cloudflare加速後量子密碼學轉型，提前至2027年完成",
@@ -180,6 +100,16 @@
       "related": []
     },
     {
+      "id": "654e5206900e888f",
+      "title": "MCP參考伺服器修補32項漏洞，AI代理人操作惡意Git儲存庫恐執行未授權程式",
+      "url": "https://www.ithome.com.tw/news/181084",
+      "publishedAt": "2026-12-07T02:12:59Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "654e5206900e888f",
+      "related": []
+    },
+    {
       "id": "d7051239ac98575d",
       "title": "Chrome、Edge瀏覽器2027年3月不再信任P-256 CA金鑰",
       "url": "https://www.ithome.com.tw/news/181054",
@@ -240,13 +170,113 @@
       "related": []
     },
     {
-      "id": "16751f4cf0d6e054",
-      "title": "AI衝擊現行公鑰密碼學，專家研判P-256等256位元ECC恐已遭破解，呼籲加速PQC轉型",
-      "url": "https://www.ithome.com.tw/news/181072",
-      "publishedAt": "2026-12-07T00:12:01Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "16751f4cf0d6e054",
+      "id": "5b3737d7057ceb14",
+      "title": "傳遭 Nvidia 要求暫停 AI 伺服器出貨，仁寶、華碩發重訊澄清",
+      "url": "https://finance.technews.tw/2026/12/06/nvidia-ai-server-compal-asus-2/",
+      "publishedAt": "2026-12-06T10:53:58Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5b3737d7057ceb14",
+      "related": []
+    },
+    {
+      "id": "ab551207b5126e8d",
+      "title": "大腦耗電只有 AI 的百萬分之一，科學家用活體神經元打造運算系統",
+      "url": "https://technews.tw/2026/12/06/princeton-scientists-build-a-computer-with-living-brain-cells-that-could-transform-ai/",
+      "publishedAt": "2026-12-06T09:00:16Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "ab551207b5126e8d",
+      "related": []
+    },
+    {
+      "id": "14c7c050141f6829",
+      "title": "華盛頓下令研發「間諜專用隱形墨水」，一瓶神祕藥水如何助攻美國獨立戰爭？",
+      "url": "https://technews.tw/2026/12/06/how-invisible-ink-helped-the-american-revolution/",
+      "publishedAt": "2026-12-06T08:30:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "14c7c050141f6829",
+      "related": []
+    },
+    {
+      "id": "7a33bfce68df14ec",
+      "title": "AI 找到胡椒與維生素 B3 配方，無酒精啤酒喝起來更像真酒",
+      "url": "https://technews.tw/2026/12/06/scientists-use-ai-to-make-alcohol-free-beer-wine-and-gin-taste-more-like-the-real-thing/",
+      "publishedAt": "2026-12-06T08:00:35Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "7a33bfce68df14ec",
+      "related": []
+    },
+    {
+      "id": "d947e9553772cc46",
+      "title": "滑手機停不下來？史丹佛精神科醫師：真正讓人上癮的是「掌控感」",
+      "url": "https://technews.tw/2026/12/06/addiction-to-a-sense-of-control-makes-it-harder-to-put-down-phones/",
+      "publishedAt": "2026-12-06T07:30:43Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "d947e9553772cc46",
+      "related": []
+    },
+    {
+      "id": "f4d1965bcf3ae464",
+      "title": "AI 預測山崩新突破，從沒看過的地點也能提前掌握邊坡加速位移",
+      "url": "https://technews.tw/2026/12/06/how-the-physics-of-slope-failure-helps-ai-forecast-instability-at-new-sites/",
+      "publishedAt": "2026-12-06T07:00:33Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f4d1965bcf3ae464",
+      "related": []
+    },
+    {
+      "id": "b34628251475e07f",
+      "title": "AI 改寫旅宿觀光業遊戲規則，旅館搶進 AI 推薦名單",
+      "url": "https://finance.technews.tw/2026/12/06/ai-in-events-and-hospitality-amplifying-human-creativity/",
+      "publishedAt": "2026-12-06T06:00:25Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b34628251475e07f",
+      "related": []
+    },
+    {
+      "id": "f0757bbf73f184aa",
+      "title": "AI 玩具對孩子說「我愛你」，MIT 教授憂代價太高",
+      "url": "https://technews.tw/2026/12/06/mit-professor-raises-concerns-over-ai-toys-telling-children-i-love-you/",
+      "publishedAt": "2026-12-06T05:30:07Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f0757bbf73f184aa",
+      "related": []
+    },
+    {
+      "id": "3a3c4bed3a5af070",
+      "title": "Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停",
+      "url": "https://finance.technews.tw/2026/12/06/nvidia-ai-server-compal-asus/",
+      "publishedAt": "2026-12-06T04:38:40Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "3a3c4bed3a5af070",
+      "related": []
+    },
+    {
+      "id": "90b0ecec5caf7e85",
+      "title": "低軌衛星移頻尚無共識，中華電簡志誠：與遠傳仍有協調空間",
+      "url": "https://finance.technews.tw/2026/12/06/cht-fetnet-leo-satellite/",
+      "publishedAt": "2026-12-06T03:34:41Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "90b0ecec5caf7e85",
+      "related": []
+    },
+    {
+      "id": "5c25a61daba56d8a",
+      "title": "除了記憶體漲價，iPhone 18 量產延後傳與 Ternus 決策有關",
+      "url": "https://finance.technews.tw/2026/12/06/iphone-18-mass-production-delay/",
+      "publishedAt": "2026-12-06T02:43:56Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5c25a61daba56d8a",
       "related": []
     }
   ]

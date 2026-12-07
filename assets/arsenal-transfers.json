@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T13:15:43Z",
+  "generatedAt": "2026-12-07T14:44:58Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-07T13:15:43Z"
+      "checkedAt": "2026-12-07T14:44:58Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-07T13:15:43Z"
+      "checkedAt": "2026-12-07T14:44:58Z"
     }
   ],
   "partial": false,
   "articles": [
     {
+      "id": "bce335492d705ab7",
+      "title": "Transfer Centre LIVE! Arsenal and Brighton eyeing young Milan forward",
+      "url": "https://www.skysports.com/football/live-blog/11670/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "publishedAt": "2026-12-07T13:50:00Z",
+      "source": "Sky Sports"
+    },
+    {
       "id": "de99828136ec0582",
       "title": "Arteta defends Arsenal's winless run amid calls for January signings",
       "url": "https://www.skysports.com/football/news/11670/13620989/arsenal-boss-mikel-arteta-defends-gunners-five-match-winless-run-amid-calls-for-signings-in-january-transfer-window",
       "publishedAt": "2026-12-06T21:15:00Z",
-      "source": "Sky Sports"
-    },
-    {
-      "id": "bce335492d705ab7",
-      "title": "Transfer Centre LIVE! January will be important for Arsenal, says Wright",
-      "url": "https://www.skysports.com/football/live-blog/11670/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "publishedAt": "2026-12-06T20:30:00Z",
       "source": "Sky Sports"
     },
     {
