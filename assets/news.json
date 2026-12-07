@@ -1,24 +1,94 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T02:38:56Z",
-  "contentUpdatedAt": "2026-12-07T02:38:56Z",
+  "generatedAt": "2026-12-07T04:09:22Z",
+  "contentUpdatedAt": "2026-12-07T04:09:22Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-07T02:38:56Z",
+      "lastSuccess": "2026-12-07T04:09:22Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-07T02:38:56Z",
+      "lastSuccess": "2026-12-07T04:09:22Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "c2a6cc09dff6eb9e",
+      "title": "FBI示警AI代理加速網路攻擊，呼籲企業導入自動化防禦機制",
+      "url": "https://www.ithome.com.tw/news/181061",
+      "publishedAt": "2026-12-07T03:12:56Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "c2a6cc09dff6eb9e",
+      "related": []
+    },
+    {
+      "id": "226a24143471e0f1",
+      "title": "加州新法要求2027年起大型企業必須提供消費者真人客服",
+      "url": "https://www.ithome.com.tw/news/181057",
+      "publishedAt": "2026-12-07T03:12:20Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "226a24143471e0f1",
+      "related": []
+    },
+    {
+      "id": "702c18b30aead634",
+      "title": "Inception駭客宣稱取得AstraZeneca 75萬、Delta航空43萬筆資料",
+      "url": "https://www.ithome.com.tw/news/181058",
+      "publishedAt": "2026-12-07T03:12:14Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "702c18b30aead634",
+      "related": []
+    },
+    {
+      "id": "ed7eaa22d94e6191",
+      "title": "強化公共場域電子看板資安，資安署公布四大管理重點，鼓勵民間業者採行",
+      "url": "https://www.ithome.com.tw/news/181055",
+      "publishedAt": "2026-12-07T03:12:13Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "ed7eaa22d94e6191",
+      "related": []
+    },
+    {
+      "id": "c5c98984d69dd86a",
+      "title": "pCloud證實駭客存取加密密碼庫，使用者資料仍受加密保護",
+      "url": "https://www.ithome.com.tw/news/181056",
+      "publishedAt": "2026-12-07T03:12:13Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "c5c98984d69dd86a",
+      "related": []
+    },
+    {
+      "id": "d7051239ac98575d",
+      "title": "Chrome、Edge瀏覽器2027年3月不再信任P-256 CA金鑰",
+      "url": "https://www.ithome.com.tw/news/181054",
+      "publishedAt": "2026-12-07T02:12:47Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "d7051239ac98575d",
+      "related": []
+    },
+    {
+      "id": "d36e7d7bd88064a1",
+      "title": "加拿大警告Veeam多租戶管理平臺漏洞遭實際利用",
+      "url": "https://www.ithome.com.tw/news/181053",
+      "publishedAt": "2026-12-07T02:12:39Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "d36e7d7bd88064a1",
+      "related": []
+    },
     {
       "id": "ff17d016b6d6f51f",
       "title": "比爾蓋茲呼籲新國會將AI列為最高優先事項，提出7項政策建議",
@@ -70,106 +140,6 @@
       "related": []
     },
     {
-      "id": "5b3737d7057ceb14",
-      "title": "傳遭 Nvidia 要求暫停 AI 伺服器出貨，仁寶、華碩發重訊澄清",
-      "url": "https://finance.technews.tw/2026/12/06/nvidia-ai-server-compal-asus-2/",
-      "publishedAt": "2026-12-06T10:53:58Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5b3737d7057ceb14",
-      "related": []
-    },
-    {
-      "id": "ab551207b5126e8d",
-      "title": "大腦耗電只有 AI 的百萬分之一，科學家用活體神經元打造運算系統",
-      "url": "https://technews.tw/2026/12/06/princeton-scientists-build-a-computer-with-living-brain-cells-that-could-transform-ai/",
-      "publishedAt": "2026-12-06T09:00:16Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ab551207b5126e8d",
-      "related": []
-    },
-    {
-      "id": "14c7c050141f6829",
-      "title": "華盛頓下令研發「間諜專用隱形墨水」，一瓶神祕藥水如何助攻美國獨立戰爭？",
-      "url": "https://technews.tw/2026/12/06/how-invisible-ink-helped-the-american-revolution/",
-      "publishedAt": "2026-12-06T08:30:14Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "14c7c050141f6829",
-      "related": []
-    },
-    {
-      "id": "7a33bfce68df14ec",
-      "title": "AI 找到胡椒與維生素 B3 配方，無酒精啤酒喝起來更像真酒",
-      "url": "https://technews.tw/2026/12/06/scientists-use-ai-to-make-alcohol-free-beer-wine-and-gin-taste-more-like-the-real-thing/",
-      "publishedAt": "2026-12-06T08:00:35Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "7a33bfce68df14ec",
-      "related": []
-    },
-    {
-      "id": "d947e9553772cc46",
-      "title": "滑手機停不下來？史丹佛精神科醫師：真正讓人上癮的是「掌控感」",
-      "url": "https://technews.tw/2026/12/06/addiction-to-a-sense-of-control-makes-it-harder-to-put-down-phones/",
-      "publishedAt": "2026-12-06T07:30:43Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d947e9553772cc46",
-      "related": []
-    },
-    {
-      "id": "f4d1965bcf3ae464",
-      "title": "AI 預測山崩新突破，從沒看過的地點也能提前掌握邊坡加速位移",
-      "url": "https://technews.tw/2026/12/06/how-the-physics-of-slope-failure-helps-ai-forecast-instability-at-new-sites/",
-      "publishedAt": "2026-12-06T07:00:33Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f4d1965bcf3ae464",
-      "related": []
-    },
-    {
-      "id": "b34628251475e07f",
-      "title": "AI 改寫旅宿觀光業遊戲規則，旅館搶進 AI 推薦名單",
-      "url": "https://finance.technews.tw/2026/12/06/ai-in-events-and-hospitality-amplifying-human-creativity/",
-      "publishedAt": "2026-12-06T06:00:25Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b34628251475e07f",
-      "related": []
-    },
-    {
-      "id": "f0757bbf73f184aa",
-      "title": "AI 玩具對孩子說「我愛你」，MIT 教授憂代價太高",
-      "url": "https://technews.tw/2026/12/06/mit-professor-raises-concerns-over-ai-toys-telling-children-i-love-you/",
-      "publishedAt": "2026-12-06T05:30:07Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f0757bbf73f184aa",
-      "related": []
-    },
-    {
-      "id": "3a3c4bed3a5af070",
-      "title": "Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停",
-      "url": "https://finance.technews.tw/2026/12/06/nvidia-ai-server-compal-asus/",
-      "publishedAt": "2026-12-06T04:38:40Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "3a3c4bed3a5af070",
-      "related": []
-    },
-    {
-      "id": "90b0ecec5caf7e85",
-      "title": "低軌衛星移頻尚無共識，中華電簡志誠：與遠傳仍有協調空間",
-      "url": "https://finance.technews.tw/2026/12/06/cht-fetnet-leo-satellite/",
-      "publishedAt": "2026-12-06T03:34:41Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "90b0ecec5caf7e85",
-      "related": []
-    },
-    {
       "id": "5c25a61daba56d8a",
       "title": "除了記憶體漲價，iPhone 18 量產延後傳與 Ternus 決策有關",
       "url": "https://finance.technews.tw/2026/12/06/iphone-18-mass-production-delay/",
@@ -177,6 +147,76 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "5c25a61daba56d8a",
+      "related": []
+    },
+    {
+      "id": "8aa7bf6df2e026c3",
+      "title": "庫克現身台積電美國廠動土典禮，重申台積電合作布局",
+      "url": "https://finance.technews.tw/2026/12/06/tim-cook-tsmc/",
+      "publishedAt": "2026-12-06T02:33:09Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "8aa7bf6df2e026c3",
+      "related": []
+    },
+    {
+      "id": "516f043ab6df76d3",
+      "title": "xAI 三創辦成員創立 Epochal，用 30 年網路史打造預測決策模型",
+      "url": "https://technews.tw/2026/12/06/former-xai-founders-are-launching-a-predictive-ai-startup-called-epochal/",
+      "publishedAt": "2026-12-06T02:30:15Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "516f043ab6df76d3",
+      "related": []
+    },
+    {
+      "id": "dc70a1edc1f913c5",
+      "title": "有 AI 就不用再死記了？劍橋學者堅持要學生「背書」的理由是這個",
+      "url": "https://technews.tw/2026/12/06/cambridge-professor-explains-why-students-need-facts-in-the-ai-era/",
+      "publishedAt": "2026-12-06T02:00:31Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "dc70a1edc1f913c5",
+      "related": []
+    },
+    {
+      "id": "aa4f2e97cf18cdef",
+      "title": "《刺胳針》大型試驗揭曉：機器人輔助換膝關節與傳統手術無顯著差異，首年不具成本效益",
+      "url": "https://technews.tw/2026/12/06/worlds-largest-trial-of-robotic-knee-replacement-reveals-surprising-results/",
+      "publishedAt": "2026-12-06T01:30:08Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "aa4f2e97cf18cdef",
+      "related": []
+    },
+    {
+      "id": "f7f49b970f750d4e",
+      "title": "美國封鎖境外算力！AI 新雲風暴來襲，台廠供應鏈如何接招？",
+      "url": "https://technews.tw/2026/12/06/nvidia-general-counsel-attends-closed-door-congressional-hearing/",
+      "publishedAt": "2026-12-06T01:00:06Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f7f49b970f750d4e",
+      "related": []
+    },
+    {
+      "id": "69c13094a621f400",
+      "title": "營收創次高、股價卻腰斬！聯電 2026 雲霄飛車背後，為何市場對 2027 轉型仍存疑慮？",
+      "url": "https://finance.technews.tw/2026/12/06/umc-stock-price-volatility-operations-2027-transformation-challenges/",
+      "publishedAt": "2026-12-06T00:00:05Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "69c13094a621f400",
+      "related": []
+    },
+    {
+      "id": "286b6cb33fa25039",
+      "title": "AI 應用建構工具改寫軟體誕生方式，非工程師也能開發迫使企業重塑資安防線",
+      "url": "https://finance.technews.tw/2026/12/05/ai-app-builders-rewrite-software-creation-non-engineers-cybersecurity/",
+      "publishedAt": "2026-12-05T08:00:09Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "286b6cb33fa25039",
       "related": []
     },
     {
@@ -207,76 +247,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "ea52d818df665441",
-      "related": []
-    },
-    {
-      "id": "6c8957c38f007f21",
-      "title": "GitHub公測SHA-256儲存庫，Git 3.0計畫更換預設雜湊演算法",
-      "url": "https://www.ithome.com.tw/news/181015",
-      "publishedAt": "2026-12-04T04:12:47Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "6c8957c38f007f21",
-      "related": []
-    },
-    {
-      "id": "50405a25c2aa7273",
-      "title": "IT服務與顧問公司Accenture傳出資料外洩，勒索軟體INC Ransom聲稱竊得35 GB內部資料",
-      "url": "https://www.ithome.com.tw/news/181019",
-      "publishedAt": "2026-12-04T04:12:14Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "50405a25c2aa7273",
-      "related": []
-    },
-    {
-      "id": "128c222d4f6866e5",
-      "title": "Linux存在可繞過IPv6防火牆規則的漏洞，21年的Linux版本都受到影響",
-      "url": "https://www.ithome.com.tw/news/181021",
-      "publishedAt": "2026-12-04T04:12:02Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "128c222d4f6866e5",
-      "related": []
-    },
-    {
-      "id": "5df581449f9549cb",
-      "title": "IBM修補AIX與VIOS 20個漏洞，包含兩個遠端執行程式碼或指令的重大漏洞",
-      "url": "https://www.ithome.com.tw/news/181012",
-      "publishedAt": "2026-12-04T03:12:59Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "5df581449f9549cb",
-      "related": []
-    },
-    {
-      "id": "4cd22c34405c80ec",
-      "title": "Google推出MedGemma 2，從醫療問答邁向AI代理人",
-      "url": "https://www.ithome.com.tw/news/181013",
-      "publishedAt": "2026-12-04T03:12:36Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "4cd22c34405c80ec",
-      "related": []
-    },
-    {
-      "id": "cbc3952089d21421",
-      "title": "中國駭客發動大規模間諜行動，滲透臺灣三大政黨、軍事供應商及基礎設施",
-      "url": "https://www.ithome.com.tw/news/181014",
-      "publishedAt": "2026-12-04T03:12:25Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "cbc3952089d21421",
-      "related": []
-    },
-    {
-      "id": "85c2b5efe5b21d9e",
-      "title": "Cato揭露Microsoft 365 Copilot三種零點擊攻擊手法，企業機密恐遭外傳",
-      "url": "https://www.ithome.com.tw/news/181016",
-      "publishedAt": "2026-12-04T03:12:02Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "85c2b5efe5b21d9e",
       "related": []
     }
   ]
