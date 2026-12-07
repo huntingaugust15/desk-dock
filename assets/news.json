@@ -1,24 +1,54 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T10:47:09Z",
-  "contentUpdatedAt": "2026-12-07T09:07:51Z",
+  "generatedAt": "2026-12-07T11:57:45Z",
+  "contentUpdatedAt": "2026-12-07T11:57:45Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-07T10:47:09Z",
+      "lastSuccess": "2026-12-07T11:57:45Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-07T10:47:09Z",
+      "lastSuccess": "2026-12-07T11:57:45Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "f3a6cf45e06c0857",
+      "title": "跨足高端電力系統！南亞結盟韓廠 LS Electric 揮軍美國資料中心重電",
+      "url": "https://finance.technews.tw/2026/12/07/ls-electric/",
+      "publishedAt": "2026-12-07T05:16:05Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f3a6cf45e06c0857",
+      "related": []
+    },
+    {
+      "id": "10fa1b4b897e88eb",
+      "title": "字節 Seed 不採蒸餾 擴大預訓練規模提升模型能力",
+      "url": "https://technews.tw/2026/12/07/bytedance-seed-avoids-distillation-expands-pretraining-scale/",
+      "publishedAt": "2026-12-07T04:30:52Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "10fa1b4b897e88eb",
+      "related": []
+    },
+    {
+      "id": "a925b504d4ca6367",
+      "title": "實質殖利率逼 3% 美銀：防 AI 泡沫破裂 看好軟著陸",
+      "url": "https://finance.technews.tw/2026/12/07/bond-yields-are-flashing-the-warning-that-preceded-the-2008-crash-and-japans-real-estate-bust/",
+      "publishedAt": "2026-12-07T04:20:26Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "a925b504d4ca6367",
+      "related": []
+    },
     {
       "id": "725d2329f8bd6a33",
       "title": "Cloudflare加速後量子密碼學轉型，提前至2027年完成",
@@ -37,6 +67,96 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "57d95a960cc0771f",
+      "related": []
+    },
+    {
+      "id": "0d591cd3abaff71c",
+      "title": "瑞銀揭密 440 位「登月型富豪」，擲 5.6 兆美元豪賭 AI 與長壽科技",
+      "url": "https://technews.tw/2026/12/07/tycoons-invest-ai-longevity-technology/",
+      "publishedAt": "2026-12-07T04:10:34Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "0d591cd3abaff71c",
+      "related": []
+    },
+    {
+      "id": "843c9aa6d660d844",
+      "title": "瞄準 AI 記憶體連接架構瓶頸，Astera Labs 擴增台北、新竹實驗室規模",
+      "url": "https://technews.tw/2026/12/07/memory-controller/",
+      "publishedAt": "2026-12-07T04:08:50Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "843c9aa6d660d844",
+      "related": []
+    },
+    {
+      "id": "a770537a2d5860b0",
+      "title": "輝達共同創辦人普里姆早年就出清持股，錯失逾 4,500 億美元身家",
+      "url": "https://finance.technews.tw/2026/12/07/nvidia-cofounder-curtis-priem-could-have-held-a-450-billion-stake/",
+      "publishedAt": "2026-12-07T04:00:10Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "a770537a2d5860b0",
+      "related": []
+    },
+    {
+      "id": "1bd2c15dc40cdf66",
+      "title": "通膨降溫、AI 股回穩 資金回流按讚全球股票基金",
+      "url": "https://finance.technews.tw/2026/12/07/funds-flow-back-into-global-equity-funds/",
+      "publishedAt": "2026-12-07T03:50:50Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "1bd2c15dc40cdf66",
+      "related": []
+    },
+    {
+      "id": "f46a641211a76dea",
+      "title": "輝達出口合規審查升級，台灣 AI 供應鏈面臨壓力衝擊台股",
+      "url": "https://technews.tw/2026/12/07/nvidia-steps-up-export-compliance-reviews-taiwans-ai-supply-chain-faces-pressure/",
+      "publishedAt": "2026-12-07T03:50:31Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f46a641211a76dea",
+      "related": []
+    },
+    {
+      "id": "61348ef0d0ed04c5",
+      "title": "研究人員發現密碼學弱點，Anthropic 與 OpenAI 加速轉向後量子加密",
+      "url": "https://infosecu.technews.tw/2026/12/07/anthropic-and-openai-issue-joint-statement-on-recent-cryptographic-advances/",
+      "publishedAt": "2026-12-07T03:44:45Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "61348ef0d0ed04c5",
+      "related": []
+    },
+    {
+      "id": "123d25fbbff28fcd",
+      "title": "故意留漏洞給駭客偷，日本藝術家用 AI 造 6 億筆假個資反將黑市一軍",
+      "url": "https://infosecu.technews.tw/2026/12/07/ai-generates-fake-personal-information/",
+      "publishedAt": "2026-12-07T03:30:23Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "123d25fbbff28fcd",
+      "related": []
+    },
+    {
+      "id": "2d147f57a2a584f2",
+      "title": "AI 自我改進衝支出？馬斯克：高速互連 GPU 租價飆",
+      "url": "https://technews.tw/2026/12/07/ai-self-improvement-spending-musk-gpu-rental-prices-spike/",
+      "publishedAt": "2026-12-07T03:25:45Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "2d147f57a2a584f2",
+      "related": []
+    },
+    {
+      "id": "42470f1f791cb4cd",
+      "title": "再尋 iPhone 護殼環保替代品，傳蘋果瞄準菌絲體",
+      "url": "https://ccc.technews.tw/2026/12/07/iphone-case-mycelium/",
+      "publishedAt": "2026-12-07T03:23:56Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "42470f1f791cb4cd",
       "related": []
     },
     {
@@ -167,116 +287,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "e012b0801ebbd250",
-      "related": []
-    },
-    {
-      "id": "5b3737d7057ceb14",
-      "title": "傳遭 Nvidia 要求暫停 AI 伺服器出貨，仁寶、華碩發重訊澄清",
-      "url": "https://finance.technews.tw/2026/12/06/nvidia-ai-server-compal-asus-2/",
-      "publishedAt": "2026-12-06T10:53:58Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5b3737d7057ceb14",
-      "related": []
-    },
-    {
-      "id": "ab551207b5126e8d",
-      "title": "大腦耗電只有 AI 的百萬分之一，科學家用活體神經元打造運算系統",
-      "url": "https://technews.tw/2026/12/06/princeton-scientists-build-a-computer-with-living-brain-cells-that-could-transform-ai/",
-      "publishedAt": "2026-12-06T09:00:16Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ab551207b5126e8d",
-      "related": []
-    },
-    {
-      "id": "14c7c050141f6829",
-      "title": "華盛頓下令研發「間諜專用隱形墨水」，一瓶神祕藥水如何助攻美國獨立戰爭？",
-      "url": "https://technews.tw/2026/12/06/how-invisible-ink-helped-the-american-revolution/",
-      "publishedAt": "2026-12-06T08:30:14Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "14c7c050141f6829",
-      "related": []
-    },
-    {
-      "id": "7a33bfce68df14ec",
-      "title": "AI 找到胡椒與維生素 B3 配方，無酒精啤酒喝起來更像真酒",
-      "url": "https://technews.tw/2026/12/06/scientists-use-ai-to-make-alcohol-free-beer-wine-and-gin-taste-more-like-the-real-thing/",
-      "publishedAt": "2026-12-06T08:00:35Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "7a33bfce68df14ec",
-      "related": []
-    },
-    {
-      "id": "d947e9553772cc46",
-      "title": "滑手機停不下來？史丹佛精神科醫師：真正讓人上癮的是「掌控感」",
-      "url": "https://technews.tw/2026/12/06/addiction-to-a-sense-of-control-makes-it-harder-to-put-down-phones/",
-      "publishedAt": "2026-12-06T07:30:43Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d947e9553772cc46",
-      "related": []
-    },
-    {
-      "id": "f4d1965bcf3ae464",
-      "title": "AI 預測山崩新突破，從沒看過的地點也能提前掌握邊坡加速位移",
-      "url": "https://technews.tw/2026/12/06/how-the-physics-of-slope-failure-helps-ai-forecast-instability-at-new-sites/",
-      "publishedAt": "2026-12-06T07:00:33Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f4d1965bcf3ae464",
-      "related": []
-    },
-    {
-      "id": "b34628251475e07f",
-      "title": "AI 改寫旅宿觀光業遊戲規則，旅館搶進 AI 推薦名單",
-      "url": "https://finance.technews.tw/2026/12/06/ai-in-events-and-hospitality-amplifying-human-creativity/",
-      "publishedAt": "2026-12-06T06:00:25Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b34628251475e07f",
-      "related": []
-    },
-    {
-      "id": "f0757bbf73f184aa",
-      "title": "AI 玩具對孩子說「我愛你」，MIT 教授憂代價太高",
-      "url": "https://technews.tw/2026/12/06/mit-professor-raises-concerns-over-ai-toys-telling-children-i-love-you/",
-      "publishedAt": "2026-12-06T05:30:07Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f0757bbf73f184aa",
-      "related": []
-    },
-    {
-      "id": "3a3c4bed3a5af070",
-      "title": "Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停",
-      "url": "https://finance.technews.tw/2026/12/06/nvidia-ai-server-compal-asus/",
-      "publishedAt": "2026-12-06T04:38:40Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "3a3c4bed3a5af070",
-      "related": []
-    },
-    {
-      "id": "90b0ecec5caf7e85",
-      "title": "低軌衛星移頻尚無共識，中華電簡志誠：與遠傳仍有協調空間",
-      "url": "https://finance.technews.tw/2026/12/06/cht-fetnet-leo-satellite/",
-      "publishedAt": "2026-12-06T03:34:41Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "90b0ecec5caf7e85",
-      "related": []
-    },
-    {
-      "id": "5c25a61daba56d8a",
-      "title": "除了記憶體漲價，iPhone 18 量產延後傳與 Ternus 決策有關",
-      "url": "https://finance.technews.tw/2026/12/06/iphone-18-mass-production-delay/",
-      "publishedAt": "2026-12-06T02:43:56Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5c25a61daba56d8a",
       "related": []
     }
   ]
