@@ -1,24 +1,54 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T23:43:59Z",
-  "contentUpdatedAt": "2026-12-06T23:43:59Z",
+  "generatedAt": "2026-12-07T01:07:32Z",
+  "contentUpdatedAt": "2026-12-07T01:07:32Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-06T23:43:59Z",
+      "lastSuccess": "2026-12-07T01:07:32Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-06T23:43:59Z",
+      "lastSuccess": "2026-12-07T01:07:32Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "91ec9900a8c36051",
+      "title": "F5將斥資7億美元併購Zenity，強化AI代理行為分析與執行階段防護能力",
+      "url": "https://www.ithome.com.tw/news/181050",
+      "publishedAt": "2026-12-07T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "91ec9900a8c36051",
+      "related": []
+    },
+    {
+      "id": "883dc37924cd688f",
+      "title": "F5預測2027年資安趨勢，AI代理行為管控、密碼學敏捷性與預測式虛擬修補成焦點",
+      "url": "https://www.ithome.com.tw/news/181048",
+      "publishedAt": "2026-12-07T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "883dc37924cd688f",
+      "related": []
+    },
+    {
+      "id": "e012b0801ebbd250",
+      "title": "Deloitte預測2027年全球具備AI能力的資安解決方案支出將成長近5成，自動化防禦、AI代理安全及整合式資安平臺成投資重點",
+      "url": "https://www.ithome.com.tw/news/181045",
+      "publishedAt": "2026-12-07T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "e012b0801ebbd250",
+      "related": []
+    },
     {
       "id": "f0757bbf73f184aa",
       "title": "AI 玩具對孩子說「我愛你」，MIT 教授憂代價太高",
@@ -237,36 +267,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "f0568d933dcdf1b0",
-      "related": []
-    },
-    {
-      "id": "0233f2d589e4c8a1",
-      "title": "Acronis網站管理控制系統的備份外掛程式漏洞遭積極利用",
-      "url": "https://www.ithome.com.tw/news/181010",
-      "publishedAt": "2026-12-04T01:12:38Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "0233f2d589e4c8a1",
-      "related": []
-    },
-    {
-      "id": "0c5f14d6b69179d6",
-      "title": "歐盟初步認定Meta防堵詐騙廣告不力，最高恐罰全球年營收6%",
-      "url": "https://www.ithome.com.tw/news/181009",
-      "publishedAt": "2026-12-04T00:12:54Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "0c5f14d6b69179d6",
-      "related": []
-    },
-    {
-      "id": "82be6692a4249145",
-      "title": "8家科技巨頭聯合呼籲加速後量子密碼學轉型",
-      "url": "https://www.ithome.com.tw/news/181008",
-      "publishedAt": "2026-12-04T00:12:19Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "82be6692a4249145",
       "related": []
     }
   ]
