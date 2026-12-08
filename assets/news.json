@@ -1,84 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T13:52:02Z",
-  "contentUpdatedAt": "2026-12-08T13:52:02Z",
+  "generatedAt": "2026-12-08T15:02:07Z",
+  "contentUpdatedAt": "2026-12-08T15:02:07Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-08T13:52:02Z",
+      "lastSuccess": "2026-12-08T15:02:07Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-08T13:52:02Z",
+      "lastSuccess": "2026-12-08T15:02:07Z",
       "ok": true
     }
   ],
   "articles": [
-    {
-      "id": "f4e1b20c8193fa80",
-      "title": "三星拚價格競爭力 傳 S27 系列僅高階機型喊漲",
-      "url": "https://technews.tw/2026/12/08/galaxy-s27-price-hikes-may-be-limited-to-high-end-models/",
-      "publishedAt": "2026-12-08T05:30:05Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f4e1b20c8193fa80",
-      "related": []
-    },
-    {
-      "id": "e00ae7aff351fc37",
-      "title": "輝達傳部分董事盼再延財報、庫藏股計畫恐受限？",
-      "url": "https://finance.technews.tw/2026/12/08/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay/",
-      "publishedAt": "2026-12-08T05:20:56Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "e00ae7aff351fc37",
-      "related": []
-    },
-    {
-      "id": "b51fb9b59cee7172",
-      "title": "AI 代理協助駭客連續入侵三家企業單一登入系統，手法一次比一次精進",
-      "url": "https://infosecu.technews.tw/2026/12/08/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/",
-      "publishedAt": "2026-12-08T04:40:39Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b51fb9b59cee7172",
-      "related": []
-    },
-    {
-      "id": "e1a4cd409f65c09b",
-      "title": "Quantinuum 執行長預告量子運算兩年內迎來突破，「創新速度再也不會這麼慢」",
-      "url": "https://technews.tw/2026/12/08/quantinuum-ceo-ai-quantum-drug-discovery/",
-      "publishedAt": "2026-12-08T04:30:20Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "e1a4cd409f65c09b",
-      "related": []
-    },
-    {
-      "id": "ed095727e9f95401",
-      "title": "記憶體被 AI 吸走、價格飆漲十倍，2027 年新車恐貴 300 美元",
-      "url": "https://technews.tw/2026/12/08/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply/",
-      "publishedAt": "2026-12-08T04:20:16Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ed095727e9f95401",
-      "related": []
-    },
-    {
-      "id": "eba84f0e41bc694f",
-      "title": "0053 完成 1 拆 8 轉型不配息！成立來狂賺 1057% 超車 0050",
-      "url": "https://finance.technews.tw/2026/12/08/0053/",
-      "publishedAt": "2026-12-08T04:13:24Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "eba84f0e41bc694f",
-      "related": []
-    },
     {
       "id": "3514619ae54d580d",
       "title": "OpenSSL發布4.1.1版，修補16個漏洞",
@@ -107,76 +47,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "f62f90ed19cdf4c4",
-      "related": []
-    },
-    {
-      "id": "1bc40abc2168b300",
-      "title": "BBC 實測 AI 教做炸彈「成功引爆」，Grok、Gemini 遭繞過防護掀監管呼聲",
-      "url": "https://technews.tw/2026/12/08/ai-chatbot-defenses-fail-bomb-making-guide/",
-      "publishedAt": "2026-12-08T04:10:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "1bc40abc2168b300",
-      "related": []
-    },
-    {
-      "id": "1ac4fd30c0a4cf3d",
-      "title": "Cohere 語音辨識新模型 Transcribe 2，稱登頂 Hugging Face 開放模型評測",
-      "url": "https://technews.tw/2026/12/08/cohere-introduces-transcribe-2/",
-      "publishedAt": "2026-12-08T04:04:58Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "1ac4fd30c0a4cf3d",
-      "related": []
-    },
-    {
-      "id": "772d8db92ce02efa",
-      "title": "英國明年 5 月禁未滿 16 歲兒少使用社群媒體",
-      "url": "https://technews.tw/2026/12/08/uk-to-ban-under-16s-from-social-media-starting-next-may/",
-      "publishedAt": "2026-12-08T04:00:30Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "772d8db92ce02efa",
-      "related": []
-    },
-    {
-      "id": "57a8dd9374d5406e",
-      "title": "核電復興帶動燃料需求，Centrus 加速擴產瞄準 2033 年",
-      "url": "https://technews.tw/2026/12/08/nuclear-renaissance-drives-fuel-demand-centrus-expansion-2033/",
-      "publishedAt": "2026-12-08T03:59:07Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "57a8dd9374d5406e",
-      "related": []
-    },
-    {
-      "id": "0b76469ace6f42c5",
-      "title": "微軟 Edge 將推 AI 疑難排解助理，瀏覽器出問題自己解答",
-      "url": "https://technews.tw/2026/12/08/microsoft-edges-new-ai-help-desk-sounds-great-until-you-read-who-actually-gets-it/",
-      "publishedAt": "2026-12-08T03:50:03Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "0b76469ace6f42c5",
-      "related": []
-    },
-    {
-      "id": "2094a29bdbb19111",
-      "title": "輝達法務長國會證詞：曾因晶片走私疑慮擋下部分美超微交易",
-      "url": "https://infosecu.technews.tw/2026/12/08/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips/",
-      "publishedAt": "2026-12-08T03:40:32Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2094a29bdbb19111",
-      "related": []
-    },
-    {
-      "id": "cba2f2ec2d50165e",
-      "title": "eBay、亞馬遜禁售 AI 玩具，賣家改標「14 歲以上」照樣賣",
-      "url": "https://infosecu.technews.tw/2026/12/08/ai-toys-remain-easy-to-buy-despite-efforts-to-keep-them-from-children/",
-      "publishedAt": "2026-12-08T03:30:46Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "cba2f2ec2d50165e",
       "related": []
     },
     {
@@ -297,6 +167,86 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "8d9bf0c05e6e1e47",
+      "related": []
+    },
+    {
+      "id": "85a5357a455ebcbf",
+      "title": "AI 心理支持的下一步，「顧客旅程地圖」可望成為產品設計與監管參考",
+      "url": "https://technews.tw/2026/12/08/ai-mental-health-applications/",
+      "publishedAt": "2026-12-07T16:00:25Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "85a5357a455ebcbf",
+      "related": []
+    },
+    {
+      "id": "77210185c5b3c7f7",
+      "title": "中國若參與，Anthropic 執行長支持全球暫停 AI 發展",
+      "url": "https://technews.tw/2026/12/07/anthropic-ceo-supports-global-ai-moratorium-china-participation/",
+      "publishedAt": "2026-12-07T10:00:21Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "77210185c5b3c7f7",
+      "related": []
+    },
+    {
+      "id": "9f0ab98c4663fab7",
+      "title": "全台最大地熱案場獲准籌設，結元能源與科技龍頭洽談售電",
+      "url": "https://technews.tw/2026/12/07/taiwan-largest-geothermal-project-approved-chieh-yuan-energy-power-sales/",
+      "publishedAt": "2026-12-07T09:13:56Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "9f0ab98c4663fab7",
+      "related": []
+    },
+    {
+      "id": "122d9943370e90f7",
+      "title": "台積電創收盤第三大跌點，市值蒸發 3.11 兆元",
+      "url": "https://finance.technews.tw/2026/12/07/tsmc-third-largest-drop-3-trillion-market-value/",
+      "publishedAt": "2026-12-07T08:45:55Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "122d9943370e90f7",
+      "related": []
+    },
+    {
+      "id": "c7f39ece6b230210",
+      "title": "崇越海外營收大躍進，11 月營收年增逾五成",
+      "url": "https://finance.technews.tw/2026/12/07/topcos-overseas-revenue-surges/",
+      "publishedAt": "2026-12-07T08:40:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "c7f39ece6b230210",
+      "related": []
+    },
+    {
+      "id": "600f4081aa8d8c70",
+      "title": "科技巨頭搶進馬來西亞綠電市場，亞馬遜簽下最長 30 年購電協議",
+      "url": "https://technews.tw/2026/12/07/tech-giants-malaysia-green-energy-amazon-30-year-ppa/",
+      "publishedAt": "2026-12-07T08:38:22Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "600f4081aa8d8c70",
+      "related": []
+    },
+    {
+      "id": "5d3be38d1626ac99",
+      "title": "與輝達執行長黃仁勳同名，24 歲新加坡學生 LinkedIn 自嘲爆紅順勢助攻 AI 新創",
+      "url": "https://ccc.technews.tw/2026/12/07/singapore-young-jensen-huang-viral/",
+      "publishedAt": "2026-12-07T08:30:13Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5d3be38d1626ac99",
+      "related": []
+    },
+    {
+      "id": "f198732bdf050a93",
+      "title": "韓國 AI 代理 Pickle 爆紅引業者緊張，Naver、酷澎、韓國鐵道公社相繼封鎖致科技部出面協調",
+      "url": "https://infosecu.technews.tw/2026/12/07/south-korean-platforms-restrict-pickle-as-ai-agent-risks-mount/",
+      "publishedAt": "2026-12-07T08:20:48Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f198732bdf050a93",
       "related": []
     }
   ]
