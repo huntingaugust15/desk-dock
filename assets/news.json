@@ -1,32 +1,42 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T23:57:01Z",
-  "contentUpdatedAt": "2026-12-07T23:57:01Z",
+  "generatedAt": "2026-12-08T01:10:26Z",
+  "contentUpdatedAt": "2026-12-08T01:10:26Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-07T23:57:01Z",
+      "lastSuccess": "2026-12-08T01:10:26Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-07T23:57:01Z",
+      "lastSuccess": "2026-12-08T01:10:26Z",
       "ok": true
     }
   ],
   "articles": [
     {
-      "id": "85a5357a455ebcbf",
-      "title": "AI 心理支持的下一步，「顧客旅程地圖」可望成為產品設計與監管參考",
-      "url": "https://technews.tw/2026/12/08/ai-mental-health-applications/",
-      "publishedAt": "2026-12-07T16:00:25Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "85a5357a455ebcbf",
+      "id": "eb1b4e0eefa1c7ba",
+      "title": "SailPoint揭2027年身分安全趨勢，AI代理治理缺口、機器憑證攻擊成焦點",
+      "url": "https://www.ithome.com.tw/news/181079",
+      "publishedAt": "2026-12-08T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "eb1b4e0eefa1c7ba",
+      "related": []
+    },
+    {
+      "id": "0f36fa261b2dc6e7",
+      "title": "Flashpoint揭2027年資安威脅趨勢，AI加速攻擊鏈並改變網路犯罪模式",
+      "url": "https://www.ithome.com.tw/news/181065",
+      "publishedAt": "2026-12-08T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "0f36fa261b2dc6e7",
       "related": []
     },
     {
@@ -227,26 +237,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "a58504e4cee0865f",
-      "related": []
-    },
-    {
-      "id": "ec1709fc875bb499",
-      "title": "Windows免費工具Q-Dir及DesktopOK遭供應鏈攻擊，微軟揭露駭客分階段部署兩種後門程式",
-      "url": "https://www.ithome.com.tw/news/181085",
-      "publishedAt": "2026-12-07T01:12:01Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "ec1709fc875bb499",
-      "related": []
-    },
-    {
-      "id": "e9034ea452d8bd61",
-      "title": "電商數據分析服務商Triple Whale遭駭，駭客利用AI攻擊框架ARTEX，約三分之一企業客戶受波及",
-      "url": "https://www.ithome.com.tw/news/181081",
-      "publishedAt": "2026-12-07T00:12:02Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "e9034ea452d8bd61",
       "related": []
     }
   ]
