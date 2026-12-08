@@ -1,24 +1,54 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T04:02:08Z",
-  "contentUpdatedAt": "2026-12-08T04:02:08Z",
+  "generatedAt": "2026-12-08T05:06:32Z",
+  "contentUpdatedAt": "2026-12-08T05:06:32Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-08T04:02:08Z",
+      "lastSuccess": "2026-12-08T05:06:32Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-08T04:02:08Z",
+      "lastSuccess": "2026-12-08T05:06:32Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "3514619ae54d580d",
+      "title": "OpenSSL發布4.1.1版，修補16個漏洞",
+      "url": "https://www.ithome.com.tw/news/181106",
+      "publishedAt": "2026-12-08T04:12:31Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "3514619ae54d580d",
+      "related": []
+    },
+    {
+      "id": "5da9fe15c9ede68a",
+      "title": "駭客借助AI入侵Apereo CAS單一登入伺服器，竊取約9千組多因素驗證資料",
+      "url": "https://www.ithome.com.tw/news/181104",
+      "publishedAt": "2026-12-08T04:12:24Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "5da9fe15c9ede68a",
+      "related": []
+    },
+    {
+      "id": "f62f90ed19cdf4c4",
+      "title": "HashiCorp軟體簽章與發布憑證疑遭竊，官方籲暫停自動升級",
+      "url": "https://www.ithome.com.tw/news/181099",
+      "publishedAt": "2026-12-08T04:12:19Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "f62f90ed19cdf4c4",
+      "related": []
+    },
     {
       "id": "598398fbd6dd8f8e",
       "title": "全球332個存在高風險漏洞的Jira Data Center執行個體暴露於公開網路",
@@ -37,6 +67,16 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "c186b02bbf2ab46f",
+      "related": []
+    },
+    {
+      "id": "4b12ff3d51cd76a9",
+      "title": "Apache警告已終止支援的機器學習平臺Submarine存在重大漏洞",
+      "url": "https://www.ithome.com.tw/news/181103",
+      "publishedAt": "2026-12-08T03:12:27Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "4b12ff3d51cd76a9",
       "related": []
     },
     {
@@ -130,113 +170,123 @@
       "related": []
     },
     {
-      "id": "eb1b4e0eefa1c7ba",
-      "title": "SailPoint揭2027年身分安全趨勢，AI代理治理缺口、機器憑證攻擊成焦點",
-      "url": "https://www.ithome.com.tw/news/181079",
-      "publishedAt": "2026-12-08T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "eb1b4e0eefa1c7ba",
-      "related": []
-    },
-    {
-      "id": "0f36fa261b2dc6e7",
-      "title": "Flashpoint揭2027年資安威脅趨勢，AI加速攻擊鏈並改變網路犯罪模式",
-      "url": "https://www.ithome.com.tw/news/181065",
-      "publishedAt": "2026-12-08T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "0f36fa261b2dc6e7",
-      "related": []
-    },
-    {
-      "id": "77210185c5b3c7f7",
-      "title": "中國若參與，Anthropic 執行長支持全球暫停 AI 發展",
-      "url": "https://technews.tw/2026/12/07/anthropic-ceo-supports-global-ai-moratorium-china-participation/",
-      "publishedAt": "2026-12-07T10:00:21Z",
+      "id": "f3a6cf45e06c0857",
+      "title": "跨足高端電力系統！南亞結盟韓廠 LS Electric 揮軍美國資料中心重電",
+      "url": "https://finance.technews.tw/2026/12/07/ls-electric/",
+      "publishedAt": "2026-12-07T05:16:05Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "77210185c5b3c7f7",
+      "clusterId": "f3a6cf45e06c0857",
       "related": []
     },
     {
-      "id": "9f0ab98c4663fab7",
-      "title": "全台最大地熱案場獲准籌設，結元能源與科技龍頭洽談售電",
-      "url": "https://technews.tw/2026/12/07/taiwan-largest-geothermal-project-approved-chieh-yuan-energy-power-sales/",
-      "publishedAt": "2026-12-07T09:13:56Z",
+      "id": "10fa1b4b897e88eb",
+      "title": "字節 Seed 不採蒸餾 擴大預訓練規模提升模型能力",
+      "url": "https://technews.tw/2026/12/07/bytedance-seed-avoids-distillation-expands-pretraining-scale/",
+      "publishedAt": "2026-12-07T04:30:52Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "9f0ab98c4663fab7",
+      "clusterId": "10fa1b4b897e88eb",
       "related": []
     },
     {
-      "id": "122d9943370e90f7",
-      "title": "台積電創收盤第三大跌點，市值蒸發 3.11 兆元",
-      "url": "https://finance.technews.tw/2026/12/07/tsmc-third-largest-drop-3-trillion-market-value/",
-      "publishedAt": "2026-12-07T08:45:55Z",
+      "id": "a925b504d4ca6367",
+      "title": "實質殖利率逼 3% 美銀：防 AI 泡沫破裂 看好軟著陸",
+      "url": "https://finance.technews.tw/2026/12/07/bond-yields-are-flashing-the-warning-that-preceded-the-2008-crash-and-japans-real-estate-bust/",
+      "publishedAt": "2026-12-07T04:20:26Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "122d9943370e90f7",
+      "clusterId": "a925b504d4ca6367",
       "related": []
     },
     {
-      "id": "c7f39ece6b230210",
-      "title": "崇越海外營收大躍進，11 月營收年增逾五成",
-      "url": "https://finance.technews.tw/2026/12/07/topcos-overseas-revenue-surges/",
-      "publishedAt": "2026-12-07T08:40:57Z",
+      "id": "0d591cd3abaff71c",
+      "title": "瑞銀揭密 440 位「登月型富豪」，擲 5.6 兆美元豪賭 AI 與長壽科技",
+      "url": "https://technews.tw/2026/12/07/tycoons-invest-ai-longevity-technology/",
+      "publishedAt": "2026-12-07T04:10:34Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "c7f39ece6b230210",
+      "clusterId": "0d591cd3abaff71c",
       "related": []
     },
     {
-      "id": "600f4081aa8d8c70",
-      "title": "科技巨頭搶進馬來西亞綠電市場，亞馬遜簽下最長 30 年購電協議",
-      "url": "https://technews.tw/2026/12/07/tech-giants-malaysia-green-energy-amazon-30-year-ppa/",
-      "publishedAt": "2026-12-07T08:38:22Z",
+      "id": "843c9aa6d660d844",
+      "title": "瞄準 AI 記憶體連接架構瓶頸，Astera Labs 擴增台北、新竹實驗室規模",
+      "url": "https://technews.tw/2026/12/07/memory-controller/",
+      "publishedAt": "2026-12-07T04:08:50Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "600f4081aa8d8c70",
+      "clusterId": "843c9aa6d660d844",
       "related": []
     },
     {
-      "id": "5d3be38d1626ac99",
-      "title": "與輝達執行長黃仁勳同名，24 歲新加坡學生 LinkedIn 自嘲爆紅順勢助攻 AI 新創",
-      "url": "https://ccc.technews.tw/2026/12/07/singapore-young-jensen-huang-viral/",
-      "publishedAt": "2026-12-07T08:30:13Z",
+      "id": "a770537a2d5860b0",
+      "title": "輝達共同創辦人普里姆早年就出清持股，錯失逾 4,500 億美元身家",
+      "url": "https://finance.technews.tw/2026/12/07/nvidia-cofounder-curtis-priem-could-have-held-a-450-billion-stake/",
+      "publishedAt": "2026-12-07T04:00:10Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "5d3be38d1626ac99",
+      "clusterId": "a770537a2d5860b0",
       "related": []
     },
     {
-      "id": "f198732bdf050a93",
-      "title": "韓國 AI 代理 Pickle 爆紅引業者緊張，Naver、酷澎、韓國鐵道公社相繼封鎖致科技部出面協調",
-      "url": "https://infosecu.technews.tw/2026/12/07/south-korean-platforms-restrict-pickle-as-ai-agent-risks-mount/",
-      "publishedAt": "2026-12-07T08:20:48Z",
+      "id": "1bd2c15dc40cdf66",
+      "title": "通膨降溫、AI 股回穩 資金回流按讚全球股票基金",
+      "url": "https://finance.technews.tw/2026/12/07/funds-flow-back-into-global-equity-funds/",
+      "publishedAt": "2026-12-07T03:50:50Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "f198732bdf050a93",
+      "clusterId": "1bd2c15dc40cdf66",
       "related": []
     },
     {
-      "id": "725d2329f8bd6a33",
-      "title": "Cloudflare加速後量子密碼學轉型，提前至2027年完成",
-      "url": "https://www.ithome.com.tw/news/181063",
-      "publishedAt": "2026-12-07T04:12:07Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "725d2329f8bd6a33",
+      "id": "f46a641211a76dea",
+      "title": "輝達出口合規審查升級，台灣 AI 供應鏈面臨壓力衝擊台股",
+      "url": "https://technews.tw/2026/12/07/nvidia-steps-up-export-compliance-reviews-taiwans-ai-supply-chain-faces-pressure/",
+      "publishedAt": "2026-12-07T03:50:31Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f46a641211a76dea",
       "related": []
     },
     {
-      "id": "57d95a960cc0771f",
-      "title": "埃及、馬來西亞、巴西大型LED看板接連遭駭、播放不雅影片，駭客宣稱利用內容派送軟體漏洞",
-      "url": "https://www.ithome.com.tw/news/181060",
-      "publishedAt": "2026-12-07T04:12:03Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "57d95a960cc0771f",
+      "id": "61348ef0d0ed04c5",
+      "title": "研究人員發現密碼學弱點，Anthropic 與 OpenAI 加速轉向後量子加密",
+      "url": "https://infosecu.technews.tw/2026/12/07/anthropic-and-openai-issue-joint-statement-on-recent-cryptographic-advances/",
+      "publishedAt": "2026-12-07T03:44:45Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "61348ef0d0ed04c5",
+      "related": []
+    },
+    {
+      "id": "123d25fbbff28fcd",
+      "title": "故意留漏洞給駭客偷，日本藝術家用 AI 造 6 億筆假個資反將黑市一軍",
+      "url": "https://infosecu.technews.tw/2026/12/07/ai-generates-fake-personal-information/",
+      "publishedAt": "2026-12-07T03:30:23Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "123d25fbbff28fcd",
+      "related": []
+    },
+    {
+      "id": "2d147f57a2a584f2",
+      "title": "AI 自我改進衝支出？馬斯克：高速互連 GPU 租價飆",
+      "url": "https://technews.tw/2026/12/07/ai-self-improvement-spending-musk-gpu-rental-prices-spike/",
+      "publishedAt": "2026-12-07T03:25:45Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "2d147f57a2a584f2",
+      "related": []
+    },
+    {
+      "id": "42470f1f791cb4cd",
+      "title": "再尋 iPhone 護殼環保替代品，傳蘋果瞄準菌絲體",
+      "url": "https://ccc.technews.tw/2026/12/07/iphone-case-mycelium/",
+      "publishedAt": "2026-12-07T03:23:56Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "42470f1f791cb4cd",
       "related": []
     }
   ]
