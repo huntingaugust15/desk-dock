@@ -1,20 +1,27 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T08:47:50Z",
+  "generatedAt": "2026-12-08T10:10:38Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-08T08:47:50Z"
+      "checkedAt": "2026-12-08T10:10:38Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-08T08:47:50Z"
+      "checkedAt": "2026-12-08T10:10:38Z"
     }
   ],
   "partial": false,
   "articles": [
+    {
+      "id": "7ca30a63ad78a343",
+      "title": "Rice signs new Arsenal contract until 2031",
+      "url": "https://www.skysports.com/football/news/11670/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year",
+      "publishedAt": "2026-12-08T10:00:00Z",
+      "source": "Sky Sports"
+    },
     {
       "id": "de99828136ec0582",
       "title": "Arteta defends Arsenal's winless run amid calls for January signings",

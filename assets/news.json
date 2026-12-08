@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T08:47:49Z",
-  "contentUpdatedAt": "2026-12-08T06:05:50Z",
+  "generatedAt": "2026-12-08T10:10:35Z",
+  "contentUpdatedAt": "2026-12-08T10:10:35Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-08T08:47:49Z",
+      "lastSuccess": "2026-12-08T10:10:35Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-08T08:47:49Z",
+      "lastSuccess": "2026-12-08T10:10:35Z",
       "ok": true
     }
   ],
@@ -51,7 +51,7 @@
     },
     {
       "id": "598398fbd6dd8f8e",
-      "title": "全球332個存在高風險漏洞的Jira Data Center執行個體暴露於公開網路",
+      "title": "Jira Data Center有332個存在高風險漏洞的執行個體暴露於公開網路",
       "url": "https://www.ithome.com.tw/news/181097",
       "publishedAt": "2026-12-08T03:12:41Z",
       "sourceId": "ithome",
@@ -170,16 +170,6 @@
       "related": []
     },
     {
-      "id": "85a5357a455ebcbf",
-      "title": "AI 心理支持的下一步，「顧客旅程地圖」可望成為產品設計與監管參考",
-      "url": "https://technews.tw/2026/12/08/ai-mental-health-applications/",
-      "publishedAt": "2026-12-07T16:00:25Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "85a5357a455ebcbf",
-      "related": []
-    },
-    {
       "id": "77210185c5b3c7f7",
       "title": "中國若參與，Anthropic 執行長支持全球暫停 AI 發展",
       "url": "https://technews.tw/2026/12/07/anthropic-ceo-supports-global-ai-moratorium-china-participation/",
@@ -247,6 +237,16 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "f198732bdf050a93",
+      "related": []
+    },
+    {
+      "id": "0a32f54ec00462ca",
+      "title": "馬斯克與比爾蓋茲口水戰升溫，為 DOGE 刪減 USAID 預算與媒體捐款隔空交火",
+      "url": "https://technews.tw/2026/12/07/elon-musk-bill-gates-clash/",
+      "publishedAt": "2026-12-07T08:10:42Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "0a32f54ec00462ca",
       "related": []
     }
   ]
