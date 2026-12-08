@@ -1,24 +1,154 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T11:31:27Z",
-  "contentUpdatedAt": "2026-12-08T11:31:27Z",
+  "generatedAt": "2026-12-08T12:36:03Z",
+  "contentUpdatedAt": "2026-12-08T12:36:03Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-08T11:31:27Z",
+      "lastSuccess": "2026-12-08T12:36:03Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-08T11:31:27Z",
+      "lastSuccess": "2026-12-08T12:36:03Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "396ff14e79200d32",
+      "title": "電池商機吹進核電廠，磷酸鐵鋰電池瞄準備援市場",
+      "url": "https://technews.tw/2026/12/08/nuclear-power-plants-lfp-battery-backup-market/",
+      "publishedAt": "2026-12-08T09:59:29Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "396ff14e79200d32",
+      "related": []
+    },
+    {
+      "id": "27e518f0732d0d97",
+      "title": "群聯 11 月營收再創歷史新高，Phison AI Solution Day 會場李文如低調現身",
+      "url": "https://finance.technews.tw/2026/12/08/phisons-november-revenue-hits-another-all-time-high/",
+      "publishedAt": "2026-12-08T09:45:02Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "27e518f0732d0d97",
+      "related": []
+    },
+    {
+      "id": "34eab8b9e1d7419f",
+      "title": "攜手 Anthropic 搶搭 AI 製藥商機，瑞士設備商 Tecan 股價今年近翻倍",
+      "url": "https://finance.technews.tw/2026/12/08/anthropic-pact-makes-lab-firm-tecan-a-top-stock-on-ai-drug-bets/",
+      "publishedAt": "2026-12-08T09:40:23Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "34eab8b9e1d7419f",
+      "related": []
+    },
+    {
+      "id": "14bbeb2cc0b29ade",
+      "title": "潘健成：地端應用三年內將成龐大市場，群聯擴編團隊布局中南部",
+      "url": "https://finance.technews.tw/2026/12/08/on-premises-applications-will-become-a-massive-market-within-three-years/",
+      "publishedAt": "2026-12-08T09:35:23Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "14bbeb2cc0b29ade",
+      "related": []
+    },
+    {
+      "id": "046037ad06ada13f",
+      "title": "潘健成：群聯備戰 2027 年企業級應用，看好地端商機持續加碼自家股",
+      "url": "https://finance.technews.tw/2026/12/08/phison-prepares-for-enterprise-applications-in-2027/",
+      "publishedAt": "2026-12-08T09:10:20Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "046037ad06ada13f",
+      "related": []
+    },
+    {
+      "id": "77cbadfa777df21d",
+      "title": "X-BAT 無人戰機完成地面點火，最快 2027 年 2 月進行無繫留試飛",
+      "url": "https://technews.tw/2026/12/08/shield-ais-x-bat-completed-initial-tethered-test-flight/",
+      "publishedAt": "2026-12-08T09:07:24Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "77cbadfa777df21d",
+      "related": []
+    },
+    {
+      "id": "47682a8fea7d95a8",
+      "title": "AI 打破傳統淡季魔咒！國巨 11 月營收衝破 180 億元改寫新高紀錄",
+      "url": "https://finance.technews.tw/2026/12/08/standard-product-demand/",
+      "publishedAt": "2026-12-08T09:06:51Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "47682a8fea7d95a8",
+      "related": []
+    },
+    {
+      "id": "75c5dac45d5cafb2",
+      "title": "邁入代理式治理，戴爾科技 CTO 預測：Agent 驅動需求、掌握 Token 經濟學",
+      "url": "https://technews.tw/2026/12/08/dell-technologies-cto-s-key-tech-predictions-for-2027/",
+      "publishedAt": "2026-12-08T08:54:56Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "75c5dac45d5cafb2",
+      "related": []
+    },
+    {
+      "id": "07300f8c4a380311",
+      "title": "初代 Tensor 手機走入歷史，Google 正式停止 Pixel 6 系列更新",
+      "url": "https://technews.tw/2026/12/08/pixel-6-pixel-6-pro-final-updates/",
+      "publishedAt": "2026-12-08T08:50:13Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "07300f8c4a380311",
+      "related": []
+    },
+    {
+      "id": "b00b870a88541e03",
+      "title": "摩爾線程完成 2 萬顆 GPU 交付，同步解禁近四成股分",
+      "url": "https://technews.tw/2026/12/08/moore-threads-mtt-s5000-gpu/",
+      "publishedAt": "2026-12-08T08:43:31Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b00b870a88541e03",
+      "related": []
+    },
+    {
+      "id": "78490379ac3aa534",
+      "title": "BBU 廠 11 月營收續強，AES-KY、新盛力雙創新高",
+      "url": "https://technews.tw/2026/12/08/bbu-makers-nov-revenue-strong-ai-server-battery-upgrade/",
+      "publishedAt": "2026-12-08T08:27:10Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "78490379ac3aa534",
+      "related": []
+    },
+    {
+      "id": "ed0ffc052762bfd0",
+      "title": "紐時告馬斯克 SpaceXSI，未經授權用新聞內容訓練 AI",
+      "url": "https://technews.tw/2026/12/08/the-new-york-times-sues-spacexs-a-i-unit-for-copyright-infringement/",
+      "publishedAt": "2026-12-08T08:20:08Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "ed0ffc052762bfd0",
+      "related": []
+    },
+    {
+      "id": "72535b8bad1dc301",
+      "title": "阿里巴巴發表影音模型，搶占 AI 短劇市場",
+      "url": "https://technews.tw/2026/12/08/alibaba-happy-wan/",
+      "publishedAt": "2026-12-08T08:10:05Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "72535b8bad1dc301",
+      "related": []
+    },
     {
       "id": "3514619ae54d580d",
       "title": "OpenSSL發布4.1.1版，修補16個漏洞",
@@ -167,86 +297,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "8d9bf0c05e6e1e47",
-      "related": []
-    },
-    {
-      "id": "85a5357a455ebcbf",
-      "title": "AI 心理支持的下一步，「顧客旅程地圖」可望成為產品設計與監管參考",
-      "url": "https://technews.tw/2026/12/08/ai-mental-health-applications/",
-      "publishedAt": "2026-12-07T16:00:25Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "85a5357a455ebcbf",
-      "related": []
-    },
-    {
-      "id": "77210185c5b3c7f7",
-      "title": "中國若參與，Anthropic 執行長支持全球暫停 AI 發展",
-      "url": "https://technews.tw/2026/12/07/anthropic-ceo-supports-global-ai-moratorium-china-participation/",
-      "publishedAt": "2026-12-07T10:00:21Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "77210185c5b3c7f7",
-      "related": []
-    },
-    {
-      "id": "9f0ab98c4663fab7",
-      "title": "全台最大地熱案場獲准籌設，結元能源與科技龍頭洽談售電",
-      "url": "https://technews.tw/2026/12/07/taiwan-largest-geothermal-project-approved-chieh-yuan-energy-power-sales/",
-      "publishedAt": "2026-12-07T09:13:56Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "9f0ab98c4663fab7",
-      "related": []
-    },
-    {
-      "id": "122d9943370e90f7",
-      "title": "台積電創收盤第三大跌點，市值蒸發 3.11 兆元",
-      "url": "https://finance.technews.tw/2026/12/07/tsmc-third-largest-drop-3-trillion-market-value/",
-      "publishedAt": "2026-12-07T08:45:55Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "122d9943370e90f7",
-      "related": []
-    },
-    {
-      "id": "c7f39ece6b230210",
-      "title": "崇越海外營收大躍進，11 月營收年增逾五成",
-      "url": "https://finance.technews.tw/2026/12/07/topcos-overseas-revenue-surges/",
-      "publishedAt": "2026-12-07T08:40:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c7f39ece6b230210",
-      "related": []
-    },
-    {
-      "id": "600f4081aa8d8c70",
-      "title": "科技巨頭搶進馬來西亞綠電市場，亞馬遜簽下最長 30 年購電協議",
-      "url": "https://technews.tw/2026/12/07/tech-giants-malaysia-green-energy-amazon-30-year-ppa/",
-      "publishedAt": "2026-12-07T08:38:22Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "600f4081aa8d8c70",
-      "related": []
-    },
-    {
-      "id": "5d3be38d1626ac99",
-      "title": "與輝達執行長黃仁勳同名，24 歲新加坡學生 LinkedIn 自嘲爆紅順勢助攻 AI 新創",
-      "url": "https://ccc.technews.tw/2026/12/07/singapore-young-jensen-huang-viral/",
-      "publishedAt": "2026-12-07T08:30:13Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5d3be38d1626ac99",
-      "related": []
-    },
-    {
-      "id": "f198732bdf050a93",
-      "title": "韓國 AI 代理 Pickle 爆紅引業者緊張，Naver、酷澎、韓國鐵道公社相繼封鎖致科技部出面協調",
-      "url": "https://infosecu.technews.tw/2026/12/07/south-korean-platforms-restrict-pickle-as-ai-agent-risks-mount/",
-      "publishedAt": "2026-12-07T08:20:48Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f198732bdf050a93",
       "related": []
     }
   ]
