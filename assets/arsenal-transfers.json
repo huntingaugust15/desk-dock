@@ -1,20 +1,27 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T10:10:38Z",
+  "generatedAt": "2026-12-08T11:31:28Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-08T10:10:38Z"
+      "checkedAt": "2026-12-08T11:31:28Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-08T10:10:38Z"
+      "checkedAt": "2026-12-08T11:31:28Z"
     }
   ],
   "partial": false,
   "articles": [
+    {
+      "id": "622490ad37d65140",
+      "title": "New contract! PL champ Rice's best bits for Arsenal",
+      "url": "https://www.skysports.com/watch/video/13621458/declan-rices-premier-league-best-bits-for-arsenal-from-2025-2026",
+      "publishedAt": "2026-12-08T10:00:00Z",
+      "source": "Sky Sports"
+    },
     {
       "id": "7ca30a63ad78a343",
       "title": "Rice signs new Arsenal contract until 2031",
