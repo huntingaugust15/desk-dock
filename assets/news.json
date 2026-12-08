@@ -1,152 +1,82 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T12:36:03Z",
-  "contentUpdatedAt": "2026-12-08T12:36:03Z",
+  "generatedAt": "2026-12-08T13:52:02Z",
+  "contentUpdatedAt": "2026-12-08T13:52:02Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-08T12:36:03Z",
+      "lastSuccess": "2026-12-08T13:52:02Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-08T12:36:03Z",
+      "lastSuccess": "2026-12-08T13:52:02Z",
       "ok": true
     }
   ],
   "articles": [
     {
-      "id": "396ff14e79200d32",
-      "title": "電池商機吹進核電廠，磷酸鐵鋰電池瞄準備援市場",
-      "url": "https://technews.tw/2026/12/08/nuclear-power-plants-lfp-battery-backup-market/",
-      "publishedAt": "2026-12-08T09:59:29Z",
+      "id": "f4e1b20c8193fa80",
+      "title": "三星拚價格競爭力 傳 S27 系列僅高階機型喊漲",
+      "url": "https://technews.tw/2026/12/08/galaxy-s27-price-hikes-may-be-limited-to-high-end-models/",
+      "publishedAt": "2026-12-08T05:30:05Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "396ff14e79200d32",
+      "clusterId": "f4e1b20c8193fa80",
       "related": []
     },
     {
-      "id": "27e518f0732d0d97",
-      "title": "群聯 11 月營收再創歷史新高，Phison AI Solution Day 會場李文如低調現身",
-      "url": "https://finance.technews.tw/2026/12/08/phisons-november-revenue-hits-another-all-time-high/",
-      "publishedAt": "2026-12-08T09:45:02Z",
+      "id": "e00ae7aff351fc37",
+      "title": "輝達傳部分董事盼再延財報、庫藏股計畫恐受限？",
+      "url": "https://finance.technews.tw/2026/12/08/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay/",
+      "publishedAt": "2026-12-08T05:20:56Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "27e518f0732d0d97",
+      "clusterId": "e00ae7aff351fc37",
       "related": []
     },
     {
-      "id": "34eab8b9e1d7419f",
-      "title": "攜手 Anthropic 搶搭 AI 製藥商機，瑞士設備商 Tecan 股價今年近翻倍",
-      "url": "https://finance.technews.tw/2026/12/08/anthropic-pact-makes-lab-firm-tecan-a-top-stock-on-ai-drug-bets/",
-      "publishedAt": "2026-12-08T09:40:23Z",
+      "id": "b51fb9b59cee7172",
+      "title": "AI 代理協助駭客連續入侵三家企業單一登入系統，手法一次比一次精進",
+      "url": "https://infosecu.technews.tw/2026/12/08/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/",
+      "publishedAt": "2026-12-08T04:40:39Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "34eab8b9e1d7419f",
+      "clusterId": "b51fb9b59cee7172",
       "related": []
     },
     {
-      "id": "14bbeb2cc0b29ade",
-      "title": "潘健成：地端應用三年內將成龐大市場，群聯擴編團隊布局中南部",
-      "url": "https://finance.technews.tw/2026/12/08/on-premises-applications-will-become-a-massive-market-within-three-years/",
-      "publishedAt": "2026-12-08T09:35:23Z",
+      "id": "e1a4cd409f65c09b",
+      "title": "Quantinuum 執行長預告量子運算兩年內迎來突破，「創新速度再也不會這麼慢」",
+      "url": "https://technews.tw/2026/12/08/quantinuum-ceo-ai-quantum-drug-discovery/",
+      "publishedAt": "2026-12-08T04:30:20Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "14bbeb2cc0b29ade",
+      "clusterId": "e1a4cd409f65c09b",
       "related": []
     },
     {
-      "id": "046037ad06ada13f",
-      "title": "潘健成：群聯備戰 2027 年企業級應用，看好地端商機持續加碼自家股",
-      "url": "https://finance.technews.tw/2026/12/08/phison-prepares-for-enterprise-applications-in-2027/",
-      "publishedAt": "2026-12-08T09:10:20Z",
+      "id": "ed095727e9f95401",
+      "title": "記憶體被 AI 吸走、價格飆漲十倍，2027 年新車恐貴 300 美元",
+      "url": "https://technews.tw/2026/12/08/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply/",
+      "publishedAt": "2026-12-08T04:20:16Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "046037ad06ada13f",
+      "clusterId": "ed095727e9f95401",
       "related": []
     },
     {
-      "id": "77cbadfa777df21d",
-      "title": "X-BAT 無人戰機完成地面點火，最快 2027 年 2 月進行無繫留試飛",
-      "url": "https://technews.tw/2026/12/08/shield-ais-x-bat-completed-initial-tethered-test-flight/",
-      "publishedAt": "2026-12-08T09:07:24Z",
+      "id": "eba84f0e41bc694f",
+      "title": "0053 完成 1 拆 8 轉型不配息！成立來狂賺 1057% 超車 0050",
+      "url": "https://finance.technews.tw/2026/12/08/0053/",
+      "publishedAt": "2026-12-08T04:13:24Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "77cbadfa777df21d",
-      "related": []
-    },
-    {
-      "id": "47682a8fea7d95a8",
-      "title": "AI 打破傳統淡季魔咒！國巨 11 月營收衝破 180 億元改寫新高紀錄",
-      "url": "https://finance.technews.tw/2026/12/08/standard-product-demand/",
-      "publishedAt": "2026-12-08T09:06:51Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "47682a8fea7d95a8",
-      "related": []
-    },
-    {
-      "id": "75c5dac45d5cafb2",
-      "title": "邁入代理式治理，戴爾科技 CTO 預測：Agent 驅動需求、掌握 Token 經濟學",
-      "url": "https://technews.tw/2026/12/08/dell-technologies-cto-s-key-tech-predictions-for-2027/",
-      "publishedAt": "2026-12-08T08:54:56Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "75c5dac45d5cafb2",
-      "related": []
-    },
-    {
-      "id": "07300f8c4a380311",
-      "title": "初代 Tensor 手機走入歷史，Google 正式停止 Pixel 6 系列更新",
-      "url": "https://technews.tw/2026/12/08/pixel-6-pixel-6-pro-final-updates/",
-      "publishedAt": "2026-12-08T08:50:13Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "07300f8c4a380311",
-      "related": []
-    },
-    {
-      "id": "b00b870a88541e03",
-      "title": "摩爾線程完成 2 萬顆 GPU 交付，同步解禁近四成股分",
-      "url": "https://technews.tw/2026/12/08/moore-threads-mtt-s5000-gpu/",
-      "publishedAt": "2026-12-08T08:43:31Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b00b870a88541e03",
-      "related": []
-    },
-    {
-      "id": "78490379ac3aa534",
-      "title": "BBU 廠 11 月營收續強，AES-KY、新盛力雙創新高",
-      "url": "https://technews.tw/2026/12/08/bbu-makers-nov-revenue-strong-ai-server-battery-upgrade/",
-      "publishedAt": "2026-12-08T08:27:10Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "78490379ac3aa534",
-      "related": []
-    },
-    {
-      "id": "ed0ffc052762bfd0",
-      "title": "紐時告馬斯克 SpaceXSI，未經授權用新聞內容訓練 AI",
-      "url": "https://technews.tw/2026/12/08/the-new-york-times-sues-spacexs-a-i-unit-for-copyright-infringement/",
-      "publishedAt": "2026-12-08T08:20:08Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ed0ffc052762bfd0",
-      "related": []
-    },
-    {
-      "id": "72535b8bad1dc301",
-      "title": "阿里巴巴發表影音模型，搶占 AI 短劇市場",
-      "url": "https://technews.tw/2026/12/08/alibaba-happy-wan/",
-      "publishedAt": "2026-12-08T08:10:05Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "72535b8bad1dc301",
+      "clusterId": "eba84f0e41bc694f",
       "related": []
     },
     {
@@ -177,6 +107,76 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "f62f90ed19cdf4c4",
+      "related": []
+    },
+    {
+      "id": "1bc40abc2168b300",
+      "title": "BBC 實測 AI 教做炸彈「成功引爆」，Grok、Gemini 遭繞過防護掀監管呼聲",
+      "url": "https://technews.tw/2026/12/08/ai-chatbot-defenses-fail-bomb-making-guide/",
+      "publishedAt": "2026-12-08T04:10:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "1bc40abc2168b300",
+      "related": []
+    },
+    {
+      "id": "1ac4fd30c0a4cf3d",
+      "title": "Cohere 語音辨識新模型 Transcribe 2，稱登頂 Hugging Face 開放模型評測",
+      "url": "https://technews.tw/2026/12/08/cohere-introduces-transcribe-2/",
+      "publishedAt": "2026-12-08T04:04:58Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "1ac4fd30c0a4cf3d",
+      "related": []
+    },
+    {
+      "id": "772d8db92ce02efa",
+      "title": "英國明年 5 月禁未滿 16 歲兒少使用社群媒體",
+      "url": "https://technews.tw/2026/12/08/uk-to-ban-under-16s-from-social-media-starting-next-may/",
+      "publishedAt": "2026-12-08T04:00:30Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "772d8db92ce02efa",
+      "related": []
+    },
+    {
+      "id": "57a8dd9374d5406e",
+      "title": "核電復興帶動燃料需求，Centrus 加速擴產瞄準 2033 年",
+      "url": "https://technews.tw/2026/12/08/nuclear-renaissance-drives-fuel-demand-centrus-expansion-2033/",
+      "publishedAt": "2026-12-08T03:59:07Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "57a8dd9374d5406e",
+      "related": []
+    },
+    {
+      "id": "0b76469ace6f42c5",
+      "title": "微軟 Edge 將推 AI 疑難排解助理，瀏覽器出問題自己解答",
+      "url": "https://technews.tw/2026/12/08/microsoft-edges-new-ai-help-desk-sounds-great-until-you-read-who-actually-gets-it/",
+      "publishedAt": "2026-12-08T03:50:03Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "0b76469ace6f42c5",
+      "related": []
+    },
+    {
+      "id": "2094a29bdbb19111",
+      "title": "輝達法務長國會證詞：曾因晶片走私疑慮擋下部分美超微交易",
+      "url": "https://infosecu.technews.tw/2026/12/08/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips/",
+      "publishedAt": "2026-12-08T03:40:32Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "2094a29bdbb19111",
+      "related": []
+    },
+    {
+      "id": "cba2f2ec2d50165e",
+      "title": "eBay、亞馬遜禁售 AI 玩具，賣家改標「14 歲以上」照樣賣",
+      "url": "https://infosecu.technews.tw/2026/12/08/ai-toys-remain-easy-to-buy-despite-efforts-to-keep-them-from-children/",
+      "publishedAt": "2026-12-08T03:30:46Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "cba2f2ec2d50165e",
       "related": []
     },
     {
