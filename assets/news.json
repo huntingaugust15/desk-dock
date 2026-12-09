@@ -1,24 +1,44 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T01:18:33Z",
-  "contentUpdatedAt": "2026-12-09T01:18:33Z",
+  "generatedAt": "2026-12-09T02:43:54Z",
+  "contentUpdatedAt": "2026-12-09T02:43:54Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-09T01:18:33Z",
+      "lastSuccess": "2026-12-09T02:43:54Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-09T01:18:33Z",
+      "lastSuccess": "2026-12-09T02:43:54Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "ed14d6fe51b22e08",
+      "title": "歐盟網路安全局ENISA成為CVE計畫第三個頂層根機構，與美國CISA、MITRE並列",
+      "url": "https://www.ithome.com.tw/news/181132",
+      "publishedAt": "2026-12-09T02:12:09Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "ed14d6fe51b22e08",
+      "related": []
+    },
+    {
+      "id": "0eb696035b40e2c8",
+      "title": "微軟發布12月例行更新，揭露1,329個漏洞，包括4個零時差漏洞",
+      "url": "https://www.ithome.com.tw/news/181141",
+      "publishedAt": "2026-12-09T01:12:13Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "0eb696035b40e2c8",
+      "related": []
+    },
     {
       "id": "8ab90c980f325753",
       "title": "Woolworths資安事件擴大，暫停澳洲及紐西蘭線上購物服務",
@@ -277,26 +297,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "236ae673ac59dcdd",
-      "related": []
-    },
-    {
-      "id": "2f9cda1a6058dff9",
-      "title": "DoorDash遭AI驅動網路攻擊，疑外洩2.74億個電子郵件地址",
-      "url": "https://www.ithome.com.tw/news/181093",
-      "publishedAt": "2026-12-08T02:12:23Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "2f9cda1a6058dff9",
-      "related": []
-    },
-    {
-      "id": "a1e2d07ae5f56ea4",
-      "title": "OpenText將出售Webroot等SMB、消費性安全產品",
-      "url": "https://www.ithome.com.tw/news/181090",
-      "publishedAt": "2026-12-08T02:12:18Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "a1e2d07ae5f56ea4",
       "related": []
     }
   ]
