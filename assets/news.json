@@ -1,24 +1,124 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T02:43:54Z",
-  "contentUpdatedAt": "2026-12-09T02:43:54Z",
+  "generatedAt": "2026-12-09T04:30:01Z",
+  "contentUpdatedAt": "2026-12-09T04:30:01Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-09T02:43:54Z",
+      "lastSuccess": "2026-12-09T04:30:01Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-09T02:43:54Z",
+      "lastSuccess": "2026-12-09T04:30:01Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "60e1dd11d6f24fe7",
+      "title": "歐盟首次指定雲端服務守門人，AWS與Azure須在半年內符合數位市場法",
+      "url": "https://www.ithome.com.tw/news/181150",
+      "publishedAt": "2026-12-09T04:12:45Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "60e1dd11d6f24fe7",
+      "related": []
+    },
+    {
+      "id": "fb641a397b7a4174",
+      "title": "Adobe修補ColdFusion滿分漏洞",
+      "url": "https://www.ithome.com.tw/news/181143",
+      "publishedAt": "2026-12-09T04:12:24Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "fb641a397b7a4174",
+      "related": []
+    },
+    {
+      "id": "bcbc791dcb7b23d5",
+      "title": "Meta公布Muse Ember 1.1降價30%，提供一週免費使用",
+      "url": "https://www.ithome.com.tw/news/181151",
+      "publishedAt": "2026-12-09T04:12:11Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "bcbc791dcb7b23d5",
+      "related": []
+    },
+    {
+      "id": "289326986b771ebc",
+      "title": "Google推出Nano Banana 3，主打圖層分解及精準影像編輯",
+      "url": "https://www.ithome.com.tw/news/181152",
+      "publishedAt": "2026-12-09T04:12:08Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "289326986b771ebc",
+      "related": []
+    },
+    {
+      "id": "eb3c2d9f3f5bb983",
+      "title": "Google發布Chrome 159，修補273個漏洞",
+      "url": "https://www.ithome.com.tw/news/181153",
+      "publishedAt": "2026-12-09T04:12:05Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "eb3c2d9f3f5bb983",
+      "related": []
+    },
+    {
+      "id": "5f8b75b78e46e916",
+      "title": "微軟呼籲美國明年上半年完成AI安全立法，限制高風險AI研發及使用",
+      "url": "https://www.ithome.com.tw/news/181142",
+      "publishedAt": "2026-12-09T03:12:50Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "5f8b75b78e46e916",
+      "related": []
+    },
+    {
+      "id": "f7c2967caea5957a",
+      "title": "Gemini 4 Carbon、3.8 Flash分別於12月及2027年1月恢復API原價",
+      "url": "https://www.ithome.com.tw/news/181147",
+      "publishedAt": "2026-12-09T03:12:48Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "f7c2967caea5957a",
+      "related": []
+    },
+    {
+      "id": "eeb430dfa421575c",
+      "title": "Google將終止才推出2個月的Gemini 4 Argon，引發用戶不滿",
+      "url": "https://www.ithome.com.tw/news/181146",
+      "publishedAt": "2026-12-09T03:12:32Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "eeb430dfa421575c",
+      "related": []
+    },
+    {
+      "id": "8ece3f255f44685c",
+      "title": "Dell修補Container Storage Modules 14個漏洞，含兩個CVSS 9.9分重大漏洞",
+      "url": "https://www.ithome.com.tw/news/181145",
+      "publishedAt": "2026-12-09T03:12:06Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "8ece3f255f44685c",
+      "related": []
+    },
+    {
+      "id": "04c38b5545248151",
+      "title": "Anthropic更新使用政策，明文禁止利用Claude破解主流密碼技術",
+      "url": "https://www.ithome.com.tw/news/181148",
+      "publishedAt": "2026-12-09T03:12:02Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "04c38b5545248151",
+      "related": []
+    },
     {
       "id": "ed14d6fe51b22e08",
       "title": "歐盟網路安全局ENISA成為CVE計畫第三個頂層根機構，與美國CISA、MITRE並列",
@@ -197,106 +297,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "72535b8bad1dc301",
-      "related": []
-    },
-    {
-      "id": "3514619ae54d580d",
-      "title": "OpenSSL發布4.1.1版，修補16個漏洞",
-      "url": "https://www.ithome.com.tw/news/181106",
-      "publishedAt": "2026-12-08T04:12:31Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "3514619ae54d580d",
-      "related": []
-    },
-    {
-      "id": "5da9fe15c9ede68a",
-      "title": "駭客借助AI入侵Apereo CAS單一登入伺服器，竊取約9千組多因素驗證資料",
-      "url": "https://www.ithome.com.tw/news/181104",
-      "publishedAt": "2026-12-08T04:12:24Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "5da9fe15c9ede68a",
-      "related": []
-    },
-    {
-      "id": "f62f90ed19cdf4c4",
-      "title": "HashiCorp軟體簽章與發布憑證疑遭竊，官方籲暫停自動升級",
-      "url": "https://www.ithome.com.tw/news/181099",
-      "publishedAt": "2026-12-08T04:12:19Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "f62f90ed19cdf4c4",
-      "related": []
-    },
-    {
-      "id": "598398fbd6dd8f8e",
-      "title": "Jira Data Center有332個存在高風險漏洞的執行個體暴露於公開網路",
-      "url": "https://www.ithome.com.tw/news/181097",
-      "publishedAt": "2026-12-08T03:12:41Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "598398fbd6dd8f8e",
-      "related": []
-    },
-    {
-      "id": "c186b02bbf2ab46f",
-      "title": "OpenAI等4家業者倡議AI情境資訊互通，降低平臺轉換成本",
-      "url": "https://www.ithome.com.tw/news/181098",
-      "publishedAt": "2026-12-08T03:12:39Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "c186b02bbf2ab46f",
-      "related": []
-    },
-    {
-      "id": "4b12ff3d51cd76a9",
-      "title": "Apache警告已終止支援的機器學習平臺Submarine存在重大漏洞",
-      "url": "https://www.ithome.com.tw/news/181103",
-      "publishedAt": "2026-12-08T03:12:27Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "4b12ff3d51cd76a9",
-      "related": []
-    },
-    {
-      "id": "a8bd7cd460ee95db",
-      "title": "微軟Active Directory重大權限提升漏洞CVE-2026-118148出現公開PoC",
-      "url": "https://www.ithome.com.tw/news/181101",
-      "publishedAt": "2026-12-08T03:12:24Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "a8bd7cd460ee95db",
-      "related": []
-    },
-    {
-      "id": "9cc4c75c8fb6e5ed",
-      "title": "Nvidia再傳資料外洩，駭客聲稱竊得650GB資料，包含Vera Rubin研發資訊",
-      "url": "https://www.ithome.com.tw/news/181100",
-      "publishedAt": "2026-12-08T03:12:03Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "9cc4c75c8fb6e5ed",
-      "related": []
-    },
-    {
-      "id": "ae5a87fb6e3ec8c2",
-      "title": "微軟揭露Exchange Server遭利用的零時差漏洞",
-      "url": "https://www.ithome.com.tw/news/181092",
-      "publishedAt": "2026-12-08T02:12:38Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "ae5a87fb6e3ec8c2",
-      "related": []
-    },
-    {
-      "id": "236ae673ac59dcdd",
-      "title": "TeamViewer發布電腦版與行動裝置版用戶端更新，修補滿分重大漏洞",
-      "url": "https://www.ithome.com.tw/news/181096",
-      "publishedAt": "2026-12-08T02:12:27Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "236ae673ac59dcdd",
       "related": []
     }
   ]
