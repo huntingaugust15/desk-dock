@@ -1,24 +1,124 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T04:48:03Z",
-  "contentUpdatedAt": "2026-12-10T04:48:03Z",
+  "generatedAt": "2026-12-10T06:47:28Z",
+  "contentUpdatedAt": "2026-12-10T06:47:28Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-10T04:48:03Z",
+      "lastSuccess": "2026-12-10T06:47:28Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-10T04:48:03Z",
+      "lastSuccess": "2026-12-10T06:47:28Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "976380029b0a79ed",
+      "title": "量子理論 21 秒破私鑰？Google 稱有挑戰 幣圈鬆口氣",
+      "url": "https://technews.tw/2026/12/10/crypto-stocks-rally-as-google-report-eases-quantum-computing-fears/",
+      "publishedAt": "2026-12-10T06:10:20Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "976380029b0a79ed",
+      "related": []
+    },
+    {
+      "id": "7045161173c0bbd2",
+      "title": "輝達：未見駭客掌握客戶員工資料，外洩資訊多來自供應商",
+      "url": "https://infosecu.technews.tw/2026/12/10/nvidia-no-evidence-hackers-accessed-customer-data-leaks-from-suppliers/",
+      "publishedAt": "2026-12-10T06:00:32Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "7045161173c0bbd2",
+      "related": []
+    },
+    {
+      "id": "052435507513fc39",
+      "title": "台積電 11 月營收高檔回落微幅月減 4.3%，前 11 個月營收突破 5 兆元",
+      "url": "https://finance.technews.tw/2026/12/10/tsmcs-november-revenue-retreats-from-highs-down-4-3-month-on-month/",
+      "publishedAt": "2026-12-10T06:00:18Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "052435507513fc39",
+      "related": []
+    },
+    {
+      "id": "d71d3aaeac67c19e",
+      "title": "美股多頭未完 華爾街喊標普 500「明年再漲 17%」",
+      "url": "https://finance.technews.tw/2026/12/10/wall-street-sees-sp-500-rising-another-17-next-year/",
+      "publishedAt": "2026-12-10T05:50:38Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "d71d3aaeac67c19e",
+      "related": []
+    },
+    {
+      "id": "08bbcfaec9eb69de",
+      "title": "Token 月增逾 10% 支撐 AI 發展！瀚亞揭 2027 投資首選日股、亞債",
+      "url": "https://finance.technews.tw/2026/12/10/vis-nayar/",
+      "publishedAt": "2026-12-10T05:12:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "08bbcfaec9eb69de",
+      "related": []
+    },
+    {
+      "id": "04b95501693c97cb",
+      "title": "靠雷射寫入導電結構！創浦看好「人造鑽石」潛力，做為中介層新材料",
+      "url": "https://technews.tw/2026/12/10/trumpf-cto-berthold-schmidt-talk/",
+      "publishedAt": "2026-12-10T04:50:54Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "04b95501693c97cb",
+      "related": []
+    },
+    {
+      "id": "03000200ebf6786b",
+      "title": "迎接 AI 浪潮，阿里巴巴成立企業 AI 事業部",
+      "url": "https://technews.tw/2026/12/10/alibaba-establishes-enterprise-ai-business-unit/",
+      "publishedAt": "2026-12-10T04:40:45Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "03000200ebf6786b",
+      "related": []
+    },
+    {
+      "id": "67231ae08256de97",
+      "title": "綠電需求升溫，再生能源背後有哪些隱藏成本？",
+      "url": "https://technews.tw/2026/12/10/ai-green-energy-demand-hidden-costs/",
+      "publishedAt": "2026-12-10T04:32:36Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "67231ae08256de97",
+      "related": []
+    },
+    {
+      "id": "b48337df93235403",
+      "title": "輝達財報揭多重風險，黃仁勳減薪、出口調查一次看",
+      "url": "https://finance.technews.tw/2026/12/10/nvidia-earnings-risks-jensen-huang-pay-cut-export-probe/",
+      "publishedAt": "2026-12-10T04:30:37Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b48337df93235403",
+      "related": []
+    },
+    {
+      "id": "1edbac9982f9c52a",
+      "title": "三星難擋記憶體漲勢 傳 S27 最低容量重返 128GB",
+      "url": "https://technews.tw/2026/12/10/galaxy-s27-rumored-to-bring-back-128gb-base-storage/",
+      "publishedAt": "2026-12-10T04:20:07Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "1edbac9982f9c52a",
+      "related": []
+    },
     {
       "id": "43edfba2e975ca3f",
       "title": "3COINS營運商PAL電商平臺PAL CLOSET遭駭，外洩約960萬筆會員資料",
@@ -40,6 +140,16 @@
       "related": []
     },
     {
+      "id": "1a2655de6437b0e7",
+      "title": "OpenAI揭露AI推論耗電量，單次請求平均耗電可讓電視運作逾2分鐘",
+      "url": "https://www.ithome.com.tw/news/181193",
+      "publishedAt": "2026-12-10T04:12:32Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "1a2655de6437b0e7",
+      "related": []
+    },
+    {
       "id": "c8e96fc2c6269cab",
       "title": "Niantic Spatial推出空間智慧模型Vega，加速真實世界3D重建",
       "url": "https://www.ithome.com.tw/news/181198",
@@ -57,6 +167,26 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "e88b51d51d28c536",
+      "related": []
+    },
+    {
+      "id": "15c49e3057c06cb8",
+      "title": "NemesIIS漏洞攻擊活動迅速擴大，已波及逾2,200臺主機，逾2,000個組織受影響",
+      "url": "https://www.ithome.com.tw/news/181200",
+      "publishedAt": "2026-12-10T04:12:19Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "15c49e3057c06cb8",
+      "related": []
+    },
+    {
+      "id": "1da123d11c04e233",
+      "title": "駭客用 AI 框架 ARTEX 自動串接攻擊鏈，FBI 警告：最快 3 小時就外洩資料",
+      "url": "https://infosecu.technews.tw/2026/12/10/fbi-warning-ai-compresses-cyberattack-timeline-data-exfiltration-3-hours/",
+      "publishedAt": "2026-12-10T04:10:19Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "1da123d11c04e233",
       "related": []
     },
     {
@@ -147,136 +277,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "967451a8a41e1922",
-      "related": []
-    },
-    {
-      "id": "2181c6ded6bb14a4",
-      "title": "英國擬設社群媒體16歲門檻，依無限捲動與推薦演算法等功能納管",
-      "url": "https://www.ithome.com.tw/news/181168",
-      "publishedAt": "2026-12-10T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "2181c6ded6bb14a4",
-      "related": []
-    },
-    {
-      "id": "1a70c8ae0adc0183",
-      "title": "微軟發布Windows 10延伸安全性更新，強化PowerShell遠端管理安全機制",
-      "url": "https://www.ithome.com.tw/news/181138",
-      "publishedAt": "2026-12-10T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "1a70c8ae0adc0183",
-      "related": []
-    },
-    {
-      "id": "d76a5568131cb1cd",
-      "title": "拔擢原台灣董座盧東暉升任全球資深副總裁，美光強調未來持續投資台灣",
-      "url": "https://finance.technews.tw/2026/12/09/micron-emphasizes-continued-investment-in-taiwan/",
-      "publishedAt": "2026-12-09T11:00:42Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d76a5568131cb1cd",
-      "related": []
-    },
-    {
-      "id": "91e868ee9c03c437",
-      "title": "盧東暉升美光資深副總裁，負責全球製造擴展產能建置",
-      "url": "https://finance.technews.tw/2026/12/09/lu-micron-senior-vp-global-manufacturing-capacity-expansion/",
-      "publishedAt": "2026-12-09T10:20:09Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "91e868ee9c03c437",
-      "related": []
-    },
-    {
-      "id": "ae8fe6dae4c160b9",
-      "title": "日本多座機場系統異常，日航、全日空安檢和登機受影響",
-      "url": "https://infosecu.technews.tw/2026/12/09/japan-airport-system-failure-jal-ana/",
-      "publishedAt": "2026-12-09T10:10:19Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ae8fe6dae4c160b9",
-      "related": []
-    },
-    {
-      "id": "d6fb33edcd128e3a",
-      "title": "設備晶片出口雙封殺！美兩大禁令劍指中國，短期擴產、技術恐受阻",
-      "url": "https://technews.tw/2026/12/09/chris-mcguire-see-match-act-ai-overwatch-act/",
-      "publishedAt": "2026-12-09T10:07:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d6fb33edcd128e3a",
-      "related": []
-    },
-    {
-      "id": "23a2683e011f20d7",
-      "title": "台灣主權 AI 聚焦小型專業模型，政府帶頭採購助拓市場",
-      "url": "https://technews.tw/2026/12/09/taiwan-sovereign-ai-small-models-government-procurement/",
-      "publishedAt": "2026-12-09T10:00:47Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "23a2683e011f20d7",
-      "related": []
-    },
-    {
-      "id": "f6d3951e874d81a5",
-      "title": "數發部：Amazon Leo 台明年第二季收訊，建 2,205 站點",
-      "url": "https://technews.tw/2026/12/09/amazon-leo-in-tw-2027/",
-      "publishedAt": "2026-12-09T09:50:31Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f6d3951e874d81a5",
-      "related": []
-    },
-    {
-      "id": "7d7f963c5f7bade3",
-      "title": "全球 AI 網攻浪潮來襲，澳洲成為最新受害者",
-      "url": "https://infosecu.technews.tw/2026/12/09/global-ai-cyberattack-wave-australia-latest-victim/",
-      "publishedAt": "2026-12-09T09:40:27Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "7d7f963c5f7bade3",
-      "related": []
-    },
-    {
-      "id": "f8cdbf9558abdaac",
-      "title": "日月光投控連五個月營收締新猷，AI 先進封測續擴產",
-      "url": "https://finance.technews.tw/2026/12/09/ase-fr-2611/",
-      "publishedAt": "2026-12-09T09:30:58Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f8cdbf9558abdaac",
-      "related": []
-    },
-    {
-      "id": "25f78c11df05863c",
-      "title": "台達電 11 月營收 719.59 億元、月減 3.6%，全球擴產腳步不停",
-      "url": "https://technews.tw/2026/12/09/delta-electronics-nov-revenue-71b-down-36-percent-global-expansion/",
-      "publishedAt": "2026-12-09T09:28:46Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "25f78c11df05863c",
-      "related": []
-    },
-    {
-      "id": "cfac0050173fb94d",
-      "title": "Vevo 營運 17 年後將走入歷史，MV 仍會留在 YouTube",
-      "url": "https://technews.tw/2026/12/09/vevo-is-ending-operations/",
-      "publishedAt": "2026-12-09T09:14:00Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "cfac0050173fb94d",
-      "related": []
-    },
-    {
-      "id": "f5b0887ba54ab1e2",
-      "title": "AI 商機持續拓展，11 月出口 927.3 億美元寫單月次高",
-      "url": "https://finance.technews.tw/2026/12/09/taiwan-november-exports-reach-92-73-billion/",
-      "publishedAt": "2026-12-09T08:50:52Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f5b0887ba54ab1e2",
       "related": []
     }
   ]
