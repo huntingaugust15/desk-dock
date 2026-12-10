@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T09:11:32Z",
+  "generatedAt": "2026-12-10T11:11:29Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-10T09:11:32Z"
+      "checkedAt": "2026-12-10T11:11:29Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-10T09:11:32Z"
+      "checkedAt": "2026-12-10T11:11:29Z"
     }
   ],
   "partial": false,
@@ -62,13 +62,6 @@
       "title": "“There’s absolutely nothing to it” – Zubimendi dismisses exit talk",
       "url": "https://arseblog.news/2026/11/theres-absolutely-nothing-to-it-zubimendi-dismisses-exit-talk/",
       "publishedAt": "2026-11-11T08:51:49Z",
-      "source": "Arseblog"
-    },
-    {
-      "id": "f18abc5e119de3fb",
-      "title": "Report: Atletico Madrid eyeing January deal for Zubimendi",
-      "url": "https://arseblog.news/2026/11/report-atletico-madrid-eyeing-january-deal-for-zubimendi/",
-      "publishedAt": "2026-11-10T11:00:18Z",
       "source": "Arseblog"
     }
   ]
