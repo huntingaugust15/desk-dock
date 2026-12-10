@@ -1,24 +1,104 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T00:39:11Z",
-  "contentUpdatedAt": "2026-12-09T18:59:05Z",
+  "generatedAt": "2026-12-10T02:54:15Z",
+  "contentUpdatedAt": "2026-12-10T02:54:15Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-10T00:39:11Z",
+      "lastSuccess": "2026-12-10T02:54:15Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-10T00:39:11Z",
+      "lastSuccess": "2026-12-10T02:54:15Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "a98a525d9e04e4e0",
+      "title": "網路攻擊威脅帶動類比儲存復興，柯達恢復微縮膠卷生產",
+      "url": "https://www.ithome.com.tw/news/181179",
+      "publishedAt": "2026-12-10T02:12:05Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "a98a525d9e04e4e0",
+      "related": []
+    },
+    {
+      "id": "d5806d33ff60a1b2",
+      "title": "OpenRouter年度報告：AI代理人占近8成token用量，開放權重模型成主流",
+      "url": "https://www.ithome.com.tw/news/181173",
+      "publishedAt": "2026-12-10T01:12:24Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "d5806d33ff60a1b2",
+      "related": []
+    },
+    {
+      "id": "0d9b7e8081dcfdd8",
+      "title": "IIS伺服器存在重大漏洞NemesIIS，Windows Server 2012到2025所有版本用戶都要注意",
+      "url": "https://www.ithome.com.tw/news/181175",
+      "publishedAt": "2026-12-10T01:12:22Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "0d9b7e8081dcfdd8",
+      "related": []
+    },
+    {
+      "id": "967451a8a41e1922",
+      "title": "開源AI程式開發工具OpenCode支援15種影音格式，新增請求自動復原機制",
+      "url": "https://www.ithome.com.tw/news/181171",
+      "publishedAt": "2026-12-10T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "967451a8a41e1922",
+      "related": []
+    },
+    {
+      "id": "2181c6ded6bb14a4",
+      "title": "英國擬設社群媒體16歲門檻，依無限捲動與推薦演算法等功能納管",
+      "url": "https://www.ithome.com.tw/news/181168",
+      "publishedAt": "2026-12-10T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "2181c6ded6bb14a4",
+      "related": []
+    },
+    {
+      "id": "1a70c8ae0adc0183",
+      "title": "微軟發布Windows 10延伸安全性更新，強化PowerShell遠端管理安全機制",
+      "url": "https://www.ithome.com.tw/news/181138",
+      "publishedAt": "2026-12-10T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "1a70c8ae0adc0183",
+      "related": []
+    },
+    {
+      "id": "1836a9b5325c4fd1",
+      "title": "SANS示警工控環境防禦AI攻擊仍有缺口，近六成受訪者觀測到企圖規避偵測的自適應惡意程式",
+      "url": "https://www.ithome.com.tw/news/181137",
+      "publishedAt": "2026-12-10T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "1836a9b5325c4fd1",
+      "related": []
+    },
+    {
+      "id": "3caab028c85df9f5",
+      "title": "Method Security獲1.4億美元B輪融資，加速自主化AI資安平臺開發與部署",
+      "url": "https://www.ithome.com.tw/news/181112",
+      "publishedAt": "2026-12-10T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "3caab028c85df9f5",
+      "related": []
+    },
     {
       "id": "d76a5568131cb1cd",
       "title": "拔擢原台灣董座盧東暉升任全球資深副總裁，美光強調未來持續投資台灣",
@@ -197,86 +277,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "289326986b771ebc",
-      "related": []
-    },
-    {
-      "id": "a460b61e1ed455fc",
-      "title": "歐盟CRA全面適用倒數一年，東擎宣布取得安全開發與漏洞處理程序第三方驗證，為正式符合性評鑑做準備",
-      "url": "https://www.ithome.com.tw/news/181149",
-      "publishedAt": "2026-12-09T04:12:07Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "a460b61e1ed455fc",
-      "related": []
-    },
-    {
-      "id": "0cba53366e977b30",
-      "title": "PHP2Shell漏洞揭露逾一個月，調查發現94％企業仍面臨直接供應商曝險",
-      "url": "https://www.ithome.com.tw/news/181144",
-      "publishedAt": "2026-12-09T04:12:06Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "0cba53366e977b30",
-      "related": []
-    },
-    {
-      "id": "eb3c2d9f3f5bb983",
-      "title": "Google發布Chrome 159，修補273個漏洞",
-      "url": "https://www.ithome.com.tw/news/181153",
-      "publishedAt": "2026-12-09T04:12:05Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "eb3c2d9f3f5bb983",
-      "related": []
-    },
-    {
-      "id": "5f8b75b78e46e916",
-      "title": "微軟呼籲美國明年上半年完成AI安全立法，限制高風險AI研發及使用",
-      "url": "https://www.ithome.com.tw/news/181142",
-      "publishedAt": "2026-12-09T03:12:50Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "5f8b75b78e46e916",
-      "related": []
-    },
-    {
-      "id": "f7c2967caea5957a",
-      "title": "Gemini 4 Carbon、3.8 Flash分別於12月及2027年1月恢復API原價",
-      "url": "https://www.ithome.com.tw/news/181147",
-      "publishedAt": "2026-12-09T03:12:48Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "f7c2967caea5957a",
-      "related": []
-    },
-    {
-      "id": "eeb430dfa421575c",
-      "title": "Google將終止才推出2個月的Gemini 4 Argon，引發用戶不滿",
-      "url": "https://www.ithome.com.tw/news/181146",
-      "publishedAt": "2026-12-09T03:12:32Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "eeb430dfa421575c",
-      "related": []
-    },
-    {
-      "id": "8ece3f255f44685c",
-      "title": "Dell修補Container Storage Modules 14個漏洞，含兩個CVSS 9.9分重大漏洞",
-      "url": "https://www.ithome.com.tw/news/181145",
-      "publishedAt": "2026-12-09T03:12:06Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "8ece3f255f44685c",
-      "related": []
-    },
-    {
-      "id": "04c38b5545248151",
-      "title": "Anthropic更新使用政策，明文禁止利用Claude破解主流密碼技術",
-      "url": "https://www.ithome.com.tw/news/181148",
-      "publishedAt": "2026-12-09T03:12:02Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "04c38b5545248151",
       "related": []
     }
   ]
