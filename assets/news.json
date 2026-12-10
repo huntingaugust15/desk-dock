@@ -1,24 +1,114 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T13:08:11Z",
-  "contentUpdatedAt": "2026-12-10T11:11:28Z",
+  "generatedAt": "2026-12-10T15:22:12Z",
+  "contentUpdatedAt": "2026-12-10T15:22:12Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-10T13:08:11Z",
+      "lastSuccess": "2026-12-10T15:22:12Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-10T13:08:11Z",
+      "lastSuccess": "2026-12-10T15:22:12Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "a0a3849247c339fa",
+      "title": "SEALSQ 攜手德儀攻後量子加密商機、盤後飆近 18%",
+      "url": "https://infosecu.technews.tw/2026/12/10/sealsq-texas-instruments-post-quantum-cryptography-shares-surge/",
+      "publishedAt": "2026-12-10T07:10:11Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "a0a3849247c339fa",
+      "related": []
+    },
+    {
+      "id": "a82ddf86e71d1f95",
+      "title": "聯發科整合台積電 CoWoS-L 與英特爾 EMIB 技術，AI 晶片封裝進入成本與良率競賽",
+      "url": "https://technews.tw/2026/12/10/mediatek-integrates-tsmcs-cowos-l-and-intels-emib-technologies/",
+      "publishedAt": "2026-12-10T07:00:40Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "a82ddf86e71d1f95",
+      "related": []
+    },
+    {
+      "id": "d7688df5d5f72e56",
+      "title": "iPhone 20 Pro 設計再曝光，傳鈦金屬機身回歸、全螢幕還得等等",
+      "url": "https://technews.tw/2026/12/10/iphone-20-pro-rendering/",
+      "publishedAt": "2026-12-10T06:57:36Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "d7688df5d5f72e56",
+      "related": []
+    },
+    {
+      "id": "d7e0bb3c55ef0cc5",
+      "title": "核融合技術百家爭鳴，磁鏡技術突破 2,300 萬度",
+      "url": "https://technews.tw/2026/12/10/nuclear-fusion-magnetic-mirror-technology-23-million-degrees/",
+      "publishedAt": "2026-12-10T06:56:39Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "d7e0bb3c55ef0cc5",
+      "related": []
+    },
+    {
+      "id": "b19d2464e255cf8c",
+      "title": "先進製程新品放量、成熟製程漲價生效，3Q26 全球前十大晶圓代工產值季增 13.9%",
+      "url": "https://technews.tw/2026/12/10/top-10-global-foundries-see-revenue-rise-over-13-in-3q26/",
+      "publishedAt": "2026-12-10T06:55:49Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b19d2464e255cf8c",
+      "related": []
+    },
+    {
+      "id": "680fdd26964399d9",
+      "title": "Linux 進逼 PC 遊戲市場，微軟宣布 2027 年持續強化 Windows 遊戲效能",
+      "url": "https://technews.tw/2026/12/10/linux-pc-gaming-market-microsoft-enhance-windows-performance-2027/",
+      "publishedAt": "2026-12-10T06:50:45Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "680fdd26964399d9",
+      "related": []
+    },
+    {
+      "id": "8f4460dcacfc1f9f",
+      "title": "中國 AI 晶片自主化瓶頸不是設計，而是製造！先進封裝與 HBM 成追趕關鍵障礙",
+      "url": "https://technews.tw/2026/12/10/the-bottleneck-for-chinas-ai-chip-self-sufficiency-is-not-design/",
+      "publishedAt": "2026-12-10T06:45:33Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "8f4460dcacfc1f9f",
+      "related": []
+    },
+    {
+      "id": "58c764ef8b5df63b",
+      "title": "歐洲團隊實證 iMessage 隱私弱點，可在對方無察覺下判讀裝置、使用狀態與大致位置",
+      "url": "https://infosecu.technews.tw/2026/12/10/blue-bubbles-red-flags-investigating-privacy-leakage-in-apple-imessage/",
+      "publishedAt": "2026-12-10T06:40:26Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "58c764ef8b5df63b",
+      "related": []
+    },
+    {
+      "id": "d0a8a6b168de4050",
+      "title": "技鋼自有算力中心啟用，技嘉集團跨足 GPU 算力租賃市場",
+      "url": "https://technews.tw/2026/12/10/giga-computing-computing-power-center/",
+      "publishedAt": "2026-12-10T06:31:05Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "d0a8a6b168de4050",
+      "related": []
+    },
     {
       "id": "43edfba2e975ca3f",
       "title": "3COINS營運商PAL電商平臺PAL CLOSET遭駭，外洩約960萬筆會員資料",
@@ -120,6 +210,16 @@
       "related": []
     },
     {
+      "id": "54ea53ba43fff353",
+      "title": "展現臺灣資安廠商的威脅偵測與應變能力，中芯數據與奧義賽博迅速揭露NemesIIS漏洞攻擊現況",
+      "url": "https://www.ithome.com.tw/news/181214",
+      "publishedAt": "2026-12-10T03:12:17Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "54ea53ba43fff353",
+      "related": []
+    },
+    {
       "id": "2ef21a5a06017e61",
       "title": "Google公布子代理人minis，Gemini Agent擴大開放企業使用",
       "url": "https://www.ithome.com.tw/news/181188",
@@ -157,126 +257,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "0d9b7e8081dcfdd8",
-      "related": []
-    },
-    {
-      "id": "967451a8a41e1922",
-      "title": "開源AI程式開發工具OpenCode支援15種影音格式，新增請求自動復原機制",
-      "url": "https://www.ithome.com.tw/news/181171",
-      "publishedAt": "2026-12-10T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "967451a8a41e1922",
-      "related": []
-    },
-    {
-      "id": "d76a5568131cb1cd",
-      "title": "拔擢原台灣董座盧東暉升任全球資深副總裁，美光強調未來持續投資台灣",
-      "url": "https://finance.technews.tw/2026/12/09/micron-emphasizes-continued-investment-in-taiwan/",
-      "publishedAt": "2026-12-09T11:00:42Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d76a5568131cb1cd",
-      "related": []
-    },
-    {
-      "id": "91e868ee9c03c437",
-      "title": "盧東暉升美光資深副總裁，負責全球製造擴展產能建置",
-      "url": "https://finance.technews.tw/2026/12/09/lu-micron-senior-vp-global-manufacturing-capacity-expansion/",
-      "publishedAt": "2026-12-09T10:20:09Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "91e868ee9c03c437",
-      "related": []
-    },
-    {
-      "id": "ae8fe6dae4c160b9",
-      "title": "日本多座機場系統異常，日航、全日空安檢和登機受影響",
-      "url": "https://infosecu.technews.tw/2026/12/09/japan-airport-system-failure-jal-ana/",
-      "publishedAt": "2026-12-09T10:10:19Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ae8fe6dae4c160b9",
-      "related": []
-    },
-    {
-      "id": "d6fb33edcd128e3a",
-      "title": "設備晶片出口雙封殺！美兩大禁令劍指中國，短期擴產、技術恐受阻",
-      "url": "https://technews.tw/2026/12/09/chris-mcguire-see-match-act-ai-overwatch-act/",
-      "publishedAt": "2026-12-09T10:07:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d6fb33edcd128e3a",
-      "related": []
-    },
-    {
-      "id": "23a2683e011f20d7",
-      "title": "台灣主權 AI 聚焦小型專業模型，政府帶頭採購助拓市場",
-      "url": "https://technews.tw/2026/12/09/taiwan-sovereign-ai-small-models-government-procurement/",
-      "publishedAt": "2026-12-09T10:00:47Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "23a2683e011f20d7",
-      "related": []
-    },
-    {
-      "id": "f6d3951e874d81a5",
-      "title": "數發部：Amazon Leo 台明年第二季收訊，建 2,205 站點",
-      "url": "https://technews.tw/2026/12/09/amazon-leo-in-tw-2027/",
-      "publishedAt": "2026-12-09T09:50:31Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f6d3951e874d81a5",
-      "related": []
-    },
-    {
-      "id": "7d7f963c5f7bade3",
-      "title": "全球 AI 網攻浪潮來襲，澳洲成為最新受害者",
-      "url": "https://infosecu.technews.tw/2026/12/09/global-ai-cyberattack-wave-australia-latest-victim/",
-      "publishedAt": "2026-12-09T09:40:27Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "7d7f963c5f7bade3",
-      "related": []
-    },
-    {
-      "id": "f8cdbf9558abdaac",
-      "title": "日月光投控連五個月營收締新猷，AI 先進封測續擴產",
-      "url": "https://finance.technews.tw/2026/12/09/ase-fr-2611/",
-      "publishedAt": "2026-12-09T09:30:58Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f8cdbf9558abdaac",
-      "related": []
-    },
-    {
-      "id": "25f78c11df05863c",
-      "title": "台達電 11 月營收 719.59 億元、月減 3.6%，全球擴產腳步不停",
-      "url": "https://technews.tw/2026/12/09/delta-electronics-nov-revenue-71b-down-36-percent-global-expansion/",
-      "publishedAt": "2026-12-09T09:28:46Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "25f78c11df05863c",
-      "related": []
-    },
-    {
-      "id": "cfac0050173fb94d",
-      "title": "Vevo 營運 17 年後將走入歷史，MV 仍會留在 YouTube",
-      "url": "https://technews.tw/2026/12/09/vevo-is-ending-operations/",
-      "publishedAt": "2026-12-09T09:14:00Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "cfac0050173fb94d",
-      "related": []
-    },
-    {
-      "id": "f5b0887ba54ab1e2",
-      "title": "AI 商機持續拓展，11 月出口 927.3 億美元寫單月次高",
-      "url": "https://finance.technews.tw/2026/12/09/taiwan-november-exports-reach-92-73-billion/",
-      "publishedAt": "2026-12-09T08:50:52Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f5b0887ba54ab1e2",
       "related": []
     }
   ]
