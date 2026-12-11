@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T17:00:48Z",
+  "generatedAt": "2026-12-11T18:24:16Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-11T17:00:48Z"
+      "checkedAt": "2026-12-11T18:24:16Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-11T17:00:48Z"
+      "checkedAt": "2026-12-11T18:24:16Z"
     }
   ],
   "partial": false,
@@ -27,13 +27,6 @@
       "title": "'He fully deserves it' - Arteta delighted to confirm Rice deal",
       "url": "https://www.skysports.com/watch/video/13621545/arsenal-latest-mikel-arteta-delighted-to-confirm-new-contract-for-declan-rice",
       "publishedAt": "2026-12-08T13:54:00Z",
-      "source": "Sky Sports"
-    },
-    {
-      "id": "622490ad37d65140",
-      "title": "New contract! PL champ Rice's best bits for Arsenal",
-      "url": "https://www.skysports.com/watch/video/13621458/declan-rices-premier-league-best-bits-for-arsenal-from-2025-2026",
-      "publishedAt": "2026-12-08T10:00:00Z",
       "source": "Sky Sports"
     },
     {
