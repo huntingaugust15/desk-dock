@@ -1,24 +1,74 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T02:17:46Z",
-  "contentUpdatedAt": "2026-12-11T02:17:46Z",
+  "generatedAt": "2026-12-11T04:09:02Z",
+  "contentUpdatedAt": "2026-12-11T04:09:02Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-11T02:17:46Z",
+      "lastSuccess": "2026-12-11T04:09:02Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-11T02:17:46Z",
+      "lastSuccess": "2026-12-11T04:09:02Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "02278a695a6eeba0",
+      "title": "Fortinet網路管理平臺重大漏洞被用於實際攻擊",
+      "url": "https://www.ithome.com.tw/news/181225",
+      "publishedAt": "2026-12-11T03:12:17Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "02278a695a6eeba0",
+      "related": []
+    },
+    {
+      "id": "61ec561622dc19c0",
+      "title": "F5修補已遭利用的BIG-IP APM重大漏洞",
+      "url": "https://www.ithome.com.tw/news/181227",
+      "publishedAt": "2026-12-11T03:12:09Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "61ec561622dc19c0",
+      "related": []
+    },
+    {
+      "id": "37b0d19eef32a8ef",
+      "title": "從員工電腦到晶圓廠機臺，台積電用「資安十管」守住四條攻擊路徑",
+      "url": "https://www.ithome.com.tw/news/181224",
+      "publishedAt": "2026-12-11T03:12:04Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "37b0d19eef32a8ef",
+      "related": []
+    },
+    {
+      "id": "9402a5fd98db4c2c",
+      "title": "Palo Alto Networks修補已遭利用的防火牆SAML零時差漏洞",
+      "url": "https://www.ithome.com.tw/news/181223",
+      "publishedAt": "2026-12-11T02:12:30Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "9402a5fd98db4c2c",
+      "related": []
+    },
+    {
+      "id": "eef0ff24d2e38149",
+      "title": "推動AI算力循環經濟發展，九州電力、東芝及Sony擬利用二手GPU建置AI資料中心",
+      "url": "https://www.ithome.com.tw/news/181221",
+      "publishedAt": "2026-12-11T02:12:30Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "eef0ff24d2e38149",
+      "related": []
+    },
     {
       "id": "d744a6bec542bfeb",
       "title": "不願配合盜版網站封鎖命令，Cloudflare將於明年1月退出比利時公共DNS市場",
@@ -30,13 +80,33 @@
       "related": []
     },
     {
+      "id": "9dc41e5c3e2c974c",
+      "title": "那斯達克將於明年推出代幣化股票交易平臺",
+      "url": "https://www.ithome.com.tw/news/181222",
+      "publishedAt": "2026-12-11T02:12:16Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "9dc41e5c3e2c974c",
+      "related": []
+    },
+    {
       "id": "53198054893a9f11",
-      "title": "FBI獲知漏洞逾2個月未修補，導致ShinyHunters駭入網站外洩至少10萬人個資",
+      "title": "FBI遭議員指責漏洞逾兩個月未修補，導致ShinyHunters駭入網站外洩至少10萬人個資",
       "url": "https://www.ithome.com.tw/news/181220",
       "publishedAt": "2026-12-11T02:12:08Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "53198054893a9f11",
+      "related": []
+    },
+    {
+      "id": "0e7ddaf6c1ec909a",
+      "title": "微軟緊急修補已遭利用的新IIS零時差漏洞",
+      "url": "https://www.ithome.com.tw/news/181218",
+      "publishedAt": "2026-12-11T01:12:41Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "0e7ddaf6c1ec909a",
       "related": []
     },
     {
@@ -80,113 +150,93 @@
       "related": []
     },
     {
-      "id": "cf083152609abf19",
-      "title": "AI 搶電大戰何時降溫？法人點名 2029 年為關鍵分水嶺",
-      "url": "https://technews.tw/2026/12/10/ai-power-race-cool-down-2029-turning-point/",
-      "publishedAt": "2026-12-10T13:43:06Z",
+      "id": "a0a3849247c339fa",
+      "title": "SEALSQ 攜手德儀攻後量子加密商機、盤後飆近 18%",
+      "url": "https://infosecu.technews.tw/2026/12/10/sealsq-texas-instruments-post-quantum-cryptography-shares-surge/",
+      "publishedAt": "2026-12-10T07:10:11Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "cf083152609abf19",
+      "clusterId": "a0a3849247c339fa",
       "related": []
     },
     {
-      "id": "14494ef74df663b4",
-      "title": "創浦擴大台灣團隊！與 ASML 深化 EUV 合作，技術藍圖直指 8~10 年",
-      "url": "https://technews.tw/2026/12/10/trumpf-taiwan-patrick-kemnitz/",
-      "publishedAt": "2026-12-10T11:06:49Z",
+      "id": "a82ddf86e71d1f95",
+      "title": "聯發科整合台積電 CoWoS-L 與英特爾 EMIB 技術，AI 晶片封裝進入成本與良率競賽",
+      "url": "https://technews.tw/2026/12/10/mediatek-integrates-tsmcs-cowos-l-and-intels-emib-technologies/",
+      "publishedAt": "2026-12-10T07:00:40Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "14494ef74df663b4",
+      "clusterId": "a82ddf86e71d1f95",
       "related": []
     },
     {
-      "id": "7fd5101586bd06c7",
-      "title": "首次突破千萬輛，中國汽車 1~11 月出口量年增 62.4%",
-      "url": "https://technews.tw/2026/12/10/china-auto-exports-exceed-10-million-up-62-percent/",
-      "publishedAt": "2026-12-10T10:20:54Z",
+      "id": "d7688df5d5f72e56",
+      "title": "iPhone 20 Pro 設計再曝光，傳鈦金屬機身回歸、全螢幕還得等等",
+      "url": "https://technews.tw/2026/12/10/iphone-20-pro-rendering/",
+      "publishedAt": "2026-12-10T06:57:36Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "7fd5101586bd06c7",
+      "clusterId": "d7688df5d5f72e56",
       "related": []
     },
     {
-      "id": "5eb361169a0a44d7",
-      "title": "AI 衝擊真人劇，中國演員收入銳減日薪掉到 3,000 元",
-      "url": "https://technews.tw/2026/12/10/ai-impacts-live-action-chinese-actors-income-plummets/",
-      "publishedAt": "2026-12-10T10:10:56Z",
+      "id": "d7e0bb3c55ef0cc5",
+      "title": "核融合技術百家爭鳴，磁鏡技術突破 2,300 萬度",
+      "url": "https://technews.tw/2026/12/10/nuclear-fusion-magnetic-mirror-technology-23-million-degrees/",
+      "publishedAt": "2026-12-10T06:56:39Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "5eb361169a0a44d7",
+      "clusterId": "d7e0bb3c55ef0cc5",
       "related": []
     },
     {
-      "id": "3e7859abdf37296f",
-      "title": "不想被 LINE 收集使用資料，動手檢查 4 項隱私與廣告設定",
-      "url": "https://infosecu.technews.tw/2026/12/10/privacy-and-ad-personalization-settings-on-line/",
-      "publishedAt": "2026-12-10T09:49:20Z",
+      "id": "b19d2464e255cf8c",
+      "title": "先進製程新品放量、成熟製程漲價生效，3Q26 全球前十大晶圓代工產值季增 13.9%",
+      "url": "https://technews.tw/2026/12/10/top-10-global-foundries-see-revenue-rise-over-13-in-3q26/",
+      "publishedAt": "2026-12-10T06:55:49Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "3e7859abdf37296f",
+      "clusterId": "b19d2464e255cf8c",
       "related": []
     },
     {
-      "id": "01d743f4ecc63e91",
-      "title": "中國送四隻小鼠上太空，完成全球首次軌道「無線腦機介面」實驗",
-      "url": "https://technews.tw/2026/12/10/china-sends-mice-space-wireless-brain-monitoring/",
-      "publishedAt": "2026-12-10T08:30:42Z",
+      "id": "680fdd26964399d9",
+      "title": "Linux 進逼 PC 遊戲市場，微軟宣布 2027 年持續強化 Windows 遊戲效能",
+      "url": "https://technews.tw/2026/12/10/linux-pc-gaming-market-microsoft-enhance-windows-performance-2027/",
+      "publishedAt": "2026-12-10T06:50:45Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "01d743f4ecc63e91",
+      "clusterId": "680fdd26964399d9",
       "related": []
     },
     {
-      "id": "cd1fa529b1da9a3f",
-      "title": "Gartner：多功能機器人 2029 年將超越單功能機器人，成智慧機器人市場最大宗",
-      "url": "https://finance.technews.tw/2026/12/10/gartner-robot-future-is-polyfunctional/",
-      "publishedAt": "2026-12-10T08:20:52Z",
+      "id": "8f4460dcacfc1f9f",
+      "title": "中國 AI 晶片自主化瓶頸不是設計，而是製造！先進封裝與 HBM 成追趕關鍵障礙",
+      "url": "https://technews.tw/2026/12/10/the-bottleneck-for-chinas-ai-chip-self-sufficiency-is-not-design/",
+      "publishedAt": "2026-12-10T06:45:33Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "cd1fa529b1da9a3f",
+      "clusterId": "8f4460dcacfc1f9f",
       "related": []
     },
     {
-      "id": "1fd6156fae3f37cb",
-      "title": "福斯前執行長：部分中國車廠恐撐不過價格戰，五年後「車價值近乎零」",
-      "url": "https://technews.tw/2026/12/10/chinese-evs-could-be-practically-worthless-in-five-years/",
-      "publishedAt": "2026-12-10T08:10:32Z",
+      "id": "58c764ef8b5df63b",
+      "title": "歐洲團隊實證 iMessage 隱私弱點，可在對方無察覺下判讀裝置、使用狀態與大致位置",
+      "url": "https://infosecu.technews.tw/2026/12/10/blue-bubbles-red-flags-investigating-privacy-leakage-in-apple-imessage/",
+      "publishedAt": "2026-12-10T06:40:26Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "1fd6156fae3f37cb",
+      "clusterId": "58c764ef8b5df63b",
       "related": []
     },
     {
-      "id": "9fcdb714a9f7f610",
-      "title": "大啖 AI 無人化與智慧零售商機！普達系統 12/11 以底價 20.9 元競拍",
-      "url": "https://finance.technews.tw/2026/12/10/panel-pc/",
-      "publishedAt": "2026-12-10T08:02:13Z",
+      "id": "d0a8a6b168de4050",
+      "title": "技鋼自有算力中心啟用，技嘉集團跨足 GPU 算力租賃市場",
+      "url": "https://technews.tw/2026/12/10/giga-computing-computing-power-center/",
+      "publishedAt": "2026-12-10T06:31:05Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "9fcdb714a9f7f610",
-      "related": []
-    },
-    {
-      "id": "44a8453855ec9d32",
-      "title": "Anthropic 推出 Claude Explore 頁面，讓團隊取用同事打造的 AI 小工具",
-      "url": "https://technews.tw/2026/12/10/anthropics-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps/",
-      "publishedAt": "2026-12-10T08:00:55Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "44a8453855ec9d32",
-      "related": []
-    },
-    {
-      "id": "3bdada52fe5fd521",
-      "title": "5G 應用尚未全面普及，美國已開始為 6G 造勢",
-      "url": "https://finance.technews.tw/2026/12/10/usa-6g/",
-      "publishedAt": "2026-12-10T07:56:50Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "3bdada52fe5fd521",
+      "clusterId": "d0a8a6b168de4050",
       "related": []
     },
     {
@@ -207,76 +257,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "0217cc45cc006515",
-      "related": []
-    },
-    {
-      "id": "1a2655de6437b0e7",
-      "title": "OpenAI揭露AI推論耗電量，單次請求平均耗電可讓電視運作逾2分鐘",
-      "url": "https://www.ithome.com.tw/news/181193",
-      "publishedAt": "2026-12-10T04:12:32Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "1a2655de6437b0e7",
-      "related": []
-    },
-    {
-      "id": "c8e96fc2c6269cab",
-      "title": "Niantic Spatial推出空間智慧模型Vega，加速真實世界3D重建",
-      "url": "https://www.ithome.com.tw/news/181198",
-      "publishedAt": "2026-12-10T04:12:27Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "c8e96fc2c6269cab",
-      "related": []
-    },
-    {
-      "id": "e88b51d51d28c536",
-      "title": "Meta Muse AI代理人在臺灣上線，整合到FB、Messenger",
-      "url": "https://www.ithome.com.tw/news/181196",
-      "publishedAt": "2026-12-10T04:12:25Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "e88b51d51d28c536",
-      "related": []
-    },
-    {
-      "id": "15c49e3057c06cb8",
-      "title": "NemesIIS漏洞攻擊活動迅速擴大，已波及逾2,200臺主機，超過2,000個組織受影響",
-      "url": "https://www.ithome.com.tw/news/181200",
-      "publishedAt": "2026-12-10T04:12:19Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "15c49e3057c06cb8",
-      "related": []
-    },
-    {
-      "id": "13e2d9aa1289f3d1",
-      "title": "資安署呼籲儘速修補IIS重大漏洞NemesIIS",
-      "url": "https://www.ithome.com.tw/news/181191",
-      "publishedAt": "2026-12-10T03:12:56Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "13e2d9aa1289f3d1",
-      "related": []
-    },
-    {
-      "id": "942ab2442979c871",
-      "title": "美國CISA警告NemesIIS等6個漏洞遭到積極利用",
-      "url": "https://www.ithome.com.tw/news/181189",
-      "publishedAt": "2026-12-10T03:12:36Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "942ab2442979c871",
-      "related": []
-    },
-    {
-      "id": "e49473ed2c7f0392",
-      "title": "全球逾13.9萬臺已終止支援的舊版Exchange暴露於公開網路，可能受零時差漏洞威脅",
-      "url": "https://www.ithome.com.tw/news/181192",
-      "publishedAt": "2026-12-10T03:12:35Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "e49473ed2c7f0392",
       "related": []
     }
   ]
