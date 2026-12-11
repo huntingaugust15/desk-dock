@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T08:31:20Z",
+  "generatedAt": "2026-12-11T10:15:05Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-11T08:31:20Z"
+      "checkedAt": "2026-12-11T10:15:05Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-11T08:31:20Z"
+      "checkedAt": "2026-12-11T10:15:05Z"
     }
   ],
   "partial": false,
@@ -55,13 +55,6 @@
       "title": "Arteta says Kroenke talks bring ‘a lot of clarity’ ahead of January",
       "url": "https://arseblog.news/2026/12/arteta-says-kroenke-talks-bring-a-lot-of-clarity-ahead-of-january/",
       "publishedAt": "2026-12-01T17:42:34Z",
-      "source": "Arseblog"
-    },
-    {
-      "id": "db59965c303dca2a",
-      "title": "“There’s absolutely nothing to it” – Zubimendi dismisses exit talk",
-      "url": "https://arseblog.news/2026/11/theres-absolutely-nothing-to-it-zubimendi-dismisses-exit-talk/",
-      "publishedAt": "2026-11-11T08:51:49Z",
       "source": "Arseblog"
     }
   ]
