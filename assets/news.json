@@ -1,24 +1,144 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T19:59:06Z",
-  "contentUpdatedAt": "2026-12-11T18:24:15Z",
+  "generatedAt": "2026-12-11T21:06:35Z",
+  "contentUpdatedAt": "2026-12-11T21:06:35Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-11T19:59:06Z",
+      "lastSuccess": "2026-12-11T21:06:35Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-11T19:59:06Z",
+      "lastSuccess": "2026-12-11T21:06:35Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "88d63ec202737b01",
+      "title": "Garmin 擴張全球生產據點，台灣產值高達九成",
+      "url": "https://finance.technews.tw/2026/12/11/garmin-playground-2026/",
+      "publishedAt": "2026-12-11T09:29:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "88d63ec202737b01",
+      "related": []
+    },
+    {
+      "id": "ee1f47c7cee6b4b6",
+      "title": "星展前三季賺 103 億超車去年！執行總裁陳淑珊喊讓每項任務都有 AI 代理",
+      "url": "https://finance.technews.tw/2026/12/11/dbs-remit/",
+      "publishedAt": "2026-12-11T08:16:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "ee1f47c7cee6b4b6",
+      "related": []
+    },
+    {
+      "id": "b39bec8bef070345",
+      "title": "美封殺中國獲取晶片管道，東南亞資料中心多項建設急喊卡",
+      "url": "https://technews.tw/2026/12/11/southeast-asia-data-center-stopped/",
+      "publishedAt": "2026-12-11T08:08:28Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b39bec8bef070345",
+      "related": []
+    },
+    {
+      "id": "6322f4af18ec4fe3",
+      "title": "從晶片盯到光學引擎！三星藉垂直整合要挑戰台積電矽光子領先地位",
+      "url": "https://finance.technews.tw/2026/12/11/samsung-aims-to-challenge-tsmcs-leading-position-in-silicon-photonics-through-vertical-integration/",
+      "publishedAt": "2026-12-11T08:00:16Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "6322f4af18ec4fe3",
+      "related": []
+    },
+    {
+      "id": "137cb8deded42caf",
+      "title": "美議員提《TRACE 法案》，擬要求 GitHub、Hugging Face 上傳下載中國 AI 模型須實名登記",
+      "url": "https://infosecu.technews.tw/2026/12/11/us-bill-targets-anonymous-access-to-foreign-ai-hacking-tools/",
+      "publishedAt": "2026-12-11T07:40:53Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "137cb8deded42caf",
+      "related": []
+    },
+    {
+      "id": "835fdf4a62ff131a",
+      "title": "中國企業尋求在美國租用輝達晶片算力，繞開出口管制",
+      "url": "https://technews.tw/2026/12/11/chinese-companies-seek-legal-access-to-nvidia-computing-power-in-the-us/",
+      "publishedAt": "2026-12-11T07:30:59Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "835fdf4a62ff131a",
+      "related": []
+    },
+    {
+      "id": "00ae9b7cb312b8b0",
+      "title": "Facebook 前設計師打造 AI 信件軟體 Sunflower，主打「更安靜的收件匣」",
+      "url": "https://technews.tw/2026/12/11/sunflower-launches-gmail-app-with-10-pro-plan-and-4-2m-raised/",
+      "publishedAt": "2026-12-11T07:10:37Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "00ae9b7cb312b8b0",
+      "related": []
+    },
+    {
+      "id": "0ab6df03b22c7c5e",
+      "title": "AI 省下的時間沒換來休息，丹麥 2.5 萬人調查：近 85% 拿去做別的工作",
+      "url": "https://technews.tw/2026/12/11/denmark-ai-study-time-savings-work-income-hours/",
+      "publishedAt": "2026-12-11T07:00:16Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "0ab6df03b22c7c5e",
+      "related": []
+    },
+    {
+      "id": "5f7684c8937cfefa",
+      "title": "非核家園修法後下一步？核能學會聚焦核電重啟與民間核電發展",
+      "url": "https://technews.tw/2026/12/11/nuclear-free-homeland-amendment-next-step-nuclear-restart-private-development/",
+      "publishedAt": "2026-12-11T06:45:13Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5f7684c8937cfefa",
+      "related": []
+    },
+    {
+      "id": "77145ca6a81a8722",
+      "title": "傳查出中國程式碼，美空軍限制旗艦軟體平台存取",
+      "url": "https://infosecu.technews.tw/2026/12/11/us-air-force-restricts-software-platform-chinese-code/",
+      "publishedAt": "2026-12-11T06:40:29Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "77145ca6a81a8722",
+      "related": []
+    },
+    {
+      "id": "85c615240bb97b17",
+      "title": "HBM 太貴，中國 AI 業者試圖用 SSD 突破記憶體瓶頸",
+      "url": "https://technews.tw/2026/12/11/china-ai-ssds-replace-hbm/",
+      "publishedAt": "2026-12-11T06:36:53Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "85c615240bb97b17",
+      "related": []
+    },
+    {
+      "id": "2385a9ff2bfb64a7",
+      "title": "輝達點名有台廠涉及違規，10-Q 季報增列近 7,000 字風險因素",
+      "url": "https://technews.tw/2026/12/11/nvidia-taiwan-suppliers-violations-10q-report-risk-factors/",
+      "publishedAt": "2026-12-11T06:35:15Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "2385a9ff2bfb64a7",
+      "related": []
+    },
     {
       "id": "36497a8376b4e473",
       "title": "挑戰Meta，Google與三星合作的新智慧眼鏡正式開賣",
@@ -167,116 +287,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "ae4f51836378766e",
-      "related": []
-    },
-    {
-      "id": "cf083152609abf19",
-      "title": "AI 搶電大戰何時降溫？法人點名 2029 年為關鍵分水嶺",
-      "url": "https://technews.tw/2026/12/10/ai-power-race-cool-down-2029-turning-point/",
-      "publishedAt": "2026-12-10T13:43:06Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "cf083152609abf19",
-      "related": []
-    },
-    {
-      "id": "14494ef74df663b4",
-      "title": "創浦擴大台灣團隊！與 ASML 深化 EUV 合作，技術藍圖直指 8~10 年",
-      "url": "https://technews.tw/2026/12/10/trumpf-taiwan-patrick-kemnitz/",
-      "publishedAt": "2026-12-10T11:06:49Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "14494ef74df663b4",
-      "related": []
-    },
-    {
-      "id": "7fd5101586bd06c7",
-      "title": "首次突破千萬輛，中國汽車 1~11 月出口量年增 62.4%",
-      "url": "https://technews.tw/2026/12/10/china-auto-exports-exceed-10-million-up-62-percent/",
-      "publishedAt": "2026-12-10T10:20:54Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "7fd5101586bd06c7",
-      "related": []
-    },
-    {
-      "id": "5eb361169a0a44d7",
-      "title": "AI 衝擊真人劇，中國演員收入銳減日薪掉到 3,000 元",
-      "url": "https://technews.tw/2026/12/10/ai-impacts-live-action-chinese-actors-income-plummets/",
-      "publishedAt": "2026-12-10T10:10:56Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5eb361169a0a44d7",
-      "related": []
-    },
-    {
-      "id": "3e7859abdf37296f",
-      "title": "不想被 LINE 收集使用資料，動手檢查 4 項隱私與廣告設定",
-      "url": "https://infosecu.technews.tw/2026/12/10/privacy-and-ad-personalization-settings-on-line/",
-      "publishedAt": "2026-12-10T09:49:20Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "3e7859abdf37296f",
-      "related": []
-    },
-    {
-      "id": "01d743f4ecc63e91",
-      "title": "中國送四隻小鼠上太空，完成全球首次軌道「無線腦機介面」實驗",
-      "url": "https://technews.tw/2026/12/10/china-sends-mice-space-wireless-brain-monitoring/",
-      "publishedAt": "2026-12-10T08:30:42Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "01d743f4ecc63e91",
-      "related": []
-    },
-    {
-      "id": "cd1fa529b1da9a3f",
-      "title": "Gartner：多功能機器人 2029 年將超越單功能機器人，成智慧機器人市場最大宗",
-      "url": "https://finance.technews.tw/2026/12/10/gartner-robot-future-is-polyfunctional/",
-      "publishedAt": "2026-12-10T08:20:52Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "cd1fa529b1da9a3f",
-      "related": []
-    },
-    {
-      "id": "1fd6156fae3f37cb",
-      "title": "福斯前執行長：部分中國車廠恐撐不過價格戰，五年後「車價值近乎零」",
-      "url": "https://technews.tw/2026/12/10/chinese-evs-could-be-practically-worthless-in-five-years/",
-      "publishedAt": "2026-12-10T08:10:32Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "1fd6156fae3f37cb",
-      "related": []
-    },
-    {
-      "id": "9fcdb714a9f7f610",
-      "title": "大啖 AI 無人化與智慧零售商機！普達系統 12/11 以底價 20.9 元競拍",
-      "url": "https://finance.technews.tw/2026/12/10/panel-pc/",
-      "publishedAt": "2026-12-10T08:02:13Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "9fcdb714a9f7f610",
-      "related": []
-    },
-    {
-      "id": "44a8453855ec9d32",
-      "title": "Anthropic 推出 Claude Explore 頁面，讓團隊取用同事打造的 AI 小工具",
-      "url": "https://technews.tw/2026/12/10/anthropics-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps/",
-      "publishedAt": "2026-12-10T08:00:55Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "44a8453855ec9d32",
-      "related": []
-    },
-    {
-      "id": "3bdada52fe5fd521",
-      "title": "5G 應用尚未全面普及，美國已開始為 6G 造勢",
-      "url": "https://finance.technews.tw/2026/12/10/usa-6g/",
-      "publishedAt": "2026-12-10T07:56:50Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "3bdada52fe5fd521",
       "related": []
     }
   ]
