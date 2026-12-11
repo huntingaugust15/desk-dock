@@ -1,24 +1,84 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T00:09:44Z",
-  "contentUpdatedAt": "2026-12-11T00:09:44Z",
+  "generatedAt": "2026-12-11T02:17:46Z",
+  "contentUpdatedAt": "2026-12-11T02:17:46Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-11T00:09:44Z",
+      "lastSuccess": "2026-12-11T02:17:46Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-11T00:09:44Z",
+      "lastSuccess": "2026-12-11T02:17:46Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "d744a6bec542bfeb",
+      "title": "不願配合盜版網站封鎖命令，Cloudflare將於明年1月退出比利時公共DNS市場",
+      "url": "https://www.ithome.com.tw/news/181219",
+      "publishedAt": "2026-12-11T02:12:19Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "d744a6bec542bfeb",
+      "related": []
+    },
+    {
+      "id": "53198054893a9f11",
+      "title": "FBI獲知漏洞逾2個月未修補，導致ShinyHunters駭入網站外洩至少10萬人個資",
+      "url": "https://www.ithome.com.tw/news/181220",
+      "publishedAt": "2026-12-11T02:12:08Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "53198054893a9f11",
+      "related": []
+    },
+    {
+      "id": "b543ab9354a71514",
+      "title": "ServiceNow推出開源CSP協定，讓AI代理人共享解決問題的經驗",
+      "url": "https://www.ithome.com.tw/news/181215",
+      "publishedAt": "2026-12-11T01:12:10Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "b543ab9354a71514",
+      "related": []
+    },
+    {
+      "id": "7bbe50fb8dfaf650",
+      "title": "Anthropic導入WAG授權機制，讓AI代理以獨立身分存取企業系統",
+      "url": "https://www.ithome.com.tw/news/181172",
+      "publishedAt": "2026-12-11T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "7bbe50fb8dfaf650",
+      "related": []
+    },
+    {
+      "id": "c1428ca3cb7ed740",
+      "title": "殭屍網路Mirai問世10年仍主導IoT攻擊，針對網路攝影機的攻擊增至近15倍",
+      "url": "https://www.ithome.com.tw/news/181164",
+      "publishedAt": "2026-12-11T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "c1428ca3cb7ed740",
+      "related": []
+    },
+    {
+      "id": "114a9ed36f732646",
+      "title": "資安新創Kora獲2,000萬美元融資，協助企業建置及維護AI代理",
+      "url": "https://www.ithome.com.tw/news/181159",
+      "publishedAt": "2026-12-11T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "114a9ed36f732646",
+      "related": []
+    },
     {
       "id": "cf083152609abf19",
       "title": "AI 搶電大戰何時降溫？法人點名 2029 年為關鍵分水嶺",
@@ -217,66 +277,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "e49473ed2c7f0392",
-      "related": []
-    },
-    {
-      "id": "915c9e53cbac66ee",
-      "title": "全球逾3.4萬臺執行個體暴露於Exchange Server零時差漏洞威脅，臺灣也有559臺",
-      "url": "https://www.ithome.com.tw/news/181190",
-      "publishedAt": "2026-12-10T03:12:34Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "915c9e53cbac66ee",
-      "related": []
-    },
-    {
-      "id": "54ea53ba43fff353",
-      "title": "展現臺灣資安廠商的威脅偵測與應變能力，中芯數據與奧義賽博迅速揭露NemesIIS漏洞攻擊現況",
-      "url": "https://www.ithome.com.tw/news/181214",
-      "publishedAt": "2026-12-10T03:12:17Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "54ea53ba43fff353",
-      "related": []
-    },
-    {
-      "id": "2ef21a5a06017e61",
-      "title": "Google公布子代理人minis，Gemini Agent擴大開放企業使用",
-      "url": "https://www.ithome.com.tw/news/181188",
-      "publishedAt": "2026-12-10T02:12:29Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "2ef21a5a06017e61",
-      "related": []
-    },
-    {
-      "id": "a98a525d9e04e4e0",
-      "title": "網路攻擊威脅帶動類比儲存復興，柯達恢復微縮膠卷生產",
-      "url": "https://www.ithome.com.tw/news/181179",
-      "publishedAt": "2026-12-10T02:12:05Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "a98a525d9e04e4e0",
-      "related": []
-    },
-    {
-      "id": "d5806d33ff60a1b2",
-      "title": "OpenRouter年度報告：AI代理人占近8成token用量，開放權重模型成主流",
-      "url": "https://www.ithome.com.tw/news/181173",
-      "publishedAt": "2026-12-10T01:12:24Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "d5806d33ff60a1b2",
-      "related": []
-    },
-    {
-      "id": "0d9b7e8081dcfdd8",
-      "title": "IIS伺服器存在重大漏洞NemesIIS，Windows Server 2012到2025所有版本用戶都要注意",
-      "url": "https://www.ithome.com.tw/news/181175",
-      "publishedAt": "2026-12-10T01:12:22Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "0d9b7e8081dcfdd8",
       "related": []
     }
   ]
