@@ -1,24 +1,54 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T00:33:32Z",
-  "contentUpdatedAt": "2026-12-12T00:33:32Z",
+  "generatedAt": "2026-12-12T02:20:01Z",
+  "contentUpdatedAt": "2026-12-12T02:20:01Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-12T00:33:32Z",
+      "lastSuccess": "2026-12-12T02:20:01Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-12T00:33:32Z",
+      "lastSuccess": "2026-12-12T02:20:01Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "4770cd20929d5cad",
+      "title": "海上光電拓展開放海域，產學研籲完善驗證機制",
+      "url": "https://technews.tw/2026/12/11/offshore-solar-commercialization-marine-verification/",
+      "publishedAt": "2026-12-11T10:41:07Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "4770cd20929d5cad",
+      "related": []
+    },
+    {
+      "id": "442a383bc9c58ff5",
+      "title": "〈俠盜獵車手 VI〉奪年度最佳遊戲抱回八獎，女神卡卡驚喜現身加盟〈巫師 4〉",
+      "url": "https://technews.tw/2026/12/11/game-awards-2027-gta-6-wins-big-and-lady-gagas-witcher-4-role-revealed/",
+      "publishedAt": "2026-12-11T10:20:16Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "442a383bc9c58ff5",
+      "related": []
+    },
+    {
+      "id": "b08a570955ed72ee",
+      "title": "英飛凌拓展 SiC 供應版圖，印度規劃斥資 1.41 億美元建廠",
+      "url": "https://technews.tw/2026/12/11/infineon-expands-sic-supply-india-141m-factory/",
+      "publishedAt": "2026-12-11T09:48:23Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b08a570955ed72ee",
+      "related": []
+    },
     {
       "id": "88d63ec202737b01",
       "title": "Garmin 擴張全球生產據點，台灣產值高達九成",
@@ -57,86 +87,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "6322f4af18ec4fe3",
-      "related": []
-    },
-    {
-      "id": "137cb8deded42caf",
-      "title": "美議員提《TRACE 法案》，擬要求 GitHub、Hugging Face 上傳下載中國 AI 模型須實名登記",
-      "url": "https://infosecu.technews.tw/2026/12/11/us-bill-targets-anonymous-access-to-foreign-ai-hacking-tools/",
-      "publishedAt": "2026-12-11T07:40:53Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "137cb8deded42caf",
-      "related": []
-    },
-    {
-      "id": "835fdf4a62ff131a",
-      "title": "中國企業尋求在美國租用輝達晶片算力，繞開出口管制",
-      "url": "https://technews.tw/2026/12/11/chinese-companies-seek-legal-access-to-nvidia-computing-power-in-the-us/",
-      "publishedAt": "2026-12-11T07:30:59Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "835fdf4a62ff131a",
-      "related": []
-    },
-    {
-      "id": "00ae9b7cb312b8b0",
-      "title": "Facebook 前設計師打造 AI 信件軟體 Sunflower，主打「更安靜的收件匣」",
-      "url": "https://technews.tw/2026/12/11/sunflower-launches-gmail-app-with-10-pro-plan-and-4-2m-raised/",
-      "publishedAt": "2026-12-11T07:10:37Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "00ae9b7cb312b8b0",
-      "related": []
-    },
-    {
-      "id": "0ab6df03b22c7c5e",
-      "title": "AI 省下的時間沒換來休息，丹麥 2.5 萬人調查：近 85% 拿去做別的工作",
-      "url": "https://technews.tw/2026/12/11/denmark-ai-study-time-savings-work-income-hours/",
-      "publishedAt": "2026-12-11T07:00:16Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "0ab6df03b22c7c5e",
-      "related": []
-    },
-    {
-      "id": "5f7684c8937cfefa",
-      "title": "非核家園修法後下一步？核能學會聚焦核電重啟與民間核電發展",
-      "url": "https://technews.tw/2026/12/11/nuclear-free-homeland-amendment-next-step-nuclear-restart-private-development/",
-      "publishedAt": "2026-12-11T06:45:13Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5f7684c8937cfefa",
-      "related": []
-    },
-    {
-      "id": "77145ca6a81a8722",
-      "title": "傳查出中國程式碼，美空軍限制旗艦軟體平台存取",
-      "url": "https://infosecu.technews.tw/2026/12/11/us-air-force-restricts-software-platform-chinese-code/",
-      "publishedAt": "2026-12-11T06:40:29Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "77145ca6a81a8722",
-      "related": []
-    },
-    {
-      "id": "85c615240bb97b17",
-      "title": "HBM 太貴，中國 AI 業者試圖用 SSD 突破記憶體瓶頸",
-      "url": "https://technews.tw/2026/12/11/china-ai-ssds-replace-hbm/",
-      "publishedAt": "2026-12-11T06:36:53Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "85c615240bb97b17",
-      "related": []
-    },
-    {
-      "id": "2385a9ff2bfb64a7",
-      "title": "輝達點名有台廠涉及違規，10-Q 季報增列近 7,000 字風險因素",
-      "url": "https://technews.tw/2026/12/11/nvidia-taiwan-suppliers-violations-10q-report-risk-factors/",
-      "publishedAt": "2026-12-11T06:35:15Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2385a9ff2bfb64a7",
       "related": []
     },
     {
