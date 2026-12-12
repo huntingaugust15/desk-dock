@@ -1,84 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T17:07:07Z",
-  "contentUpdatedAt": "2026-12-12T17:07:07Z",
+  "generatedAt": "2026-12-12T18:06:11Z",
+  "contentUpdatedAt": "2026-12-12T18:06:11Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-12T17:07:07Z",
+      "lastSuccess": "2026-12-12T18:06:11Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-12T17:07:07Z",
+      "lastSuccess": "2026-12-12T18:06:11Z",
       "ok": true
     }
   ],
   "articles": [
-    {
-      "id": "8d689553f6bc3dc7",
-      "title": "德州砸 3.45 億美元加速核能發展，X-energy 等 14 項專案獲補助",
-      "url": "https://technews.tw/2026/12/12/texas-345m-nuclear-energy-x-energy-grants/",
-      "publishedAt": "2026-12-12T09:23:05Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "8d689553f6bc3dc7",
-      "related": []
-    },
-    {
-      "id": "4997ab4122026b49",
-      "title": "AI 挖掘舊文獻找回 33 種 MXene、再造 11 種新材料，數秒環保製程助攻儲能與磁性科技",
-      "url": "https://technews.tw/2026/12/12/ai-uncovers-forgotten-2d-materials/",
-      "publishedAt": "2026-12-12T08:30:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "4997ab4122026b49",
-      "related": []
-    },
-    {
-      "id": "04a472c5c8479bf4",
-      "title": "AI 接連突破數學難題，MIT 調查：近八成青年學者重新思考學術職涯",
-      "url": "https://technews.tw/2026/12/12/ai-impacts-mathematics/",
-      "publishedAt": "2026-12-12T07:30:11Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "04a472c5c8479bf4",
-      "related": []
-    },
-    {
-      "id": "2ad1a5adc6e5530d",
-      "title": "RE100 揭台灣綠電市場現況，供給與採購彈性成關鍵",
-      "url": "https://technews.tw/2026/12/12/re100-taiwan-green-energy-market-supply-procurement-flexibility/",
-      "publishedAt": "2026-12-12T07:17:18Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2ad1a5adc6e5530d",
-      "related": []
-    },
-    {
-      "id": "bef6b80a893bacba",
-      "title": "輝達加強自主審查！技嘉葉培城稱「審過才排產」，肯定黃仁勳貢獻",
-      "url": "https://finance.technews.tw/2026/12/12/gigabyte-ceo-agree-wz-nvidia-kyc/",
-      "publishedAt": "2026-12-12T07:00:16Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "bef6b80a893bacba",
-      "related": []
-    },
-    {
-      "id": "31d2b18e459a4e12",
-      "title": "AirPods 兩耳電量不一，多半是因充電接點髒污",
-      "url": "https://ccc.technews.tw/2026/12/12/why-your-airpods-sometimes-charge-unevenly/",
-      "publishedAt": "2026-12-12T06:30:27Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "31d2b18e459a4e12",
-      "related": []
-    },
     {
       "id": "b92e0f08715a6a74",
       "title": "單張手機照片就能預測死亡風險，丹麥最新醫療 AI 精準度勝傳統急診評估 34%",
@@ -167,6 +107,36 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "90c4d72e0ac9cc3e",
+      "related": []
+    },
+    {
+      "id": "54b11aba1d816d62",
+      "title": "台灣十年拚 2 GW 算力建設，沙崙智慧創新算力中心動土",
+      "url": "https://technews.tw/2026/12/12/taiwan-2gw-computing-power-shalun-smart-center-breaks-ground/",
+      "publishedAt": "2026-12-12T01:09:16Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "54b11aba1d816d62",
+      "related": []
+    },
+    {
+      "id": "c3773bea54abc1af",
+      "title": "AI 新藥早期實驗過關率高，但二期臨床成功率僅 19.5%",
+      "url": "https://technews.tw/2026/12/12/ais-drug-discovery-boom-faces-new-test-proving-its-medicines-work/",
+      "publishedAt": "2026-12-12T00:30:41Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "c3773bea54abc1af",
+      "related": []
+    },
+    {
+      "id": "a4017c8a80a9383d",
+      "title": "「驗證的背後是人命與家庭」從專員做到董座，王正健如何帶車輛中心跳脫政府生意、打進國際車廠供應鏈？",
+      "url": "https://technews.tw/2026/12/12/wang-cheng-chien-artc-automaker-supply-chain/",
+      "publishedAt": "2026-12-12T00:00:10Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "a4017c8a80a9383d",
       "related": []
     },
     {
