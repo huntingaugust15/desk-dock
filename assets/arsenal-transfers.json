@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T22:09:10Z",
+  "generatedAt": "2026-12-12T23:29:31Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-12T22:09:10Z"
+      "checkedAt": "2026-12-12T23:29:31Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-12T22:09:10Z"
+      "checkedAt": "2026-12-12T23:29:31Z"
     }
   ],
   "partial": false,
@@ -21,13 +21,6 @@
       "url": "https://arseblog.news/2026/12/report-milans-cisse-among-young-attackers-on-arsenals-radar/",
       "publishedAt": "2026-12-08T18:30:57Z",
       "source": "Arseblog"
-    },
-    {
-      "id": "ef2820beae6067ad",
-      "title": "'He fully deserves it' - Arteta delighted to confirm Rice deal",
-      "url": "https://www.skysports.com/watch/video/13621545/arsenal-latest-mikel-arteta-delighted-to-confirm-new-contract-for-declan-rice",
-      "publishedAt": "2026-12-08T13:54:00Z",
-      "source": "Sky Sports"
     },
     {
       "id": "d95ae025b2301df0",
