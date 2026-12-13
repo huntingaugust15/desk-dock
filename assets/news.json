@@ -1,24 +1,84 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T10:27:34Z",
-  "contentUpdatedAt": "2026-12-13T10:27:34Z",
+  "generatedAt": "2026-12-13T11:47:21Z",
+  "contentUpdatedAt": "2026-12-13T11:47:21Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-13T10:27:34Z",
+      "lastSuccess": "2026-12-13T11:47:21Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-13T10:27:34Z",
+      "lastSuccess": "2026-12-13T11:47:21Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "7281d5c2bb0d1e0e",
+      "title": "叫 AI「再檢查一次」沒用？專家揭自我審查盲點：模型只是在替舊答案找理由",
+      "url": "https://technews.tw/2026/12/13/generative-ai-self-correction-pitfalls/",
+      "publishedAt": "2026-12-13T03:30:36Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "7281d5c2bb0d1e0e",
+      "related": []
+    },
+    {
+      "id": "b0de9a8a65f9e1fb",
+      "title": "AI 只看腹部 3D 外型，就能預測心臟衰竭等疾病風險",
+      "url": "https://technews.tw/2026/12/13/new-ai-predicts-disease-risk-from-3d-scans-of-your-abdomen/",
+      "publishedAt": "2026-12-13T01:30:36Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b0de9a8a65f9e1fb",
+      "related": []
+    },
+    {
+      "id": "ddf94f1e8d9507d9",
+      "title": "調頻價格崩、資安門檻升，進軍日本儲能的台廠面臨雙重夾擊",
+      "url": "https://technews.tw/2026/12/13/japan-energy-storage-boom-comes-to-an-end-as-pressure-mounts-on-taiwanese-suppliers/",
+      "publishedAt": "2026-12-13T01:00:23Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "ddf94f1e8d9507d9",
+      "related": []
+    },
+    {
+      "id": "1dbd5a39f07f0e69",
+      "title": "比利時新創 Belfort Labs 推端對端加密 AI 聊天機器人 Bel-0，速度與隱私仍有明顯限制",
+      "url": "https://finance.technews.tw/2026/12/13/an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-of/",
+      "publishedAt": "2026-12-13T00:30:24Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "1dbd5a39f07f0e69",
+      "related": []
+    },
+    {
+      "id": "50372293c2a67d0b",
+      "title": "安碁資訊擴大資安檢測布局，推出AI紅隊安全評估與AI輔助進階紅隊演練服務",
+      "url": "https://www.ithome.com.tw/news/181251",
+      "publishedAt": "2026-12-12T22:12:05Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "50372293c2a67d0b",
+      "related": []
+    },
+    {
+      "id": "920d6353177416bc",
+      "title": "太陽黑子相撞累積磁能，模擬重現 X 級閃焰爆發過程",
+      "url": "https://technews.tw/2026/12/13/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-16/",
+      "publishedAt": "2026-12-12T16:00:08Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "920d6353177416bc",
+      "related": []
+    },
     {
       "id": "8d689553f6bc3dc7",
       "title": "德州砸 3.45 億美元加速核能發展，X-energy 等 14 項專案獲補助",
@@ -60,56 +120,6 @@
       "related": []
     },
     {
-      "id": "bef6b80a893bacba",
-      "title": "輝達加強自主審查！技嘉葉培城稱「審過才排產」，肯定黃仁勳貢獻",
-      "url": "https://finance.technews.tw/2026/12/12/gigabyte-ceo-agree-wz-nvidia-kyc/",
-      "publishedAt": "2026-12-12T07:00:16Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "bef6b80a893bacba",
-      "related": []
-    },
-    {
-      "id": "31d2b18e459a4e12",
-      "title": "AirPods 兩耳電量不一，多半是因充電接點髒污",
-      "url": "https://ccc.technews.tw/2026/12/12/why-your-airpods-sometimes-charge-unevenly/",
-      "publishedAt": "2026-12-12T06:30:27Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "31d2b18e459a4e12",
-      "related": []
-    },
-    {
-      "id": "b92e0f08715a6a74",
-      "title": "單張手機照片就能預測死亡風險，丹麥最新醫療 AI 精準度勝傳統急診評估 34%",
-      "url": "https://technews.tw/2026/12/12/medical-ai-predicts-mortality-risk/",
-      "publishedAt": "2026-12-12T06:00:11Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b92e0f08715a6a74",
-      "related": []
-    },
-    {
-      "id": "738c6deea8159f14",
-      "title": "中日團隊研發可食用機器人，送糧到災區後直接變成一餐",
-      "url": "https://technews.tw/2026/12/12/this-edible-robot-could-deliver-food-to-disaster-survivors-then-become-the-meal-itself/",
-      "publishedAt": "2026-12-12T05:30:56Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "738c6deea8159f14",
-      "related": []
-    },
-    {
-      "id": "a88c1521a9287d86",
-      "title": "從例行整理到資料產品，資料代理如何為企業 AI 打好地基",
-      "url": "https://technews.tw/2026/12/12/how-data-agents-can-help-enterprises-scale-ai/",
-      "publishedAt": "2026-12-12T03:30:55Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "a88c1521a9287d86",
-      "related": []
-    },
-    {
       "id": "645fedef007ed594",
       "title": "臺灣啟動碳排放交易試行平臺，2027年3月展開排放額度模擬拍賣",
       "url": "https://www.ithome.com.tw/news/181260",
@@ -117,56 +127,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "645fedef007ed594",
-      "related": []
-    },
-    {
-      "id": "39d787f106c9cdfb",
-      "title": "美國電力需求升溫，三菱電力擴建維修中心、人力將翻倍",
-      "url": "https://technews.tw/2026/12/12/us-power-demand-rises-mitsubishi-expands-maintenance-center-doubles-workforce/",
-      "publishedAt": "2026-12-12T03:04:22Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "39d787f106c9cdfb",
-      "related": []
-    },
-    {
-      "id": "89b53f0d6a428e90",
-      "title": "讓頂級創投 a16z 認錯追投 16.5 億元，Pangram 憑什麼稱霸 AI 偵測市場？",
-      "url": "https://technews.tw/2026/12/12/a16z-leads-50-million-investment-in-pangram/",
-      "publishedAt": "2026-12-12T03:00:14Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "89b53f0d6a428e90",
-      "related": []
-    },
-    {
-      "id": "23e6c40ab57ae030",
-      "title": "AI 追蹤腦癌細胞移動，揭開神經膠質母細胞瘤難以根治的原因",
-      "url": "https://technews.tw/2026/12/12/ai-reveals-why-deadly-brain-cancer-may-be-so-difficult-to-stop/",
-      "publishedAt": "2026-12-12T02:30:19Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "23e6c40ab57ae030",
-      "related": []
-    },
-    {
-      "id": "a73e692cc4091a00",
-      "title": "AI 時代的股神投資準則，巴菲特最後一筆大單為何是 Google",
-      "url": "https://finance.technews.tw/2026/12/12/buffett-ai-investment-rules-google-final-trade/",
-      "publishedAt": "2026-12-12T02:00:18Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "a73e692cc4091a00",
-      "related": []
-    },
-    {
-      "id": "90c4d72e0ac9cc3e",
-      "title": "OpenAI 中國子公司落腳上海，搶攻 AI 硬體商機",
-      "url": "https://technews.tw/2026/12/12/openai-first-chinese-subsidiary-shanghai-ai-hardware/",
-      "publishedAt": "2026-12-12T01:55:43Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "90c4d72e0ac9cc3e",
       "related": []
     },
     {
@@ -277,16 +237,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "53198054893a9f11",
-      "related": []
-    },
-    {
-      "id": "0e7ddaf6c1ec909a",
-      "title": "微軟緊急修補已遭利用的新IIS零時差漏洞",
-      "url": "https://www.ithome.com.tw/news/181218",
-      "publishedAt": "2026-12-11T01:12:41Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "0e7ddaf6c1ec909a",
       "related": []
     },
     {
