@@ -1,74 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T14:45:32Z",
-  "contentUpdatedAt": "2026-12-13T14:45:32Z",
+  "generatedAt": "2026-12-13T16:03:55Z",
+  "contentUpdatedAt": "2026-12-13T16:03:55Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-13T14:45:32Z",
+      "lastSuccess": "2026-12-13T16:03:55Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-13T14:45:32Z",
+      "lastSuccess": "2026-12-13T16:03:55Z",
       "ok": true
     }
   ],
   "articles": [
-    {
-      "id": "490fcb4d26803883",
-      "title": "OpenAI 發布 GPT-6.3 Astra，緊追 Anthropic 搶攻自主 AI 市場",
-      "url": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/",
-      "publishedAt": "2026-12-13T09:13:41Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "490fcb4d26803883",
-      "related": []
-    },
-    {
-      "id": "59080269c749c75d",
-      "title": "AI 被指污染人類心智心理，公共妨害訴訟恐成法律攻防焦點",
-      "url": "https://infosecu.technews.tw/2026/12/13/insistence-that-ai-is-spewing-psychological-pollution-into-human-minds/",
-      "publishedAt": "2026-12-13T07:30:48Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "59080269c749c75d",
-      "related": []
-    },
-    {
-      "id": "39536a8c1a3d02f8",
-      "title": "三星電子將召開全球戰略會議，布局 2027 年新成長動能",
-      "url": "https://technews.tw/2026/12/13/samsung-electronics-2/",
-      "publishedAt": "2026-12-13T07:30:32Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "39536a8c1a3d02f8",
-      "related": []
-    },
-    {
-      "id": "d3add090bdbe1edb",
-      "title": "鴻海揭醫療模型布局，「把名醫的腦袋變成 AI！」拚三年內完成系列取證",
-      "url": "https://technews.tw/2026/12/13/foxconn-unveils-medical-ai-model-strategy/",
-      "publishedAt": "2026-12-13T07:00:43Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d3add090bdbe1edb",
-      "related": []
-    },
-    {
-      "id": "e940e2d4a632f29a",
-      "title": "免戴手套也能感受虛擬觸感！萊斯大學攜手 Meta 研發腕戴裝置，以微小振動模擬觸覺",
-      "url": "https://technews.tw/2026/12/13/rice-meta-wrist-device-virtual-touch-vibrations/",
-      "publishedAt": "2026-12-13T05:30:55Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "e940e2d4a632f29a",
-      "related": []
-    },
     {
       "id": "7281d5c2bb0d1e0e",
       "title": "叫 AI「再檢查一次」沒用？專家揭自我審查盲點：模型只是在替舊答案找理由",
@@ -90,6 +40,26 @@
       "related": []
     },
     {
+      "id": "ddf94f1e8d9507d9",
+      "title": "調頻價格崩、資安門檻升，進軍日本儲能的台廠面臨雙重夾擊",
+      "url": "https://technews.tw/2026/12/13/japan-energy-storage-boom-comes-to-an-end-as-pressure-mounts-on-taiwanese-suppliers/",
+      "publishedAt": "2026-12-13T01:00:23Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "ddf94f1e8d9507d9",
+      "related": []
+    },
+    {
+      "id": "1dbd5a39f07f0e69",
+      "title": "比利時新創 Belfort Labs 推端對端加密 AI 聊天機器人 Bel-0，速度與隱私仍有明顯限制",
+      "url": "https://finance.technews.tw/2026/12/13/an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-of/",
+      "publishedAt": "2026-12-13T00:30:24Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "1dbd5a39f07f0e69",
+      "related": []
+    },
+    {
       "id": "50372293c2a67d0b",
       "title": "安碁資訊擴大資安檢測布局，推出AI紅隊安全評估與AI輔助進階紅隊演練服務",
       "url": "https://www.ithome.com.tw/news/181251",
@@ -97,6 +67,56 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "50372293c2a67d0b",
+      "related": []
+    },
+    {
+      "id": "920d6353177416bc",
+      "title": "太陽黑子相撞累積磁能，模擬重現 X 級閃焰爆發過程",
+      "url": "https://technews.tw/2026/12/13/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-16/",
+      "publishedAt": "2026-12-12T16:00:08Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "920d6353177416bc",
+      "related": []
+    },
+    {
+      "id": "8d689553f6bc3dc7",
+      "title": "德州砸 3.45 億美元加速核能發展，X-energy 等 14 項專案獲補助",
+      "url": "https://technews.tw/2026/12/12/texas-345m-nuclear-energy-x-energy-grants/",
+      "publishedAt": "2026-12-12T09:23:05Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "8d689553f6bc3dc7",
+      "related": []
+    },
+    {
+      "id": "4997ab4122026b49",
+      "title": "AI 挖掘舊文獻找回 33 種 MXene、再造 11 種新材料，數秒環保製程助攻儲能與磁性科技",
+      "url": "https://technews.tw/2026/12/12/ai-uncovers-forgotten-2d-materials/",
+      "publishedAt": "2026-12-12T08:30:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "4997ab4122026b49",
+      "related": []
+    },
+    {
+      "id": "04a472c5c8479bf4",
+      "title": "AI 接連突破數學難題，MIT 調查：近八成青年學者重新思考學術職涯",
+      "url": "https://technews.tw/2026/12/12/ai-impacts-mathematics/",
+      "publishedAt": "2026-12-12T07:30:11Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "04a472c5c8479bf4",
+      "related": []
+    },
+    {
+      "id": "2ad1a5adc6e5530d",
+      "title": "RE100 揭台灣綠電市場現況，供給與採購彈性成關鍵",
+      "url": "https://technews.tw/2026/12/12/re100-taiwan-green-energy-market-supply-procurement-flexibility/",
+      "publishedAt": "2026-12-12T07:17:18Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "2ad1a5adc6e5530d",
       "related": []
     },
     {
