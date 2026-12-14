@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T07:34:32Z",
-  "contentUpdatedAt": "2026-12-14T07:34:32Z",
+  "generatedAt": "2026-12-14T09:59:32Z",
+  "contentUpdatedAt": "2026-12-14T09:59:32Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-14T07:34:32Z",
+      "lastSuccess": "2026-12-14T09:59:32Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-14T07:34:32Z",
+      "lastSuccess": "2026-12-14T09:59:32Z",
       "ok": true
     }
   ],
@@ -31,7 +31,7 @@
     },
     {
       "id": "68b411929f2248e1",
-      "title": "資安院揭AI漏洞挖掘成果，64次實測發現逾2千個嚴重及高風險漏洞",
+      "title": "臺灣政府取得4大先進AI模型，資安院已找出2,174個嚴重及高風險漏洞，明年1月起全面推動政府及關鍵CI原始碼漏洞挖掘",
       "url": "https://www.ithome.com.tw/news/181277",
       "publishedAt": "2026-12-14T04:12:05Z",
       "sourceId": "ithome",
