@@ -1,24 +1,94 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T01:34:49Z",
-  "contentUpdatedAt": "2026-12-14T01:34:49Z",
+  "generatedAt": "2026-12-14T03:17:01Z",
+  "contentUpdatedAt": "2026-12-14T03:17:01Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-14T01:34:49Z",
+      "lastSuccess": "2026-12-14T03:17:01Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-14T01:34:49Z",
+      "lastSuccess": "2026-12-14T03:17:01Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "4829549657f53a79",
+      "title": "Claude Duet開放逾150國付費用戶，包含臺灣",
+      "url": "https://www.ithome.com.tw/news/181270",
+      "publishedAt": "2026-12-14T02:12:42Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "4829549657f53a79",
+      "related": []
+    },
+    {
+      "id": "f956bbd0bc8fd2ad",
+      "title": "研究人員揭露6國出入境與簽證系統漏洞，數百萬筆資料曝險，包括奧特曼、比爾蓋茲、歐洲王室成員、政治領導人",
+      "url": "https://www.ithome.com.tw/news/181269",
+      "publishedAt": "2026-12-14T02:12:35Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "f956bbd0bc8fd2ad",
+      "related": []
+    },
+    {
+      "id": "d2d0f41f9cdc5256",
+      "title": "葡萄牙全國人口資訊疑被放上網兜售",
+      "url": "https://www.ithome.com.tw/news/181272",
+      "publishedAt": "2026-12-14T02:12:25Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "d2d0f41f9cdc5256",
+      "related": []
+    },
+    {
+      "id": "c068632a7c44902d",
+      "title": "Google更新SynthID Detector支援C2PA內容憑證，圖片驗證Verify AI API全面上線",
+      "url": "https://www.ithome.com.tw/news/181271",
+      "publishedAt": "2026-12-14T02:12:10Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "c068632a7c44902d",
+      "related": []
+    },
+    {
+      "id": "c06a27ded3dc5e24",
+      "title": "新加坡樟宜機場雲端運算環境遭駭，護照資訊外洩波及約170萬旅客",
+      "url": "https://www.ithome.com.tw/news/181268",
+      "publishedAt": "2026-12-14T02:12:01Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "c06a27ded3dc5e24",
+      "related": []
+    },
+    {
+      "id": "6b35d08adf2c3261",
+      "title": "美國擴大先進半導體及量子運算出口管制，納入晶片背面供電技術",
+      "url": "https://www.ithome.com.tw/news/181267",
+      "publishedAt": "2026-12-14T01:12:19Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "6b35d08adf2c3261",
+      "related": []
+    },
+    {
+      "id": "264fde882cf4974a",
+      "title": "Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家",
+      "url": "https://www.ithome.com.tw/news/181266",
+      "publishedAt": "2026-12-14T01:12:14Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "264fde882cf4974a",
+      "related": []
+    },
     {
       "id": "c17c1105141246f7",
       "title": "IBM併購AuthMind，強化HashiCorp Vault對AI代理的身分安全防護",
@@ -31,7 +101,7 @@
     },
     {
       "id": "3c4c532800a48a79",
-      "title": "Forescout預測2027年AI自主防禦恐造成重大營運中斷，網路戰將轉向干擾民眾日常生活",
+      "title": "AI自主防禦恐造成重大營運中斷，Forescout預測2027年網路戰將轉向干擾民眾日常生活",
       "url": "https://www.ithome.com.tw/news/181204",
       "publishedAt": "2026-12-14T00:12:00Z",
       "sourceId": "ithome",
@@ -140,16 +210,6 @@
       "related": []
     },
     {
-      "id": "36497a8376b4e473",
-      "title": "挑戰Meta，Google與三星合作的新智慧眼鏡正式開賣",
-      "url": "https://www.ithome.com.tw/news/181230",
-      "publishedAt": "2026-12-11T04:12:55Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "36497a8376b4e473",
-      "related": []
-    },
-    {
       "id": "ca5260dfa23cd0d4",
       "title": "中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大，近300個組織受害，其中包括臺灣半導體與航運公司",
       "url": "https://www.ithome.com.tw/news/181231",
@@ -157,66 +217,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "ca5260dfa23cd0d4",
-      "related": []
-    },
-    {
-      "id": "823c9f0dd75585f8",
-      "title": "讓AI算力跟著電力走，日本NTT DOCOMO BUSINESS攜手Emerald AI探索算力與供電的平衡",
-      "url": "https://www.ithome.com.tw/news/181228",
-      "publishedAt": "2026-12-11T03:12:54Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "823c9f0dd75585f8",
-      "related": []
-    },
-    {
-      "id": "02278a695a6eeba0",
-      "title": "Fortinet網路管理平臺重大漏洞被用於實際攻擊",
-      "url": "https://www.ithome.com.tw/news/181225",
-      "publishedAt": "2026-12-11T03:12:17Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "02278a695a6eeba0",
-      "related": []
-    },
-    {
-      "id": "61ec561622dc19c0",
-      "title": "F5修補已遭利用的BIG-IP APM重大漏洞",
-      "url": "https://www.ithome.com.tw/news/181227",
-      "publishedAt": "2026-12-11T03:12:09Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "61ec561622dc19c0",
-      "related": []
-    },
-    {
-      "id": "37b0d19eef32a8ef",
-      "title": "從員工電腦到晶圓廠機臺，台積電用「資安十管」守住四條攻擊路徑",
-      "url": "https://www.ithome.com.tw/news/181224",
-      "publishedAt": "2026-12-11T03:12:04Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "37b0d19eef32a8ef",
-      "related": []
-    },
-    {
-      "id": "9402a5fd98db4c2c",
-      "title": "Palo Alto Networks修補已遭利用的防火牆SAML零時差漏洞",
-      "url": "https://www.ithome.com.tw/news/181223",
-      "publishedAt": "2026-12-11T02:12:30Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "9402a5fd98db4c2c",
-      "related": []
-    },
-    {
-      "id": "eef0ff24d2e38149",
-      "title": "推動AI算力循環經濟發展，九州電力、東芝及Sony擬利用二手GPU建置AI資料中心",
-      "url": "https://www.ithome.com.tw/news/181221",
-      "publishedAt": "2026-12-11T02:12:30Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "eef0ff24d2e38149",
       "related": []
     },
     {
