@@ -1,24 +1,74 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T03:17:01Z",
-  "contentUpdatedAt": "2026-12-14T03:17:01Z",
+  "generatedAt": "2026-12-14T05:24:35Z",
+  "contentUpdatedAt": "2026-12-14T05:24:35Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-14T03:17:01Z",
+      "lastSuccess": "2026-12-14T05:24:35Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-14T03:17:01Z",
+      "lastSuccess": "2026-12-14T05:24:35Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "84e357c19467fabd",
+      "title": "美國網路司令部傳出兩個內部網路遭駭客入侵，五角大廈軟體供應鏈亦遭鎖定",
+      "url": "https://www.ithome.com.tw/news/181278",
+      "publishedAt": "2026-12-14T04:12:41Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "84e357c19467fabd",
+      "related": []
+    },
+    {
+      "id": "68b411929f2248e1",
+      "title": "資安院揭AI漏洞挖掘成果，64次實測發現逾2千個嚴重及高風險漏洞",
+      "url": "https://www.ithome.com.tw/news/181277",
+      "publishedAt": "2026-12-14T04:12:05Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "68b411929f2248e1",
+      "related": []
+    },
+    {
+      "id": "4b74b9b229304755",
+      "title": "中國駭客於北美和歐洲從事網路間諜活動，在Citrix NetScaler植入惡意開機啟動工具建立長期存取管道",
+      "url": "https://www.ithome.com.tw/news/181276",
+      "publishedAt": "2026-12-14T03:12:49Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "4b74b9b229304755",
+      "related": []
+    },
+    {
+      "id": "903f49e9aafe75e5",
+      "title": "微軟Azure儲存服務故障波及十多項雲端服務，全球多地受影響",
+      "url": "https://www.ithome.com.tw/news/181275",
+      "publishedAt": "2026-12-14T03:12:40Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "903f49e9aafe75e5",
+      "related": []
+    },
+    {
+      "id": "1075620b42a21fa6",
+      "title": "前端建置工具Vite重大漏洞遭積極利用",
+      "url": "https://www.ithome.com.tw/news/181273",
+      "publishedAt": "2026-12-14T03:12:37Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "1075620b42a21fa6",
+      "related": []
+    },
     {
       "id": "4829549657f53a79",
       "title": "Claude Duet開放逾150國付費用戶，包含臺灣",
@@ -120,6 +170,16 @@
       "related": []
     },
     {
+      "id": "2fefd8178cd1cfde",
+      "title": "AI 單價腰斬、用量卻暴增 4.5 倍！企業深陷算力「成本反彈」，分層路由成省錢關鍵",
+      "url": "https://finance.technews.tw/2026/12/13/ai-cost-myth/",
+      "publishedAt": "2026-12-13T14:45:52Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "2fefd8178cd1cfde",
+      "related": []
+    },
+    {
       "id": "490fcb4d26803883",
       "title": "OpenAI 發布 GPT-6.3 Astra，緊追 Anthropic 搶攻自主 AI 市場",
       "url": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/",
@@ -177,66 +237,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "7281d5c2bb0d1e0e",
-      "related": []
-    },
-    {
-      "id": "b0de9a8a65f9e1fb",
-      "title": "AI 只看腹部 3D 外型，就能預測心臟衰竭等疾病風險",
-      "url": "https://technews.tw/2026/12/13/new-ai-predicts-disease-risk-from-3d-scans-of-your-abdomen/",
-      "publishedAt": "2026-12-13T01:30:36Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b0de9a8a65f9e1fb",
-      "related": []
-    },
-    {
-      "id": "50372293c2a67d0b",
-      "title": "安碁資訊擴大資安檢測布局，推出AI紅隊安全評估與AI輔助進階紅隊演練服務",
-      "url": "https://www.ithome.com.tw/news/181251",
-      "publishedAt": "2026-12-12T22:12:05Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "50372293c2a67d0b",
-      "related": []
-    },
-    {
-      "id": "645fedef007ed594",
-      "title": "臺灣啟動碳排放交易試行平臺，2027年3月展開排放額度模擬拍賣",
-      "url": "https://www.ithome.com.tw/news/181260",
-      "publishedAt": "2026-12-12T03:12:34Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "645fedef007ed594",
-      "related": []
-    },
-    {
-      "id": "ca5260dfa23cd0d4",
-      "title": "中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大，近300個組織受害，其中包括臺灣半導體與航運公司",
-      "url": "https://www.ithome.com.tw/news/181231",
-      "publishedAt": "2026-12-11T04:12:08Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "ca5260dfa23cd0d4",
-      "related": []
-    },
-    {
-      "id": "124470b5603d141c",
-      "title": "微軟MAI Code 2.1模型終端機評測成績翻倍，程式代理綜合指標追平GPT-6.2 Astra",
-      "url": "https://www.ithome.com.tw/news/181250",
-      "publishedAt": "2026-12-10T23:12:09Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "124470b5603d141c",
-      "related": []
-    },
-    {
-      "id": "ae4f51836378766e",
-      "title": "國科會臺南新資料中心鎖定PUE 1.25以下，預計2029年啟用",
-      "url": "https://www.ithome.com.tw/news/181248",
-      "publishedAt": "2026-12-10T22:12:37Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "ae4f51836378766e",
       "related": []
     }
   ]
