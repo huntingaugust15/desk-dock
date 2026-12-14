@@ -1,24 +1,104 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T11:55:01Z",
-  "contentUpdatedAt": "2026-12-14T09:59:32Z",
+  "generatedAt": "2026-12-14T13:53:33Z",
+  "contentUpdatedAt": "2026-12-14T13:53:33Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-14T11:55:01Z",
+      "lastSuccess": "2026-12-14T13:53:33Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-14T11:55:01Z",
+      "lastSuccess": "2026-12-14T13:53:33Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "2be8214a4b7ae08e",
+      "title": "柏南：英能源系統 6 月遭網攻，「幾乎確定」是俄所為",
+      "url": "https://infosecu.technews.tw/2026/12/14/burnham-uk-energy-system-cyberattack-almost-certainly-russian/",
+      "publishedAt": "2026-12-14T10:00:24Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "2be8214a4b7ae08e",
+      "related": []
+    },
+    {
+      "id": "34d32662a82071d1",
+      "title": "短影音恐影響孩子專注力，專家籲每日閱讀 1 小時",
+      "url": "https://technews.tw/2026/12/14/short-videos-affect-children-attention-experts-urge-daily-reading/",
+      "publishedAt": "2026-12-14T09:50:29Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "34d32662a82071d1",
+      "related": []
+    },
+    {
+      "id": "90ceb5ef81774292",
+      "title": "主動式 ETF 幾乎全軍覆沒！0056 定期定額飆破 27.6 億創天量",
+      "url": "https://finance.technews.tw/2026/12/14/00981a/",
+      "publishedAt": "2026-12-14T09:16:17Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "90ceb5ef81774292",
+      "related": []
+    },
+    {
+      "id": "7faae37d7e721f0a",
+      "title": "AI 模型難以預測，Anthropic 執行長坦言連專家也未必懂",
+      "url": "https://technews.tw/2026/12/14/ai-models-unpredictable-anthropic-ceo-experts/",
+      "publishedAt": "2026-12-14T09:10:45Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "7faae37d7e721f0a",
+      "related": []
+    },
+    {
+      "id": "4c92794734a94fe4",
+      "title": "AI 末日預言引焦慮，韋氏辭典 2026 年度代表字：能動性",
+      "url": "https://ccc.technews.tw/2026/12/14/ai-doomsday-anxiety-merriam-webster-2026-word-agency/",
+      "publishedAt": "2026-12-14T09:00:41Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "4c92794734a94fe4",
+      "related": []
+    },
+    {
+      "id": "f41be4b7d322a1fb",
+      "title": "「嵐」成日本年度漢字，反映男團告別、颱風侵襲",
+      "url": "https://ccc.technews.tw/2026/12/14/arashi-japan-kanji-year-boy-band-farewells-typhoon/",
+      "publishedAt": "2026-12-14T08:50:39Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f41be4b7d322a1fb",
+      "related": []
+    },
+    {
+      "id": "a8542b982c8b1c04",
+      "title": "昇騰晶片出貨量已逾百萬顆！華為徐直軍：今年營收有望首破 1 兆人民幣",
+      "url": "https://technews.tw/2026/12/14/huawei-ascend-ai-chip-shipments/",
+      "publishedAt": "2026-12-14T08:39:43Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "a8542b982c8b1c04",
+      "related": []
+    },
+    {
+      "id": "001be127c5cec086",
+      "title": "美擬推「一毫秒點名」防堵輝達晶片外流，公開數據揭中國 AI 大廠疑早在用 Blackwell",
+      "url": "https://technews.tw/2026/12/14/us-investigates-nvidia-chips-flow-china/",
+      "publishedAt": "2026-12-14T08:30:41Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "001be127c5cec086",
+      "related": []
+    },
     {
       "id": "84e357c19467fabd",
       "title": "美國網路司令部傳出兩個內部網路遭駭客入侵，五角大廈軟體供應鏈亦遭鎖定",
@@ -167,96 +247,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "c21be3d183eb814a",
-      "related": []
-    },
-    {
-      "id": "7281d5c2bb0d1e0e",
-      "title": "叫 AI「再檢查一次」沒用？專家揭自我審查盲點：模型只是在替舊答案找理由",
-      "url": "https://technews.tw/2026/12/13/generative-ai-self-correction-pitfalls/",
-      "publishedAt": "2026-12-13T03:30:36Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "7281d5c2bb0d1e0e",
-      "related": []
-    },
-    {
-      "id": "b0de9a8a65f9e1fb",
-      "title": "AI 只看腹部 3D 外型，就能預測心臟衰竭等疾病風險",
-      "url": "https://technews.tw/2026/12/13/new-ai-predicts-disease-risk-from-3d-scans-of-your-abdomen/",
-      "publishedAt": "2026-12-13T01:30:36Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b0de9a8a65f9e1fb",
-      "related": []
-    },
-    {
-      "id": "ddf94f1e8d9507d9",
-      "title": "調頻價格崩、資安門檻升，進軍日本儲能的台廠面臨雙重夾擊",
-      "url": "https://technews.tw/2026/12/13/japan-energy-storage-boom-comes-to-an-end-as-pressure-mounts-on-taiwanese-suppliers/",
-      "publishedAt": "2026-12-13T01:00:23Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ddf94f1e8d9507d9",
-      "related": []
-    },
-    {
-      "id": "1dbd5a39f07f0e69",
-      "title": "比利時新創 Belfort Labs 推端對端加密 AI 聊天機器人 Bel-0，速度與隱私仍有明顯限制",
-      "url": "https://finance.technews.tw/2026/12/13/an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-of/",
-      "publishedAt": "2026-12-13T00:30:24Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "1dbd5a39f07f0e69",
-      "related": []
-    },
-    {
-      "id": "920d6353177416bc",
-      "title": "太陽黑子相撞累積磁能，模擬重現 X 級閃焰爆發過程",
-      "url": "https://technews.tw/2026/12/13/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-16/",
-      "publishedAt": "2026-12-12T16:00:08Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "920d6353177416bc",
-      "related": []
-    },
-    {
-      "id": "8d689553f6bc3dc7",
-      "title": "德州砸 3.45 億美元加速核能發展，X-energy 等 14 項專案獲補助",
-      "url": "https://technews.tw/2026/12/12/texas-345m-nuclear-energy-x-energy-grants/",
-      "publishedAt": "2026-12-12T09:23:05Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "8d689553f6bc3dc7",
-      "related": []
-    },
-    {
-      "id": "4997ab4122026b49",
-      "title": "AI 挖掘舊文獻找回 33 種 MXene、再造 11 種新材料，數秒環保製程助攻儲能與磁性科技",
-      "url": "https://technews.tw/2026/12/12/ai-uncovers-forgotten-2d-materials/",
-      "publishedAt": "2026-12-12T08:30:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "4997ab4122026b49",
-      "related": []
-    },
-    {
-      "id": "04a472c5c8479bf4",
-      "title": "AI 接連突破數學難題，MIT 調查：近八成青年學者重新思考學術職涯",
-      "url": "https://technews.tw/2026/12/12/ai-impacts-mathematics/",
-      "publishedAt": "2026-12-12T07:30:11Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "04a472c5c8479bf4",
-      "related": []
-    },
-    {
-      "id": "2ad1a5adc6e5530d",
-      "title": "RE100 揭台灣綠電市場現況，供給與採購彈性成關鍵",
-      "url": "https://technews.tw/2026/12/12/re100-taiwan-green-energy-market-supply-procurement-flexibility/",
-      "publishedAt": "2026-12-12T07:17:18Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2ad1a5adc6e5530d",
       "related": []
     }
   ]
