@@ -1,24 +1,174 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T15:54:46Z",
-  "contentUpdatedAt": "2026-12-14T13:53:33Z",
+  "generatedAt": "2026-12-15T12:34:30Z",
+  "contentUpdatedAt": "2026-12-15T12:34:30Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-14T15:54:46Z",
+      "lastSuccess": "2026-12-15T12:34:30Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-14T15:54:46Z",
+      "lastSuccess": "2026-12-15T12:34:30Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "866a679e3b6116d9",
+      "title": "Anthropic開放用戶以Claude自製手機主畫面小工具",
+      "url": "https://www.ithome.com.tw/news/181321",
+      "publishedAt": "2026-12-15T04:12:48Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "866a679e3b6116d9",
+      "related": []
+    },
+    {
+      "id": "9ba28c9e049faef2",
+      "title": "使用中文的駭客組織以AI代理人竊密、掠財，臺灣遭鎖定組織全球最多",
+      "url": "https://www.ithome.com.tw/news/181319",
+      "publishedAt": "2026-12-15T04:12:38Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "9ba28c9e049faef2",
+      "related": []
+    },
+    {
+      "id": "407e3c1cc5c471e6",
+      "title": "AWS CodeBuild新增Lambda MicroVM，支援Docker建置與8小時任務",
+      "url": "https://www.ithome.com.tw/news/181310",
+      "publishedAt": "2026-12-15T04:12:21Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "407e3c1cc5c471e6",
+      "related": []
+    },
+    {
+      "id": "2f05eca441ebfa3f",
+      "title": "蠕蟲Shai-Hulud出現變種，鎖定AI程式碼助理而來",
+      "url": "https://www.ithome.com.tw/news/181316",
+      "publishedAt": "2026-12-15T04:12:16Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "2f05eca441ebfa3f",
+      "related": []
+    },
+    {
+      "id": "8b924eb37041fb5e",
+      "title": "Azure儲存服務恢復運作，故障原因是代理程式異常造成11小時中斷",
+      "url": "https://www.ithome.com.tw/news/181315",
+      "publishedAt": "2026-12-15T04:12:06Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "8b924eb37041fb5e",
+      "related": []
+    },
+    {
+      "id": "4d964da17b0b24f5",
+      "title": "第三方支付平臺Apexx遭駭，波及Ryanair、Jet2及維珍大西洋航空客戶資料",
+      "url": "https://www.ithome.com.tw/news/181318",
+      "publishedAt": "2026-12-15T04:12:01Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "4d964da17b0b24f5",
+      "related": []
+    },
+    {
+      "id": "973ace05eeabfb9e",
+      "title": "DeepSeek更新V4.1 Flash模型，強化自主電腦操作及AI自我改進能力",
+      "url": "https://www.ithome.com.tw/news/181305",
+      "publishedAt": "2026-12-15T03:12:57Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "973ace05eeabfb9e",
+      "related": []
+    },
+    {
+      "id": "8fe4fada82b5cd48",
+      "title": "Samba修補SMB重大權限漏洞，若未更新可能導致攻擊者冒用其他使用者身分存取檔案",
+      "url": "https://www.ithome.com.tw/news/181308",
+      "publishedAt": "2026-12-15T03:12:37Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "8fe4fada82b5cd48",
+      "related": []
+    },
+    {
+      "id": "6fa50c08d0a5fdc6",
+      "title": "駭客利用AI代理人框架發動供應鏈攻擊，數百家企業受害",
+      "url": "https://www.ithome.com.tw/news/181346",
+      "publishedAt": "2026-12-14T23:12:50Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "6fa50c08d0a5fdc6",
+      "related": []
+    },
+    {
+      "id": "78a09184a378beba",
+      "title": "國科會揭臺灣智慧國家行動方案，拚十年建置至少2GW主權AI算力基礎設施、帶動千億美元投資",
+      "url": "https://www.ithome.com.tw/news/181351",
+      "publishedAt": "2026-12-14T23:12:47Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "78a09184a378beba",
+      "related": []
+    },
+    {
+      "id": "03afca5512616154",
+      "title": "日本電商資安服務商Akuru資料分析系統遭駭，波及帳號冒用及惡意搶購防範服務，客戶個資恐外洩",
+      "url": "https://www.ithome.com.tw/news/181345",
+      "publishedAt": "2026-12-14T23:12:09Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "03afca5512616154",
+      "related": []
+    },
+    {
+      "id": "96a7a676d7e111c8",
+      "title": "日本SaaS管理服務applog遭駭波及261家企業，API金鑰及服務串接帳密遭竊，8家企業通報疑似連鎖入侵",
+      "url": "https://www.ithome.com.tw/news/181350",
+      "publishedAt": "2026-12-14T23:12:02Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "96a7a676d7e111c8",
+      "related": []
+    },
+    {
+      "id": "73350c65a6c8a9a7",
+      "title": "寶齡富錦資訊系統遭攻擊，部分檔案無法使用",
+      "url": "https://www.ithome.com.tw/news/181349",
+      "publishedAt": "2026-12-14T22:12:58Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "73350c65a6c8a9a7",
+      "related": []
+    },
+    {
+      "id": "37c0eb97d307c144",
+      "title": "勞動部發布職場AI應用指引，錄取、考核及解僱等重要人事決策仍宜由人員判斷",
+      "url": "https://www.ithome.com.tw/news/181348",
+      "publishedAt": "2026-12-14T22:12:56Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "37c0eb97d307c144",
+      "related": []
+    },
+    {
+      "id": "f029496f28dac5e5",
+      "title": "惠民實業資訊系統遭駭，部分主機與電腦受到病毒攻擊",
+      "url": "https://www.ithome.com.tw/news/181347",
+      "publishedAt": "2026-12-14T22:12:10Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "f029496f28dac5e5",
+      "related": []
+    },
     {
       "id": "2be8214a4b7ae08e",
       "title": "柏南：英能源系統 6 月遭網攻，「幾乎確定」是俄所為",
@@ -97,156 +247,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "001be127c5cec086",
-      "related": []
-    },
-    {
-      "id": "84e357c19467fabd",
-      "title": "美國網路司令部傳出兩個內部網路遭駭客入侵，五角大廈軟體供應鏈亦遭鎖定",
-      "url": "https://www.ithome.com.tw/news/181278",
-      "publishedAt": "2026-12-14T04:12:41Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "84e357c19467fabd",
-      "related": []
-    },
-    {
-      "id": "68b411929f2248e1",
-      "title": "臺灣政府取得4大先進AI模型，資安院已找出2,174個嚴重及高風險漏洞，明年1月起全面推動政府及關鍵CI原始碼漏洞挖掘",
-      "url": "https://www.ithome.com.tw/news/181277",
-      "publishedAt": "2026-12-14T04:12:05Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "68b411929f2248e1",
-      "related": []
-    },
-    {
-      "id": "4b74b9b229304755",
-      "title": "中國駭客於北美和歐洲從事網路間諜活動，在Citrix NetScaler植入惡意開機啟動工具建立長期存取管道",
-      "url": "https://www.ithome.com.tw/news/181276",
-      "publishedAt": "2026-12-14T03:12:49Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "4b74b9b229304755",
-      "related": []
-    },
-    {
-      "id": "903f49e9aafe75e5",
-      "title": "微軟Azure儲存服務故障波及十多項雲端服務，全球多地受影響",
-      "url": "https://www.ithome.com.tw/news/181275",
-      "publishedAt": "2026-12-14T03:12:40Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "903f49e9aafe75e5",
-      "related": []
-    },
-    {
-      "id": "1075620b42a21fa6",
-      "title": "前端建置工具Vite重大漏洞遭積極利用",
-      "url": "https://www.ithome.com.tw/news/181273",
-      "publishedAt": "2026-12-14T03:12:37Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "1075620b42a21fa6",
-      "related": []
-    },
-    {
-      "id": "4829549657f53a79",
-      "title": "Claude Duet開放逾150國付費用戶，包含臺灣",
-      "url": "https://www.ithome.com.tw/news/181270",
-      "publishedAt": "2026-12-14T02:12:42Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "4829549657f53a79",
-      "related": []
-    },
-    {
-      "id": "f956bbd0bc8fd2ad",
-      "title": "研究人員揭露6國出入境與簽證系統漏洞，數百萬筆資料曝險，包括奧特曼、比爾蓋茲、歐洲王室成員、政治領導人",
-      "url": "https://www.ithome.com.tw/news/181269",
-      "publishedAt": "2026-12-14T02:12:35Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "f956bbd0bc8fd2ad",
-      "related": []
-    },
-    {
-      "id": "d2d0f41f9cdc5256",
-      "title": "葡萄牙全國人口資訊疑被放上網兜售",
-      "url": "https://www.ithome.com.tw/news/181272",
-      "publishedAt": "2026-12-14T02:12:25Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "d2d0f41f9cdc5256",
-      "related": []
-    },
-    {
-      "id": "c068632a7c44902d",
-      "title": "Google更新SynthID Detector支援C2PA內容憑證，圖片驗證Verify AI API全面上線",
-      "url": "https://www.ithome.com.tw/news/181271",
-      "publishedAt": "2026-12-14T02:12:10Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "c068632a7c44902d",
-      "related": []
-    },
-    {
-      "id": "c06a27ded3dc5e24",
-      "title": "新加坡樟宜機場雲端運算環境遭駭，護照資訊外洩波及約170萬旅客",
-      "url": "https://www.ithome.com.tw/news/181268",
-      "publishedAt": "2026-12-14T02:12:01Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "c06a27ded3dc5e24",
-      "related": []
-    },
-    {
-      "id": "6b35d08adf2c3261",
-      "title": "美國擴大先進半導體及量子運算出口管制，納入晶片背面供電技術",
-      "url": "https://www.ithome.com.tw/news/181267",
-      "publishedAt": "2026-12-14T01:12:19Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "6b35d08adf2c3261",
-      "related": []
-    },
-    {
-      "id": "264fde882cf4974a",
-      "title": "Anthropic研究：若不放慢AI研發速度，2028年底AI可能遠超頂尖人類專家",
-      "url": "https://www.ithome.com.tw/news/181266",
-      "publishedAt": "2026-12-14T01:12:14Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "264fde882cf4974a",
-      "related": []
-    },
-    {
-      "id": "c17c1105141246f7",
-      "title": "IBM併購AuthMind，強化HashiCorp Vault對AI代理的身分安全防護",
-      "url": "https://www.ithome.com.tw/news/181239",
-      "publishedAt": "2026-12-14T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "c17c1105141246f7",
-      "related": []
-    },
-    {
-      "id": "3c4c532800a48a79",
-      "title": "AI自主防禦恐造成重大營運中斷，Forescout預測2027年網路戰將轉向干擾民眾日常生活",
-      "url": "https://www.ithome.com.tw/news/181204",
-      "publishedAt": "2026-12-14T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "3c4c532800a48a79",
-      "related": []
-    },
-    {
-      "id": "c21be3d183eb814a",
-      "title": "TLS金鑰建立已可導入PQC，傳統數位憑證仍面臨潛在量子威脅，企業須規畫PKI轉型",
-      "url": "https://www.ithome.com.tw/news/181140",
-      "publishedAt": "2026-12-14T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "c21be3d183eb814a",
       "related": []
     }
   ]
