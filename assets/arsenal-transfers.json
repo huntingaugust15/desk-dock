@@ -1,20 +1,27 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T17:02:48Z",
+  "generatedAt": "2026-12-16T23:23:34Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-16T17:02:48Z"
+      "checkedAt": "2026-12-16T23:23:34Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-16T17:02:48Z"
+      "checkedAt": "2026-12-16T23:23:34Z"
     }
   ],
   "partial": false,
   "articles": [
+    {
+      "id": "7b67a10cdf26d3d8",
+      "title": "Arsenal transfer latest: Why are Gunners interested in Leipzig's Nusa?",
+      "url": "https://www.skysports.com/watch/video/13624576/antonio-nusa-why-are-arsenal-interested-in-leipzig-winger",
+      "publishedAt": "2026-12-16T19:22:00Z",
+      "source": "Sky Sports"
+    },
     {
       "id": "0fd0cae2c00177e7",
       "title": "Rashford to Arsenal?! O'Hara makes surprise transfer claim",
@@ -27,13 +34,6 @@
       "title": "'We're not at our top yet' - Timber signs new Arsenal contract",
       "url": "https://www.skysports.com/football/news/11670/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners",
       "publishedAt": "2026-12-16T10:00:00Z",
-      "source": "Sky Sports"
-    },
-    {
-      "id": "5403e4420de20b1e",
-      "title": "Arsenal latest: Gunners intensifying Nusa interest - Transfer Talk Podcast",
-      "url": "https://www.skysports.com/football/live-blog/11670/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "publishedAt": "2026-12-15T17:00:00Z",
       "source": "Sky Sports"
     },
     {
