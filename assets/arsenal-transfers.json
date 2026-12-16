@@ -1,20 +1,27 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T12:34:31Z",
+  "generatedAt": "2026-12-16T06:05:33Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-15T12:34:31Z"
+      "checkedAt": "2026-12-16T06:05:33Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-15T12:34:31Z"
+      "checkedAt": "2026-12-16T06:05:33Z"
     }
   ],
   "partial": false,
   "articles": [
+    {
+      "id": "5403e4420de20b1e",
+      "title": "Arsenal latest: Gunners intensifying Nusa interest - Transfer Talk Podcast",
+      "url": "https://www.skysports.com/football/live-blog/11670/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "publishedAt": "2026-12-15T17:00:00Z",
+      "source": "Sky Sports"
+    },
     {
       "id": "338bb7d56c0e54cf",
       "title": "Report: Milan’s Cisse among young attackers on Arsenal’s radar",
