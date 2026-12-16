@@ -1,24 +1,114 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T06:05:32Z",
-  "contentUpdatedAt": "2026-12-16T06:05:32Z",
+  "generatedAt": "2026-12-16T17:02:47Z",
+  "contentUpdatedAt": "2026-12-16T17:02:47Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-16T06:05:32Z",
+      "lastSuccess": "2026-12-16T17:02:47Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-16T06:05:32Z",
+      "lastSuccess": "2026-12-16T17:02:47Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "a12c4eb984d2652a",
+      "title": "美南加州警破獲重大貨運竊案，追回逾 2 億美元輝達晶片並逮兩嫌",
+      "url": "https://technews.tw/2026/12/16/nvidia-chips-stolen-recovered-southern-california/",
+      "publishedAt": "2026-12-16T10:00:12Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "a12c4eb984d2652a",
+      "related": []
+    },
+    {
+      "id": "028e2253afdf2d65",
+      "title": "白宮盤點 G20 成果，川普締印越貿易協議、促俄烏停火",
+      "url": "https://technews.tw/2026/12/16/white-house-g20-trump-vietnam-trade-deal-russia-ukraine-ceasefire/",
+      "publishedAt": "2026-12-16T09:50:25Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "028e2253afdf2d65",
+      "related": []
+    },
+    {
+      "id": "e52e519f3048bbea",
+      "title": "黃仁勳婚外情、晶片走私疑雲延燒，傳紐約州跟進調查輝達",
+      "url": "https://technews.tw/2026/12/16/jensen-huang-affair-chip-smuggling-new-york-investigates-nvidia/",
+      "publishedAt": "2026-12-16T09:40:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "e52e519f3048bbea",
+      "related": []
+    },
+    {
+      "id": "84762eda6d925f96",
+      "title": "電價確定不調漲，台電今年可望不虧損",
+      "url": "https://technews.tw/2026/12/16/electricity-prices-no-rise-taipower-subsidy-no-loss/",
+      "publishedAt": "2026-12-16T09:30:32Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "84762eda6d925f96",
+      "related": []
+    },
+    {
+      "id": "e3dcc76e9f847dbe",
+      "title": "推敲筆跡、重建碎紙圖像，GPT‑6.3 Astra 模型展現強大視覺處理能力",
+      "url": "https://technews.tw/2026/12/16/gpt%e2%80%916-3-astra-pushes-the-frontier-in-coding-visual-design-and-professional-work/",
+      "publishedAt": "2026-12-16T09:24:37Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "e3dcc76e9f847dbe",
+      "related": []
+    },
+    {
+      "id": "e523502e5060e933",
+      "title": "光進銅退劍指輝達供應鏈！台鋼組「光通訊五虎將」拚 2028 年放量",
+      "url": "https://finance.technews.tw/2026/12/16/end-to-end-ai-optical-communication-ecosystem/",
+      "publishedAt": "2026-12-16T09:21:50Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "e523502e5060e933",
+      "related": []
+    },
+    {
+      "id": "8a6849644d8c9b7b",
+      "title": "字節跳動 11 月底大模型業務 ARR 已逾 500 億人幣",
+      "url": "https://finance.technews.tw/2026/12/16/bytedances-llm-business-arr-exceeds-50-billion-yuan-by-late-november/",
+      "publishedAt": "2026-12-16T09:10:41Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "8a6849644d8c9b7b",
+      "related": []
+    },
+    {
+      "id": "8d1b3a54963a6416",
+      "title": "台普威攜手東電、盛齊綠能，投資澳洲五座儲能案場",
+      "url": "https://technews.tw/2026/12/16/top-power-tepco-solar-gipsum-australia-energy-storage-investment/",
+      "publishedAt": "2026-12-16T08:51:55Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "8d1b3a54963a6416",
+      "related": []
+    },
+    {
+      "id": "b8e7ffb59e809194",
+      "title": "EML、CW-DFB LD 晶片成 AI 時代戰略資產，2031 年市場需求估達 49.5 億顆",
+      "url": "https://technews.tw/2026/12/16/eml-cw-dfb-ld/",
+      "publishedAt": "2026-12-16T08:46:31Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b8e7ffb59e809194",
+      "related": []
+    },
     {
       "id": "a99d726b92130e1e",
       "title": "疑似AI代理利用Citrix NetScaler漏洞發動攻擊，6小時內完成偵察、組態竊取及建立Shell",
@@ -31,7 +121,7 @@
     },
     {
       "id": "ccdb64a9b60943e1",
-      "title": "包含NASA在內的多個政府機關遭駭客利用AI工具入侵，破口是NemesIIS漏洞",
+      "title": "包含NASA在內的多個美國政府機關遭駭客利用AI工具入侵，破口是NemesIIS漏洞",
       "url": "https://www.ithome.com.tw/news/181373",
       "publishedAt": "2026-12-16T04:12:43Z",
       "sourceId": "ithome",
@@ -60,16 +150,6 @@
       "related": []
     },
     {
-      "id": "2aae34f0d639d043",
-      "title": "Apple發布iOS與iPadOS 27.3版，修補137個漏洞",
-      "url": "https://www.ithome.com.tw/news/181365",
-      "publishedAt": "2026-12-16T03:12:34Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "2aae34f0d639d043",
-      "related": []
-    },
-    {
       "id": "81bc829a1c60e17d",
       "title": "Google更新Chrome 159，修補236個漏洞",
       "url": "https://www.ithome.com.tw/news/181367",
@@ -87,26 +167,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "812f130466eed467",
-      "related": []
-    },
-    {
-      "id": "c29b3ce1bcb0b721",
-      "title": "FBI推出Countershift資安倡議，揭六大防禦策略因應新興網攻威脅",
-      "url": "https://www.ithome.com.tw/news/181359",
-      "publishedAt": "2026-12-16T03:12:08Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "c29b3ce1bcb0b721",
-      "related": []
-    },
-    {
-      "id": "3928cca47ef2be40",
-      "title": "FBI揭自動化網攻的應變與防禦措施，Countershift倡議率先發布兩份指引",
-      "url": "https://www.ithome.com.tw/news/181356",
-      "publishedAt": "2026-12-16T03:12:06Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "3928cca47ef2be40",
       "related": []
     },
     {
@@ -130,163 +190,73 @@
       "related": []
     },
     {
-      "id": "3b84b143defd17ef",
-      "title": "輝達祭出 364 天超長帳期與 157 億美元融資，AI 軍備競賽資金危機浮現",
-      "url": "https://finance.technews.tw/2026/12/16/nvidia-offers-ultra-long-364-day-payment-terms-and-15-7-billion-in-financing/",
-      "publishedAt": "2026-12-16T02:30:03Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "3b84b143defd17ef",
-      "related": []
-    },
-    {
-      "id": "3932e6eeb9ba262e",
-      "title": "英國 12/17 公布十年計畫，重點推動可信賴 AI",
-      "url": "https://finance.technews.tw/2026/12/16/uk-10-year-plan-trustworthy-ai/",
-      "publishedAt": "2026-12-16T02:20:19Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "3932e6eeb9ba262e",
-      "related": []
-    },
-    {
-      "id": "bb07f8b568fb64c8",
-      "title": "國泰人壽如何打造可信任的AI新戰力",
-      "url": "https://www.ithome.com.tw/article/181362",
-      "publishedAt": "2026-12-16T02:12:48Z",
+      "id": "67ce2b371302fd66",
+      "title": "【金融業AI轉型】「AI就是IT，IT就是AI」，玉山金控要打造企業級AI基礎架構",
+      "url": "https://www.ithome.com.tw/news/181404",
+      "publishedAt": "2026-12-16T00:12:44Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "bb07f8b568fb64c8",
+      "clusterId": "67ce2b371302fd66",
       "related": []
     },
     {
-      "id": "bb3abb5891f01cdf",
-      "title": "蠕蟲程式NemesIIS Autohunt鎖定全球IIS伺服器，優先攻擊包含臺灣在內的34個國家",
-      "url": "https://www.ithome.com.tw/news/181361",
-      "publishedAt": "2026-12-16T02:12:07Z",
+      "id": "66f06e852775022d",
+      "title": "歐盟研議AI代理人共通身分驗證機制，為政府數位服務做好迎接AI代理人的準備",
+      "url": "https://www.ithome.com.tw/news/181402",
+      "publishedAt": "2026-12-15T22:12:36Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "bb3abb5891f01cdf",
+      "clusterId": "66f06e852775022d",
       "related": []
     },
     {
-      "id": "b1b70aafedc4fa63",
-      "title": "利率看升經濟成長卻看跌，比特幣跌破 4.4 萬美元",
-      "url": "https://finance.technews.tw/2026/12/16/rates-rise-growth-decline-bitcoin-below-44k/",
-      "publishedAt": "2026-12-16T02:10:02Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b1b70aafedc4fa63",
-      "related": []
-    },
-    {
-      "id": "52eb99b7614c16f4",
-      "title": "從日尖峰到夜尖峰、山峰走向高原，台電強化電力布局迎戰 AI 時代",
-      "url": "https://technews.tw/2026/12/16/taipower-electricity-demand-power-grid-ai-energy/",
-      "publishedAt": "2026-12-16T02:00:56Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "52eb99b7614c16f4",
-      "related": []
-    },
-    {
-      "id": "8b1b31a6db13e546",
-      "title": "瑞薩 850 億日圓收購夏普龜山二廠，轉攻 AI 資料中心功率半導體",
-      "url": "https://finance.technews.tw/2026/12/16/renesas-acquires-sharps-kameyama-plant-2-for-85-billion-yen/",
-      "publishedAt": "2026-12-16T01:45:44Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "8b1b31a6db13e546",
-      "related": []
-    },
-    {
-      "id": "40a996c261d1070a",
-      "title": "G20 峰會落幕，川普：若中國設立 AI 護欄美國也會設",
-      "url": "https://technews.tw/2026/12/16/g20-summit-trump-ai-guardrails-china-us/",
-      "publishedAt": "2026-12-16T01:40:33Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "40a996c261d1070a",
-      "related": []
-    },
-    {
-      "id": "2c0c09e79df42361",
-      "title": "輝達陷醜聞長尾效應，分析：恐長期拖累股價",
-      "url": "https://technews.tw/2026/12/16/nvidia-faces-long-tail-effects-from-scandal-analysts-warn-of-potential-long-term-drag-on-stock-price/",
-      "publishedAt": "2026-12-16T01:40:24Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2c0c09e79df42361",
-      "related": []
-    },
-    {
-      "id": "662a0945942d91fc",
-      "title": "蘋果擴大美國製造，休士頓組裝 Mac mini 正式出貨",
-      "url": "https://technews.tw/2026/12/16/mac-mini-houston/",
-      "publishedAt": "2026-12-16T01:38:40Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "662a0945942d91fc",
-      "related": []
-    },
-    {
-      "id": "bd515c3d79cfc4d5",
-      "title": "NemesIIS 漏洞延燒，趨勢科技也遭駭",
-      "url": "https://finance.technews.tw/2026/12/16/nemesiis/",
-      "publishedAt": "2026-12-16T01:31:48Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "bd515c3d79cfc4d5",
-      "related": []
-    },
-    {
-      "id": "292e480652e6004b",
-      "title": "MLCC 供不應求 村田：「1 兆」投資計畫有上修空間",
-      "url": "https://finance.technews.tw/2026/12/16/mlcc-shortage-murata-1-trillion-investment-revision/",
-      "publishedAt": "2026-12-16T01:30:59Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "292e480652e6004b",
-      "related": []
-    },
-    {
-      "id": "909d38f8d8523a61",
-      "title": "美國擴大量子科技與晶片製程出口管制，四大關鍵技術納入全球許可制度",
-      "url": "https://finance.technews.tw/2026/12/16/us-expands-export-controls-on-quantum-technology-and-chip-manufacturing-processes/",
-      "publishedAt": "2026-12-16T01:30:12Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "909d38f8d8523a61",
-      "related": []
-    },
-    {
-      "id": "33a8d890ceeb1119",
-      "title": "涉轉運輝達晶片遭美起訴，邵樹偉辭利通電子董座",
-      "url": "https://finance.technews.tw/2026/12/16/shao-shu-wei-resigns-lonton-tech-nvidia-chip-indictment/",
-      "publishedAt": "2026-12-16T01:20:23Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "33a8d890ceeb1119",
-      "related": []
-    },
-    {
-      "id": "093d13665e8b072a",
-      "title": "Nvidia發布開放權重決策模型Nemotron 3.5 Decision",
-      "url": "https://www.ithome.com.tw/news/181353",
-      "publishedAt": "2026-12-16T01:12:56Z",
+      "id": "5d5f5cea490087e6",
+      "title": "北美擬強化電力產業供應鏈資安規範，設備部署後仍須定期評估風險",
+      "url": "https://www.ithome.com.tw/news/181401",
+      "publishedAt": "2026-12-15T22:12:07Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "093d13665e8b072a",
+      "clusterId": "5d5f5cea490087e6",
       "related": []
     },
     {
-      "id": "e408335f8dbdb83b",
-      "title": "OpenAI、Anthropic及Meta聯手揭露俄羅斯利用AI誘騙外籍人士參戰",
-      "url": "https://www.ithome.com.tw/news/181354",
-      "publishedAt": "2026-12-16T01:12:31Z",
+      "id": "3df1df7dc6d9e540",
+      "title": "日本政府揭基層醫療資安落差，針對網攻制定BCP的診所不到3成",
+      "url": "https://www.ithome.com.tw/news/181396",
+      "publishedAt": "2026-12-15T22:12:04Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "e408335f8dbdb83b",
+      "clusterId": "3df1df7dc6d9e540",
+      "related": []
+    },
+    {
+      "id": "13cead7a15ed2ea9",
+      "title": "南韓推出免費全民AI服務，導入AI代理人協助民眾辦理政府業務",
+      "url": "https://www.ithome.com.tw/news/181394",
+      "publishedAt": "2026-12-15T21:12:34Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "13cead7a15ed2ea9",
+      "related": []
+    },
+    {
+      "id": "29db631d00d71aa4",
+      "title": "Google推出多模態決策模型Gemini Decision 2，強化任務分流與工具選擇",
+      "url": "https://www.ithome.com.tw/news/181393",
+      "publishedAt": "2026-12-15T21:12:29Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "29db631d00d71aa4",
+      "related": []
+    },
+    {
+      "id": "b8f73219967d8289",
+      "title": "Oracle發布12月例行更新，修補逾280個資安漏洞",
+      "url": "https://www.ithome.com.tw/news/181397",
+      "publishedAt": "2026-12-15T21:12:25Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "b8f73219967d8289",
       "related": []
     }
   ]
