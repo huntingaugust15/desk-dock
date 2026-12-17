@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T16:52:01Z",
+  "generatedAt": "2026-12-17T21:05:53Z",
   "contentUpdatedAt": "2026-12-17T16:52:01Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-17T16:52:01Z",
+      "lastSuccess": "2026-12-17T21:05:53Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-17T16:52:01Z",
+      "lastSuccess": "2026-12-17T21:05:53Z",
       "ok": true
     }
   ],

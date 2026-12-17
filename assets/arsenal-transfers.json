@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T16:52:02Z",
+  "generatedAt": "2026-12-17T21:05:54Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-17T16:52:02Z"
+      "checkedAt": "2026-12-17T21:05:54Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-17T16:52:02Z"
+      "checkedAt": "2026-12-17T21:05:54Z"
     }
   ],
   "partial": false,
   "articles": [
     {
-      "id": "5403e4420de20b1e",
-      "title": "Arsenal latest: Which Gunners contracts still need to be sorted?",
-      "url": "https://www.skysports.com/football/live-blog/11670/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "publishedAt": "2026-12-17T09:42:00Z",
+      "id": "7f90661fa1cd5226",
+      "title": "'My job is to give everything!' - Timber eager to win more at Arsenal after signing new contract",
+      "url": "https://www.skysports.com/watch/video/13625045/jurrien-timber-eager-to-win-more-at-arsenal",
+      "publishedAt": "2026-12-17T18:51:00Z",
       "source": "Sky Sports"
     },
     {
