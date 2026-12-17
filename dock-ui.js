@@ -2,12 +2,6 @@
 let f1HomeKey='',quoteStates=new Map(),footballNextAt=0,f1NextAt=0;
 let footballFailures=0,f1Failures=0,pendingRefresh=false,footballAttemptAt=0,f1AttemptAt=0,quoteWasOffline=false;
 function setQuoteState(symbol,state){const old=quoteStates.get(symbol);quoteStates.set(symbol,{state,at:Date.now(),failures:state==='error'?(old?.failures||0)+(old?.state==='error'?0:1):state==='loaded'?0:old?.failures||0})}
-function trackQuoteFrame(host,wrap,symbol){
-  setQuoteState(symbol,'loading');let frame=null;
-  const detect=()=>{const found=wrap.querySelector('iframe');if(!found||found===frame)return;frame=found;found.addEventListener('load',()=>{if(host.isConnected&&host.firstChild===wrap)setQuoteState(symbol,'loaded')},{once:true})};
-  const observer=new MutationObserver(detect);observer.observe(wrap,{childList:true,subtree:true});detect();
-  setTimeout(()=>{observer.disconnect();if(host.isConnected&&host.firstChild===wrap&&quoteStates.get(symbol)?.state==='loading')setQuoteState(symbol,'error')},25000);
-}
 function currentQuoteHealth(now=Date.now()){
   const states=prefs.symbols.map(s=>quoteStates.get(s.symbol));
   if(!navigator.onLine)return {stale:true,label:'離線 · 資料可能過期'};
