@@ -1,24 +1,164 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T23:23:34Z",
-  "contentUpdatedAt": "2026-12-16T17:02:47Z",
+  "generatedAt": "2026-12-17T03:28:27Z",
+  "contentUpdatedAt": "2026-12-17T03:28:27Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-16T23:23:34Z",
+      "lastSuccess": "2026-12-17T03:28:27Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-16T23:23:34Z",
+      "lastSuccess": "2026-12-17T03:28:27Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "55a91a3c44d43258",
+      "title": "Adobe推出一鍵停用生成式AI功能，率先支援Photoshop及Lightroom",
+      "url": "https://www.ithome.com.tw/news/181415",
+      "publishedAt": "2026-12-17T03:12:13Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "55a91a3c44d43258",
+      "related": []
+    },
+    {
+      "id": "30408bb2f2184d99",
+      "title": "Anthropic、Arm合作擴展AI代理人硬體標準MHS",
+      "url": "https://www.ithome.com.tw/news/181407",
+      "publishedAt": "2026-12-17T02:12:51Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "30408bb2f2184d99",
+      "related": []
+    },
+    {
+      "id": "b44bafe577b8dda2",
+      "title": "Linux核心漏洞已成為攻擊者目標，CISA要求美國聯邦機關3天內修補並鑑識",
+      "url": "https://www.ithome.com.tw/news/181413",
+      "publishedAt": "2026-12-17T02:12:38Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "b44bafe577b8dda2",
+      "related": []
+    },
+    {
+      "id": "d7923554a2595bbb",
+      "title": "Google涉嫌未經家長同意為兒童啟用Gemini，將支付10億美元與FTC和解",
+      "url": "https://www.ithome.com.tw/news/181409",
+      "publishedAt": "2026-12-17T02:12:38Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "d7923554a2595bbb",
+      "related": []
+    },
+    {
+      "id": "aed613076bf7c42a",
+      "title": "Google Vids限時開放免費用戶生成最多25支影片至明年1月底",
+      "url": "https://www.ithome.com.tw/news/181414",
+      "publishedAt": "2026-12-17T02:12:25Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "aed613076bf7c42a",
+      "related": []
+    },
+    {
+      "id": "eaf21704705e83eb",
+      "title": "思科修補已遭積極利用的重大漏洞，影響ASA與FTD系列防火牆",
+      "url": "https://www.ithome.com.tw/news/181412",
+      "publishedAt": "2026-12-17T02:12:07Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "eaf21704705e83eb",
+      "related": []
+    },
+    {
+      "id": "6b99275f906fcfdf",
+      "title": "Meta傳自2027年1月依員工職能實施AI token使用額度控管",
+      "url": "https://www.ithome.com.tw/news/181410",
+      "publishedAt": "2026-12-17T02:12:06Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "6b99275f906fcfdf",
+      "related": []
+    },
+    {
+      "id": "202f854bce190a99",
+      "title": "法國財政部國庫總署遭駭，攻擊者利用微軟重大漏洞入侵，部分資訊服務已預防性下線",
+      "url": "https://www.ithome.com.tw/news/181411",
+      "publishedAt": "2026-12-17T02:12:05Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "202f854bce190a99",
+      "related": []
+    },
+    {
+      "id": "b399fd01061d9ae6",
+      "title": "英國ICO揭重大醫療個資外洩事故的四大資安缺失，受害機構遭駭前就已得知相關問題",
+      "url": "https://www.ithome.com.tw/news/181408",
+      "publishedAt": "2026-12-17T02:12:01Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "b399fd01061d9ae6",
+      "related": []
+    },
+    {
+      "id": "54b35971e0a7a364",
+      "title": "部署AI Agent先審查，台積電如何把關資料與權限？",
+      "url": "https://www.ithome.com.tw/news/181403",
+      "publishedAt": "2026-12-17T02:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "54b35971e0a7a364",
+      "related": []
+    },
+    {
+      "id": "63daccd9f8f5076b",
+      "title": "Google推出前沿資安模型Gemini Titanium，迎戰Anthropic及OpenAI",
+      "url": "https://www.ithome.com.tw/news/181406",
+      "publishedAt": "2026-12-17T01:12:52Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "63daccd9f8f5076b",
+      "related": []
+    },
+    {
+      "id": "14f99aa24fa8495e",
+      "title": "Microsoft 365郵件驗證漏洞遭濫用，攻擊者繞過寄件者身分驗證並冒用逾百個品牌",
+      "url": "https://www.ithome.com.tw/news/181364",
+      "publishedAt": "2026-12-17T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "14f99aa24fa8495e",
+      "related": []
+    },
+    {
+      "id": "7803bd0054bf5bba",
+      "title": "AI代理改變網路攻擊方式與目標，SentinelOne預測2027年企業須強化威脅情報驗證與營運韌性",
+      "url": "https://www.ithome.com.tw/news/181329",
+      "publishedAt": "2026-12-17T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "7803bd0054bf5bba",
+      "related": []
+    },
+    {
+      "id": "22e09ab10a4b2ca5",
+      "title": "AI漏洞管理業者Cogent併購Specular，將外部攻擊面分析納入自主修補流程",
+      "url": "https://www.ithome.com.tw/news/181262",
+      "publishedAt": "2026-12-17T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "22e09ab10a4b2ca5",
+      "related": []
+    },
     {
       "id": "a12c4eb984d2652a",
       "title": "美南加州警破獲重大貨運竊案，追回逾 2 億美元輝達晶片並逮兩嫌",
@@ -110,86 +250,6 @@
       "related": []
     },
     {
-      "id": "a99d726b92130e1e",
-      "title": "疑似AI代理利用Citrix NetScaler漏洞發動攻擊，6小時內完成偵察、組態竊取及建立Shell",
-      "url": "https://www.ithome.com.tw/news/181374",
-      "publishedAt": "2026-12-16T04:12:55Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "a99d726b92130e1e",
-      "related": []
-    },
-    {
-      "id": "ccdb64a9b60943e1",
-      "title": "包含NASA在內的多個美國政府機關遭駭客利用AI工具入侵，破口是NemesIIS漏洞",
-      "url": "https://www.ithome.com.tw/news/181373",
-      "publishedAt": "2026-12-16T04:12:43Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "ccdb64a9b60943e1",
-      "related": []
-    },
-    {
-      "id": "440e8ba05d2a2d83",
-      "title": "趨勢科技揭露遭遇利用NemesIIS漏洞的攻擊，合作夥伴入口網站帳密外洩",
-      "url": "https://www.ithome.com.tw/news/181371",
-      "publishedAt": "2026-12-16T04:12:05Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "440e8ba05d2a2d83",
-      "related": []
-    },
-    {
-      "id": "9028912f156b9b94",
-      "title": "台船API網站遭駭客未經授權存取，緊急暫停對外連線",
-      "url": "https://www.ithome.com.tw/news/181369",
-      "publishedAt": "2026-12-16T03:12:49Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "9028912f156b9b94",
-      "related": []
-    },
-    {
-      "id": "81bc829a1c60e17d",
-      "title": "Google更新Chrome 159，修補236個漏洞",
-      "url": "https://www.ithome.com.tw/news/181367",
-      "publishedAt": "2026-12-16T03:12:18Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "81bc829a1c60e17d",
-      "related": []
-    },
-    {
-      "id": "812f130466eed467",
-      "title": "Anthropic揭露AI代理人規模已達員工人數8倍",
-      "url": "https://www.ithome.com.tw/news/181366",
-      "publishedAt": "2026-12-16T03:12:18Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "812f130466eed467",
-      "related": []
-    },
-    {
-      "id": "e2cd74030117261a",
-      "title": "微軟強化裝置端AI影像處理技術，可改善遊戲串流、手震影片畫質；VSR API首度支援GPU",
-      "url": "https://www.ithome.com.tw/news/181368",
-      "publishedAt": "2026-12-16T03:12:05Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "e2cd74030117261a",
-      "related": []
-    },
-    {
-      "id": "bb60455804612645",
-      "title": "盧森堡政府遭遇利用NemesIIS漏洞的攻擊，駭客入侵多臺伺服器並滲透政府內部網路",
-      "url": "https://www.ithome.com.tw/news/181363",
-      "publishedAt": "2026-12-16T03:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "bb60455804612645",
-      "related": []
-    },
-    {
       "id": "67ce2b371302fd66",
       "title": "【金融業AI轉型】「AI就是IT，IT就是AI」，玉山金控要打造企業級AI基礎架構",
       "url": "https://www.ithome.com.tw/news/181404",
@@ -197,66 +257,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "67ce2b371302fd66",
-      "related": []
-    },
-    {
-      "id": "66f06e852775022d",
-      "title": "歐盟研議AI代理人共通身分驗證機制，為政府數位服務做好迎接AI代理人的準備",
-      "url": "https://www.ithome.com.tw/news/181402",
-      "publishedAt": "2026-12-15T22:12:36Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "66f06e852775022d",
-      "related": []
-    },
-    {
-      "id": "5d5f5cea490087e6",
-      "title": "北美擬強化電力產業供應鏈資安規範，設備部署後仍須定期評估風險",
-      "url": "https://www.ithome.com.tw/news/181401",
-      "publishedAt": "2026-12-15T22:12:07Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "5d5f5cea490087e6",
-      "related": []
-    },
-    {
-      "id": "3df1df7dc6d9e540",
-      "title": "日本政府揭基層醫療資安落差，針對網攻制定BCP的診所不到3成",
-      "url": "https://www.ithome.com.tw/news/181396",
-      "publishedAt": "2026-12-15T22:12:04Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "3df1df7dc6d9e540",
-      "related": []
-    },
-    {
-      "id": "13cead7a15ed2ea9",
-      "title": "南韓推出免費全民AI服務，導入AI代理人協助民眾辦理政府業務",
-      "url": "https://www.ithome.com.tw/news/181394",
-      "publishedAt": "2026-12-15T21:12:34Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "13cead7a15ed2ea9",
-      "related": []
-    },
-    {
-      "id": "29db631d00d71aa4",
-      "title": "Google推出多模態決策模型Gemini Decision 2，強化任務分流與工具選擇",
-      "url": "https://www.ithome.com.tw/news/181393",
-      "publishedAt": "2026-12-15T21:12:29Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "29db631d00d71aa4",
-      "related": []
-    },
-    {
-      "id": "b8f73219967d8289",
-      "title": "Oracle發布12月例行更新，修補逾280個資安漏洞",
-      "url": "https://www.ithome.com.tw/news/181397",
-      "publishedAt": "2026-12-15T21:12:25Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "b8f73219967d8289",
       "related": []
     }
   ]
