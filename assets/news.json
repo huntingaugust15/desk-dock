@@ -1,24 +1,144 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T10:26:02Z",
-  "contentUpdatedAt": "2026-12-17T10:26:02Z",
+  "generatedAt": "2026-12-17T13:34:12Z",
+  "contentUpdatedAt": "2026-12-17T13:34:12Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-17T10:26:02Z",
+      "lastSuccess": "2026-12-17T13:34:12Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-17T10:26:02Z",
+      "lastSuccess": "2026-12-17T13:34:12Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "3fd2e384cd8aec75",
+      "title": "AI 晶片外流風波未歇，鴻海旗下鴻佰爆內鬼案",
+      "url": "https://technews.tw/2026/12/17/ingrasys-nvidia-ai/",
+      "publishedAt": "2026-12-17T10:27:18Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "3fd2e384cd8aec75",
+      "related": []
+    },
+    {
+      "id": "2f54a3e17fae263a",
+      "title": "PressPlay 服務後台遭駭，部分會員個資外洩",
+      "url": "https://infosecu.technews.tw/2026/12/17/pressplay-suffered-a-data-breach/",
+      "publishedAt": "2026-12-17T10:14:08Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "2f54a3e17fae263a",
+      "related": []
+    },
+    {
+      "id": "d8777fa95e9f12b0",
+      "title": "崇越斥 4,200 萬取得台灣振鑫 10% 股權，布局靜電吸盤在地化",
+      "url": "https://technews.tw/2026/12/17/tsc-and-taiwan-jinheung-electronics/",
+      "publishedAt": "2026-12-17T10:10:59Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "d8777fa95e9f12b0",
+      "related": []
+    },
+    {
+      "id": "263ff3ac49a88d8d",
+      "title": "中國企業新招規避美國 AI 算力管制，微信赫見有人兜售輝達晶片",
+      "url": "https://technews.tw/2026/12/17/chinese-companies-evade-us-ai-controls-nvidia-chips-wechat/",
+      "publishedAt": "2026-12-17T10:10:49Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "263ff3ac49a88d8d",
+      "related": []
+    },
+    {
+      "id": "44678772da46a620",
+      "title": "AI 短劇吃掉大量算力？字節跳動稱 Token 用量極少：五年前舊晶片就能跑",
+      "url": "https://technews.tw/2026/12/17/bytedance-ceo-ai-short-dramas/",
+      "publishedAt": "2026-12-17T09:46:06Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "44678772da46a620",
+      "related": []
+    },
+    {
+      "id": "5455696abc8db487",
+      "title": "央行終止連 10 凍突襲升息半碼！試算千萬房貸一年多繳 7,716 元",
+      "url": "https://finance.technews.tw/2026/12/17/loan-to-value-ratio/",
+      "publishedAt": "2026-12-17T09:32:33Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5455696abc8db487",
+      "related": []
+    },
+    {
+      "id": "c377bf147d7fb98e",
+      "title": "雪佛龍鎖定 AI 用電商機，與微軟簽下 20 年購電協議",
+      "url": "https://technews.tw/2026/12/17/chevron-ai-power-microsoft-20-year-ppa/",
+      "publishedAt": "2026-12-17T09:23:38Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "c377bf147d7fb98e",
+      "related": []
+    },
+    {
+      "id": "a3360d96ba74c867",
+      "title": "網際網路不再以人類為主？Cloudflare 揭全球網路流量新趨勢",
+      "url": "https://technews.tw/2026/12/17/cloudflare-network-robot/",
+      "publishedAt": "2026-12-17T08:37:26Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "a3360d96ba74c867",
+      "related": []
+    },
+    {
+      "id": "9609f225bfcb7841",
+      "title": "GPT-6.3 Astra 看手指動作就能猜出手機 PIN 碼？測試影片網上瘋傳",
+      "url": "https://technews.tw/2026/12/17/can-gpt-6-3-astra-guess-your-phone-s-pin-just-by-watching-you-type/",
+      "publishedAt": "2026-12-17T08:34:24Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "9609f225bfcb7841",
+      "related": []
+    },
+    {
+      "id": "96ea5451036520e7",
+      "title": "台日簽署經濟架構協議深化半導體與 AI 合作，韓媒：三星承壓、入會 CPTPP 仍待談判",
+      "url": "https://finance.technews.tw/2026/12/17/taiwan-japan-economic-trade-agreement/",
+      "publishedAt": "2026-12-17T08:20:09Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "96ea5451036520e7",
+      "related": []
+    },
+    {
+      "id": "76e2018beeb42437",
+      "title": "廚餘禁養豬轉型在即！永豐餘沼氣廠日吞 60 噸廢料換 3,500 戶年用電",
+      "url": "https://finance.technews.tw/2026/12/17/biogas-plant/",
+      "publishedAt": "2026-12-17T08:17:13Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "76e2018beeb42437",
+      "related": []
+    },
+    {
+      "id": "696dc032b0c742b2",
+      "title": "韓國四大商業銀行全淪陷！友利、渣打相繼證實遭 AI 駭客入侵，逾 1.4 萬筆個資外洩",
+      "url": "https://infosecu.technews.tw/2026/12/17/personal-info-leaked-from-2-more-banks-in-hacks/",
+      "publishedAt": "2026-12-17T08:10:37Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "696dc032b0c742b2",
+      "related": []
+    },
     {
       "id": "48cca01ecdaf3d34",
       "title": "宏碁資訊代管的售票系統個資外洩、瑞奧服務後臺遭外部攻擊",
@@ -167,96 +287,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "f985a2a9314c52ec",
-      "related": []
-    },
-    {
-      "id": "a12c4eb984d2652a",
-      "title": "美南加州警破獲重大貨運竊案，追回逾 2 億美元輝達晶片並逮兩嫌",
-      "url": "https://technews.tw/2026/12/16/nvidia-chips-stolen-recovered-southern-california/",
-      "publishedAt": "2026-12-16T10:00:12Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "a12c4eb984d2652a",
-      "related": []
-    },
-    {
-      "id": "028e2253afdf2d65",
-      "title": "白宮盤點 G20 成果，川普締印越貿易協議、促俄烏停火",
-      "url": "https://technews.tw/2026/12/16/white-house-g20-trump-vietnam-trade-deal-russia-ukraine-ceasefire/",
-      "publishedAt": "2026-12-16T09:50:25Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "028e2253afdf2d65",
-      "related": []
-    },
-    {
-      "id": "e52e519f3048bbea",
-      "title": "黃仁勳婚外情、晶片走私疑雲延燒，傳紐約州跟進調查輝達",
-      "url": "https://technews.tw/2026/12/16/jensen-huang-affair-chip-smuggling-new-york-investigates-nvidia/",
-      "publishedAt": "2026-12-16T09:40:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "e52e519f3048bbea",
-      "related": []
-    },
-    {
-      "id": "84762eda6d925f96",
-      "title": "電價確定不調漲，台電今年可望不虧損",
-      "url": "https://technews.tw/2026/12/16/electricity-prices-no-rise-taipower-subsidy-no-loss/",
-      "publishedAt": "2026-12-16T09:30:32Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "84762eda6d925f96",
-      "related": []
-    },
-    {
-      "id": "e3dcc76e9f847dbe",
-      "title": "推敲筆跡、重建碎紙圖像，GPT‑6.3 Astra 模型展現強大視覺處理能力",
-      "url": "https://technews.tw/2026/12/16/gpt%e2%80%916-3-astra-pushes-the-frontier-in-coding-visual-design-and-professional-work/",
-      "publishedAt": "2026-12-16T09:24:37Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "e3dcc76e9f847dbe",
-      "related": []
-    },
-    {
-      "id": "e523502e5060e933",
-      "title": "光進銅退劍指輝達供應鏈！台鋼組「光通訊五虎將」拚 2028 年放量",
-      "url": "https://finance.technews.tw/2026/12/16/end-to-end-ai-optical-communication-ecosystem/",
-      "publishedAt": "2026-12-16T09:21:50Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "e523502e5060e933",
-      "related": []
-    },
-    {
-      "id": "8a6849644d8c9b7b",
-      "title": "字節跳動 11 月底大模型業務 ARR 已逾 500 億人幣",
-      "url": "https://finance.technews.tw/2026/12/16/bytedances-llm-business-arr-exceeds-50-billion-yuan-by-late-november/",
-      "publishedAt": "2026-12-16T09:10:41Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "8a6849644d8c9b7b",
-      "related": []
-    },
-    {
-      "id": "8d1b3a54963a6416",
-      "title": "台普威攜手東電、盛齊綠能，投資澳洲五座儲能案場",
-      "url": "https://technews.tw/2026/12/16/top-power-tepco-solar-gipsum-australia-energy-storage-investment/",
-      "publishedAt": "2026-12-16T08:51:55Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "8d1b3a54963a6416",
-      "related": []
-    },
-    {
-      "id": "b8e7ffb59e809194",
-      "title": "EML、CW-DFB LD 晶片成 AI 時代戰略資產，2031 年市場需求估達 49.5 億顆",
-      "url": "https://technews.tw/2026/12/16/eml-cw-dfb-ld/",
-      "publishedAt": "2026-12-16T08:46:31Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b8e7ffb59e809194",
       "related": []
     }
   ]
