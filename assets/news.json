@@ -1,24 +1,104 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T03:28:27Z",
-  "contentUpdatedAt": "2026-12-17T03:28:27Z",
+  "generatedAt": "2026-12-17T10:26:02Z",
+  "contentUpdatedAt": "2026-12-17T10:26:02Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-17T03:28:27Z",
+      "lastSuccess": "2026-12-17T10:26:02Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-17T03:28:27Z",
+      "lastSuccess": "2026-12-17T10:26:02Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "48cca01ecdaf3d34",
+      "title": "宏碁資訊代管的售票系統個資外洩、瑞奧服務後臺遭外部攻擊",
+      "url": "https://www.ithome.com.tw/news/181423",
+      "publishedAt": "2026-12-17T04:12:48Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "48cca01ecdaf3d34",
+      "related": []
+    },
+    {
+      "id": "14bc45e6423581e3",
+      "title": "美國4州聯手控告美中AI巨擘，要求引進獨立安全監督機制",
+      "url": "https://www.ithome.com.tw/news/181421",
+      "publishedAt": "2026-12-17T04:12:41Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "14bc45e6423581e3",
+      "related": []
+    },
+    {
+      "id": "d08654026ddc8eb2",
+      "title": "Google發布首款全雙工模型Gemini Live Duplex 1可同步看、聽、講",
+      "url": "https://www.ithome.com.tw/news/181422",
+      "publishedAt": "2026-12-17T04:12:38Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "d08654026ddc8eb2",
+      "related": []
+    },
+    {
+      "id": "58e6e5d3adbfe77b",
+      "title": "IBM估量子業務10年內年營收潛力達300億美元，將擴大PQC產品與顧問服務",
+      "url": "https://www.ithome.com.tw/news/181424",
+      "publishedAt": "2026-12-17T04:12:26Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "58e6e5d3adbfe77b",
+      "related": []
+    },
+    {
+      "id": "f01befad47b99597",
+      "title": "德國IT服務商Planet IC遭ARTEX攻擊，波及多個地方政府網站，有市政府逾3週仍仰賴替代網站",
+      "url": "https://www.ithome.com.tw/news/181416",
+      "publishedAt": "2026-12-17T04:12:08Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "f01befad47b99597",
+      "related": []
+    },
+    {
+      "id": "c782242b04eef859",
+      "title": "AI訓練爬蟲請求量逼近搜尋爬蟲，Claude躍居AI代理人之首",
+      "url": "https://www.ithome.com.tw/news/181418",
+      "publishedAt": "2026-12-17T04:12:02Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "c782242b04eef859",
+      "related": []
+    },
+    {
+      "id": "b2c20cc0a5df18cc",
+      "title": "每千次繞過資安偵測服務僅需1美元！攻擊者可以超低價獲得讓17種網站機器人防護平臺失效的能力",
+      "url": "https://www.ithome.com.tw/news/181419",
+      "publishedAt": "2026-12-17T04:12:01Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "b2c20cc0a5df18cc",
+      "related": []
+    },
+    {
+      "id": "fa5e8ae5b7ab01cf",
+      "title": "Linux核心存在近8年的權限提升漏洞Dirty Wrap，Docker容器恐遭突破",
+      "url": "https://www.ithome.com.tw/news/181417",
+      "publishedAt": "2026-12-17T03:12:43Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "fa5e8ae5b7ab01cf",
+      "related": []
+    },
     {
       "id": "55a91a3c44d43258",
       "title": "Adobe推出一鍵停用生成式AI功能，率先支援Photoshop及Lightroom",
@@ -30,16 +110,6 @@
       "related": []
     },
     {
-      "id": "30408bb2f2184d99",
-      "title": "Anthropic、Arm合作擴展AI代理人硬體標準MHS",
-      "url": "https://www.ithome.com.tw/news/181407",
-      "publishedAt": "2026-12-17T02:12:51Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "30408bb2f2184d99",
-      "related": []
-    },
-    {
       "id": "b44bafe577b8dda2",
       "title": "Linux核心漏洞已成為攻擊者目標，CISA要求美國聯邦機關3天內修補並鑑識",
       "url": "https://www.ithome.com.tw/news/181413",
@@ -47,16 +117,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "b44bafe577b8dda2",
-      "related": []
-    },
-    {
-      "id": "d7923554a2595bbb",
-      "title": "Google涉嫌未經家長同意為兒童啟用Gemini，將支付10億美元與FTC和解",
-      "url": "https://www.ithome.com.tw/news/181409",
-      "publishedAt": "2026-12-17T02:12:38Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "d7923554a2595bbb",
       "related": []
     },
     {
@@ -80,16 +140,6 @@
       "related": []
     },
     {
-      "id": "6b99275f906fcfdf",
-      "title": "Meta傳自2027年1月依員工職能實施AI token使用額度控管",
-      "url": "https://www.ithome.com.tw/news/181410",
-      "publishedAt": "2026-12-17T02:12:06Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "6b99275f906fcfdf",
-      "related": []
-    },
-    {
       "id": "202f854bce190a99",
       "title": "法國財政部國庫總署遭駭，攻擊者利用微軟重大漏洞入侵，部分資訊服務已預防性下線",
       "url": "https://www.ithome.com.tw/news/181411",
@@ -110,53 +160,13 @@
       "related": []
     },
     {
-      "id": "54b35971e0a7a364",
-      "title": "部署AI Agent先審查，台積電如何把關資料與權限？",
-      "url": "https://www.ithome.com.tw/news/181403",
-      "publishedAt": "2026-12-17T02:12:00Z",
+      "id": "f985a2a9314c52ec",
+      "title": "研究：美國資料中心專用天然氣發電計畫增76%，逾8成有設備資訊的計畫採用較低效率發電技術",
+      "url": "https://www.ithome.com.tw/news/181455",
+      "publishedAt": "2026-12-16T22:12:54Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "54b35971e0a7a364",
-      "related": []
-    },
-    {
-      "id": "63daccd9f8f5076b",
-      "title": "Google推出前沿資安模型Gemini Titanium，迎戰Anthropic及OpenAI",
-      "url": "https://www.ithome.com.tw/news/181406",
-      "publishedAt": "2026-12-17T01:12:52Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "63daccd9f8f5076b",
-      "related": []
-    },
-    {
-      "id": "14f99aa24fa8495e",
-      "title": "Microsoft 365郵件驗證漏洞遭濫用，攻擊者繞過寄件者身分驗證並冒用逾百個品牌",
-      "url": "https://www.ithome.com.tw/news/181364",
-      "publishedAt": "2026-12-17T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "14f99aa24fa8495e",
-      "related": []
-    },
-    {
-      "id": "7803bd0054bf5bba",
-      "title": "AI代理改變網路攻擊方式與目標，SentinelOne預測2027年企業須強化威脅情報驗證與營運韌性",
-      "url": "https://www.ithome.com.tw/news/181329",
-      "publishedAt": "2026-12-17T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "7803bd0054bf5bba",
-      "related": []
-    },
-    {
-      "id": "22e09ab10a4b2ca5",
-      "title": "AI漏洞管理業者Cogent併購Specular，將外部攻擊面分析納入自主修補流程",
-      "url": "https://www.ithome.com.tw/news/181262",
-      "publishedAt": "2026-12-17T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "22e09ab10a4b2ca5",
+      "clusterId": "f985a2a9314c52ec",
       "related": []
     },
     {
@@ -247,16 +257,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "b8e7ffb59e809194",
-      "related": []
-    },
-    {
-      "id": "67ce2b371302fd66",
-      "title": "【金融業AI轉型】「AI就是IT，IT就是AI」，玉山金控要打造企業級AI基礎架構",
-      "url": "https://www.ithome.com.tw/news/181404",
-      "publishedAt": "2026-12-16T00:12:44Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "67ce2b371302fd66",
       "related": []
     }
   ]
