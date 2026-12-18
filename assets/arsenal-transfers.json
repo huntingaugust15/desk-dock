@@ -1,20 +1,27 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T21:05:54Z",
+  "generatedAt": "2026-12-18T00:26:51Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-17T21:05:54Z"
+      "checkedAt": "2026-12-18T00:26:51Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-17T21:05:54Z"
+      "checkedAt": "2026-12-18T00:26:51Z"
     }
   ],
   "partial": false,
   "articles": [
+    {
+      "id": "bce335492d705ab7",
+      "title": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
+      "url": "https://www.skysports.com/football/live-blog/11670/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "publishedAt": "2026-12-17T22:58:00Z",
+      "source": "Sky Sports"
+    },
     {
       "id": "7f90661fa1cd5226",
       "title": "'My job is to give everything!' - Timber eager to win more at Arsenal after signing new contract",
