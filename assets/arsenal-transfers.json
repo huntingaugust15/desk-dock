@@ -1,20 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T12:28:39Z",
+  "generatedAt": "2026-12-18T17:50:27Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-18T12:28:39Z"
+      "checkedAt": "2026-12-18T17:50:27Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-18T12:28:39Z"
+      "checkedAt": "2026-12-18T17:50:27Z"
     }
   ],
   "partial": false,
   "articles": [
+    {
+      "id": "1698c354f70b5679",
+      "title": "Arteta on January opportunities as Leipzig rule out Nusa exit",
+      "url": "https://arseblog.news/2026/12/arteta-on-january-opportunities-as-leipzig-rule-out-nusa-exit/",
+      "publishedAt": "2026-12-18T15:26:21Z",
+      "source": "Arseblog"
+    },
+    {
+      "id": "22ee77d9ce38df71",
+      "title": "'Talks are going on!' - Arteta confirms Odegaard contract conversations",
+      "url": "https://www.skysports.com/watch/video/13625341/arsenal-latest-mikel-arteta-confirms-new-martin-odegaard-contract-talks",
+      "publishedAt": "2026-12-18T15:05:00Z",
+      "source": "Sky Sports"
+    },
     {
       "id": "bce335492d705ab7",
       "title": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
