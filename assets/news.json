@@ -1,144 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T17:50:26Z",
-  "contentUpdatedAt": "2026-12-18T17:50:26Z",
+  "generatedAt": "2026-12-18T21:50:18Z",
+  "contentUpdatedAt": "2026-12-18T21:50:18Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-18T17:50:26Z",
+      "lastSuccess": "2026-12-18T21:50:18Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-18T17:50:26Z",
+      "lastSuccess": "2026-12-18T21:50:18Z",
       "ok": true
     }
   ],
   "articles": [
-    {
-      "id": "6118e3a23879e5a1",
-      "title": "瞄準模型合併與效能退化診斷，Appier 三篇論文獲學術會議 ICLR 肯定",
-      "url": "https://technews.tw/2026/12/18/three-appier-papers-accepted-to-iclr/",
-      "publishedAt": "2026-12-18T10:24:20Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6118e3a23879e5a1",
-      "related": []
-    },
-    {
-      "id": "2fbbb9f940212dea",
-      "title": "黃循財重申續調查 Megaspeed 案，確保新加坡經商信譽",
-      "url": "https://finance.technews.tw/2026/12/18/megaspeed-investigation-singapore-business-reputation/",
-      "publishedAt": "2026-12-18T09:50:23Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2fbbb9f940212dea",
-      "related": []
-    },
-    {
-      "id": "43dff5823476ae1e",
-      "title": "央行：美資料中心建置趨緩但不致停擺，AI 風險三管道牽動股市",
-      "url": "https://finance.technews.tw/2026/12/18/central-bank-us-datacenter-slowdown-ai-risks-stock-market/",
-      "publishedAt": "2026-12-18T09:20:37Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "43dff5823476ae1e",
-      "related": []
-    },
-    {
-      "id": "a09ccfae40f01806",
-      "title": "中國機器人將採實名制，明年 2 月實施「一機一碼」",
-      "url": "https://technews.tw/2026/12/18/china-to-require-real-name-registration-for-robots-with-unique-ids-for-each-unit/",
-      "publishedAt": "2026-12-18T09:00:48Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "a09ccfae40f01806",
-      "related": []
-    },
-    {
-      "id": "181146637d31a1fa",
-      "title": "如果 AI 有意識，該不該給它權利？Anthropic 討論 Claude 的道德地位",
-      "url": "https://technews.tw/2026/12/18/anthropic-debates-whether-ai-chatbot-might-deserve-rights/",
-      "publishedAt": "2026-12-18T08:50:58Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "181146637d31a1fa",
-      "related": []
-    },
-    {
-      "id": "dc3c94708518783d",
-      "title": "繼核三後核二也送審，台灣核電重啟再邁一步",
-      "url": "https://technews.tw/2026/12/18/taiwan-nuclear-restart-maanshan-chinshan-review/",
-      "publishedAt": "2026-12-18T08:50:43Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "dc3c94708518783d",
-      "related": []
-    },
-    {
-      "id": "c4ad5ac31037c6a1",
-      "title": "OpenAI 首款 Apple Watch 版 ChatGPT App 登場，手腕上直接語音呼叫 Dots",
-      "url": "https://technews.tw/2026/12/18/openai-first-apple-watch-app-live/",
-      "publishedAt": "2026-12-18T08:40:29Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c4ad5ac31037c6a1",
-      "related": []
-    },
-    {
-      "id": "6fc34190a30e78a7",
-      "title": "華電網看好 AI 基建、後量子資安帶動 2027 年營收成長",
-      "url": "https://finance.technews.tw/2026/12/18/hwacom-ai-pqc/",
-      "publishedAt": "2026-12-18T08:21:01Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6fc34190a30e78a7",
-      "related": []
-    },
-    {
-      "id": "bcdb9984e03b8268",
-      "title": "三星今年可望重返全球 DRAM 營收龍頭，市占率估達 38%",
-      "url": "https://technews.tw/2026/12/18/samsung-forecast-to-reclaim-no-1-spot-in-global-dram-market-in-2026/",
-      "publishedAt": "2026-12-18T08:20:36Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "bcdb9984e03b8268",
-      "related": []
-    },
-    {
-      "id": "68cfca8af4794a0d",
-      "title": "說話取代打字，Claude 桌面版新增「快速撰寫」功能",
-      "url": "https://technews.tw/2026/12/18/talk-instead-of-type-with-claude-in-more-apps-and-languages/",
-      "publishedAt": "2026-12-18T08:14:43Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "68cfca8af4794a0d",
-      "related": []
-    },
-    {
-      "id": "a98834fd7e55eb69",
-      "title": "川普政府再推核能監管改革，擬取消沿用數十年輻射防護原則",
-      "url": "https://technews.tw/2026/12/18/trump-nuclear-regulatory-reforms-scrap-radiation-protection/",
-      "publishedAt": "2026-12-18T07:41:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "a98834fd7e55eb69",
-      "related": []
-    },
-    {
-      "id": "6c765235a2447f05",
-      "title": "假面試成資安破口，1Password 揭露遭駭始末",
-      "url": "https://infosecu.technews.tw/2026/12/18/1password/",
-      "publishedAt": "2026-12-18T07:16:35Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6c765235a2447f05",
-      "related": []
-    },
     {
       "id": "14f33e4d51f3e5fb",
       "title": "名錶品牌OMEGA線上商店漏洞被濫用，外洩2017至2021年下單客戶個資",
@@ -190,6 +70,76 @@
       "related": []
     },
     {
+      "id": "ea9c8f362e3a3548",
+      "title": "OpenAI 首款硬體甜甜圈造型 AI 喇叭延至最快 2027 年 3 月，並加入企業應用",
+      "url": "https://ccc.technews.tw/2026/12/18/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "publishedAt": "2026-12-18T02:30:25Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "ea9c8f362e3a3548",
+      "related": []
+    },
+    {
+      "id": "74ba65f18407026f",
+      "title": "iPhone 18 模型機曝光，傳取消相機凸台設計",
+      "url": "https://technews.tw/2026/12/18/iphone-18-dummy/",
+      "publishedAt": "2026-12-18T02:30:21Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "74ba65f18407026f",
+      "related": []
+    },
+    {
+      "id": "93164832019c6fbd",
+      "title": "OpenAI、甲骨文天然氣管線全票獲批，BE 股價大漲逾 10%",
+      "url": "https://technews.tw/2026/12/18/openai-oracle-gas-pipeline-approved-be-stock-surges/",
+      "publishedAt": "2026-12-18T02:26:21Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "93164832019c6fbd",
+      "related": []
+    },
+    {
+      "id": "c5cbcbba8922625b",
+      "title": "美光砸 250 億美元在紐約州 Marcy 建首座美國 HBM 先進封裝基地，並與 Wolfspeed 簽 6 億美元協議",
+      "url": "https://technews.tw/2026/12/18/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory/",
+      "publishedAt": "2026-12-18T02:25:39Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "c5cbcbba8922625b",
+      "related": []
+    },
+    {
+      "id": "8d6bd7a9c993f137",
+      "title": "imec 展示 3D NAND 快閃記憶體先進高壓元件，滿足資料儲存與 AI 成長需求",
+      "url": "https://technews.tw/2026/12/18/imec-demonstrates-advanced-high-voltage-devices-for-3d-nand-flash-memory/",
+      "publishedAt": "2026-12-18T02:20:37Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "8d6bd7a9c993f137",
+      "related": []
+    },
+    {
+      "id": "e77c50e44cf6baa7",
+      "title": "長鑫存儲斥資 26 億港元入股中興通訊約 3%，中國晶片供應鏈綁得更緊",
+      "url": "https://technews.tw/2026/12/18/chinas-cxmt-to-buy-3-percent-stake-in-telecom-supplier-zte/",
+      "publishedAt": "2026-12-18T02:15:07Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "e77c50e44cf6baa7",
+      "related": []
+    },
+    {
+      "id": "7b1d6c0d15e2df7c",
+      "title": "Google 搜尋新限制！未登入用戶看 30 筆結果就卡關，衝擊 SEO 工具",
+      "url": "https://technews.tw/2026/12/18/google-search-enforces-login-requirement-after-30-results/",
+      "publishedAt": "2026-12-18T02:14:34Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "7b1d6c0d15e2df7c",
+      "related": []
+    },
+    {
       "id": "cdac155a8213c115",
       "title": "Node.js 26解析JSON有重大漏洞，遠端攻擊者無須登入就能使應用程式當機",
       "url": "https://www.ithome.com.tw/news/181462",
@@ -207,6 +157,66 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "14c0bb840c8c7cb7",
+      "related": []
+    },
+    {
+      "id": "286d58ecd82c824e",
+      "title": "首款 Max 機型走入歷史，蘋果停止 iPhone XS Max 維修服務",
+      "url": "https://technews.tw/2026/12/18/iphone-xs-max-obsolete/",
+      "publishedAt": "2026-12-18T02:11:32Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "286d58ecd82c824e",
+      "related": []
+    },
+    {
+      "id": "e20dcc1905ffbdcf",
+      "title": "Meta 強攻企業級 AI 市場，預計 2027 上半年推出「Muse 企業版」",
+      "url": "https://technews.tw/2026/12/18/meta-enterprise-ai-strategy/",
+      "publishedAt": "2026-12-18T02:10:10Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "e20dcc1905ffbdcf",
+      "related": []
+    },
+    {
+      "id": "caedb5a3b088411a",
+      "title": "記憶體現貨價格修正，SK 海力士郭魯正澄清：AI 記憶體景氣尚未反轉",
+      "url": "https://finance.technews.tw/2026/12/18/sk-hynix-clarifies-ai-memory-market-has-not-yet-turned-around/",
+      "publishedAt": "2026-12-18T02:00:19Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "caedb5a3b088411a",
+      "related": []
+    },
+    {
+      "id": "94ed0213447faef9",
+      "title": "Gogoro 轉型交出成績單，2026 銷量增長 20%",
+      "url": "https://technews.tw/2026/12/18/gogoro-2026-report/",
+      "publishedAt": "2026-12-18T01:58:22Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "94ed0213447faef9",
+      "related": []
+    },
+    {
+      "id": "924d2145ca29d03b",
+      "title": "分析師：英特爾 14A 製程仍朝 2028 年量產目標前進，晶圓代工業務維持穩健",
+      "url": "https://technews.tw/2026/12/18/intel-ceo-lip-bu-tans-execution-is-leading-to-intact-foundry-business-performance/",
+      "publishedAt": "2026-12-18T01:55:25Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "924d2145ca29d03b",
+      "related": []
+    },
+    {
+      "id": "4d71ba8854d7a5fd",
+      "title": "AIT 密電爆台灣淪 AI 晶片走私樞紐，12 億美元輝達 Blackwell Ultra 恐流入中國",
+      "url": "https://technews.tw/2026/12/18/us-telegram-taiwan-ai-chip-smuggling-hub/",
+      "publishedAt": "2026-12-18T01:50:22Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "4d71ba8854d7a5fd",
       "related": []
     },
     {
