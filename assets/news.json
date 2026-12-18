@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T05:49:56Z",
-  "contentUpdatedAt": "2026-12-18T05:49:56Z",
+  "generatedAt": "2026-12-18T12:28:38Z",
+  "contentUpdatedAt": "2026-12-18T12:28:38Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-18T05:49:56Z",
+      "lastSuccess": "2026-12-18T12:28:38Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-18T05:49:56Z",
+      "lastSuccess": "2026-12-18T12:28:38Z",
       "ok": true
     }
   ],
@@ -31,7 +31,7 @@
     },
     {
       "id": "61332c2dc6d04c6a",
-      "title": "美國CISA警告思科、Fortinet、Veeam、SAP等22個漏洞遭積極利用",
+      "title": "美國CISA警告22個漏洞遭積極利用，涵蓋思科、Fortinet、Veeam、SAP等廠商的產品",
       "url": "https://www.ithome.com.tw/news/181468",
       "publishedAt": "2026-12-18T04:12:22Z",
       "sourceId": "ithome",
@@ -270,33 +270,33 @@
       "related": []
     },
     {
-      "id": "f155363719ccc49c",
-      "title": "日本高絲線上美容諮詢服務被駭，外洩超過5000筆用戶個資及3000筆影像資料",
-      "url": "https://www.ithome.com.tw/news/181470",
-      "publishedAt": "2026-12-17T17:12:51Z",
+      "id": "cef184e4b1a8cca4",
+      "title": "臺灣電子支票明年7月試營運、10月正式上線，加速企業票據作業無紙化",
+      "url": "https://www.ithome.com.tw/news/181484",
+      "publishedAt": "2026-12-17T22:12:44Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "f155363719ccc49c",
+      "clusterId": "cef184e4b1a8cca4",
       "related": []
     },
     {
-      "id": "edb7e3cd86d4ebee",
-      "title": "Go 1.28改善平行編譯機制，建置速度提升約20%",
-      "url": "https://www.ithome.com.tw/news/181467",
-      "publishedAt": "2026-12-17T17:12:24Z",
+      "id": "72f24bbc3dd98e5e",
+      "title": "AI耗水不能只看資料中心冷卻用水，新衡量方法揭露發電耗水占比高達7成",
+      "url": "https://www.ithome.com.tw/news/181483",
+      "publishedAt": "2026-12-17T22:12:34Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "edb7e3cd86d4ebee",
+      "clusterId": "72f24bbc3dd98e5e",
       "related": []
     },
     {
-      "id": "f985a2a9314c52ec",
-      "title": "研究：美國資料中心專用天然氣發電計畫增76%，逾8成有設備資訊的計畫採用較低效率發電技術",
-      "url": "https://www.ithome.com.tw/news/181455",
-      "publishedAt": "2026-12-16T22:12:54Z",
+      "id": "6175326357f5cc23",
+      "title": "TeamT5解析2026亞太資安威脅，AI加快攻擊，IT與電信供應鏈成跳板",
+      "url": "https://www.ithome.com.tw/news/181485",
+      "publishedAt": "2026-12-17T22:12:06Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "f985a2a9314c52ec",
+      "clusterId": "6175326357f5cc23",
       "related": []
     }
   ]
