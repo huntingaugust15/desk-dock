@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T06:52:52Z",
+  "generatedAt": "2026-12-19T13:05:08Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-19T06:52:52Z"
+      "checkedAt": "2026-12-19T13:05:08Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-19T06:52:52Z"
+      "checkedAt": "2026-12-19T13:05:08Z"
     }
   ],
   "partial": false,
@@ -27,13 +27,6 @@
       "title": "'Talks are going on!' - Arteta confirms Odegaard contract conversations",
       "url": "https://www.skysports.com/watch/video/13625341/arsenal-latest-mikel-arteta-confirms-new-martin-odegaard-contract-talks",
       "publishedAt": "2026-12-18T15:05:00Z",
-      "source": "Sky Sports"
-    },
-    {
-      "id": "bce335492d705ab7",
-      "title": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
-      "url": "https://www.skysports.com/football/live-blog/11670/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "publishedAt": "2026-12-17T22:58:00Z",
       "source": "Sky Sports"
     },
     {
