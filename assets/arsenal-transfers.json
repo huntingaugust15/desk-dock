@@ -1,20 +1,27 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T20:28:24Z",
+  "generatedAt": "2026-12-19T23:23:19Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-19T20:28:24Z"
+      "checkedAt": "2026-12-19T23:23:19Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-19T20:28:24Z"
+      "checkedAt": "2026-12-19T23:23:19Z"
     }
   ],
   "partial": false,
   "articles": [
+    {
+      "id": "6a63fe5469e2a5bc",
+      "title": "Papers: Man Utd and Arsenal in race to sign Watkins",
+      "url": "https://www.skysports.com/football/news/11670/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
+      "publishedAt": "2026-12-19T22:30:00Z",
+      "source": "Sky Sports"
+    },
     {
       "id": "1698c354f70b5679",
       "title": "Arteta on January opportunities as Leipzig rule out Nusa exit",
