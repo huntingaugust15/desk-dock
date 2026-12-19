@@ -1,24 +1,124 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T17:33:04Z",
-  "contentUpdatedAt": "2026-12-19T17:33:04Z",
+  "generatedAt": "2026-12-19T20:28:21Z",
+  "contentUpdatedAt": "2026-12-19T20:28:21Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-19T17:33:04Z",
+      "lastSuccess": "2026-12-19T20:28:21Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-19T17:33:04Z",
+      "lastSuccess": "2026-12-19T20:28:21Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "1097a279e8aee05d",
+      "title": "AI 比價成購物新常態，零售商面臨顧客跳槽危機",
+      "url": "https://technews.tw/2026/12/19/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals/",
+      "publishedAt": "2026-12-19T08:30:31Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "1097a279e8aee05d",
+      "related": []
+    },
+    {
+      "id": "d8fa537e75999d39",
+      "title": "〈大衛像〉都已經 500 歲了，為何 Netflix 電影拿來開玩笑還會被告？",
+      "url": "https://technews.tw/2026/12/19/why-is-netflix-being-sued-over-jokes-about-michelangelo-david/",
+      "publishedAt": "2026-12-19T08:00:51Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "d8fa537e75999d39",
+      "related": []
+    },
+    {
+      "id": "1a3ad43998bd4ae5",
+      "title": "同問題換個語言問 AI，耗電量可能差上百倍",
+      "url": "https://technews.tw/2026/12/19/ask-ai-the-same-question-in-another-language-and-its-energy-use-can-soar/",
+      "publishedAt": "2026-12-19T07:55:48Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "1a3ad43998bd4ae5",
+      "related": []
+    },
+    {
+      "id": "8e8bd74051cf7cfc",
+      "title": "叫 AI 一次做完常後悔？OpenAI 工程師分享五步驟心法：先做原型再分段實作",
+      "url": "https://technews.tw/2026/12/19/ai-development-practical-insights/",
+      "publishedAt": "2026-12-19T07:30:23Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "8e8bd74051cf7cfc",
+      "related": []
+    },
+    {
+      "id": "fe5e1c1876f2e6fb",
+      "title": "Google 一年狂推四款第八代 TPU：改採封裝、記憶體升級，為何牽動台灣供應鏈？",
+      "url": "https://finance.technews.tw/2026/12/19/why-google-tpus-getting-smaller-ai-agent-era/",
+      "publishedAt": "2026-12-19T06:00:28Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "fe5e1c1876f2e6fb",
+      "related": []
+    },
+    {
+      "id": "ab0e93143ef2aea9",
+      "title": "AI 4 秒可追平 500 萬字著作，知名作家喬普拉：未來價值將從內容轉向可信度",
+      "url": "https://technews.tw/2026/12/19/ai-epoch-writing-value/",
+      "publishedAt": "2026-12-19T05:30:17Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "ab0e93143ef2aea9",
+      "related": []
+    },
+    {
+      "id": "68e7914c99640bb2",
+      "title": "緯創豪砸 223 億元擴大全球 AI 布局，訂單能見度直達 2028 年",
+      "url": "https://finance.technews.tw/2026/12/19/wistron-splashes-nt22-3-billion-to-expand-global-ai-footprint/",
+      "publishedAt": "2026-12-19T05:00:56Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "68e7914c99640bb2",
+      "related": []
+    },
+    {
+      "id": "1d3463838fdbaff9",
+      "title": "AI 揭露密碼學弱點、NSA 催促後量子遷移，EE Times：晶片硬體信任根恐成瓶頸",
+      "url": "https://infosecu.technews.tw/2026/12/19/ai-crypto-vulnerabilities-nsa-post-quantum-migration-ee-times-hardware-root-trust-bottleneck/",
+      "publishedAt": "2026-12-19T04:30:48Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "1d3463838fdbaff9",
+      "related": []
+    },
+    {
+      "id": "671dfced9700af29",
+      "title": "Anthropic 市值突破 2 兆美元！納入那斯達克 100 指數再添成長動能",
+      "url": "https://finance.technews.tw/2026/12/19/anthropics-market-cap-surpasses-2-trillion/",
+      "publishedAt": "2026-12-19T03:45:47Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "671dfced9700af29",
+      "related": []
+    },
+    {
+      "id": "bb9cb908ceec41b6",
+      "title": "OpenAI 語音操控電腦功能 Skydive 推 Windows 版，Plus 用戶每週免費試用一小時",
+      "url": "https://technews.tw/2026/12/19/openai-skydive-windows-plus-users-free-trial/",
+      "publishedAt": "2026-12-19T03:15:07Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "bb9cb908ceec41b6",
+      "related": []
+    },
     {
       "id": "908cb054a3ae64fd",
       "title": "安碁資訊分析AI如何改變資安檢測能力",
@@ -27,116 +127,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "908cb054a3ae64fd",
-      "related": []
-    },
-    {
-      "id": "0ef8b71825677719",
-      "title": "十款 AI 皮膚癌檢測 App 實測，沒有一款能同時通過準確度門檻",
-      "url": "https://technews.tw/2026/12/19/stop-trusting-ai-dermatology-apps/",
-      "publishedAt": "2026-12-18T16:00:59Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "0ef8b71825677719",
-      "related": []
-    },
-    {
-      "id": "6118e3a23879e5a1",
-      "title": "瞄準模型合併與效能退化診斷，Appier 三篇論文獲學術會議 ICLR 肯定",
-      "url": "https://technews.tw/2026/12/18/three-appier-papers-accepted-to-iclr/",
-      "publishedAt": "2026-12-18T10:24:20Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6118e3a23879e5a1",
-      "related": []
-    },
-    {
-      "id": "2fbbb9f940212dea",
-      "title": "黃循財重申續調查 Megaspeed 案，確保新加坡經商信譽",
-      "url": "https://finance.technews.tw/2026/12/18/megaspeed-investigation-singapore-business-reputation/",
-      "publishedAt": "2026-12-18T09:50:23Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2fbbb9f940212dea",
-      "related": []
-    },
-    {
-      "id": "43dff5823476ae1e",
-      "title": "央行：美資料中心建置趨緩但不致停擺，AI 風險三管道牽動股市",
-      "url": "https://finance.technews.tw/2026/12/18/central-bank-us-datacenter-slowdown-ai-risks-stock-market/",
-      "publishedAt": "2026-12-18T09:20:37Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "43dff5823476ae1e",
-      "related": []
-    },
-    {
-      "id": "a09ccfae40f01806",
-      "title": "中國機器人將採實名制，明年 2 月實施「一機一碼」",
-      "url": "https://technews.tw/2026/12/18/china-to-require-real-name-registration-for-robots-with-unique-ids-for-each-unit/",
-      "publishedAt": "2026-12-18T09:00:48Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "a09ccfae40f01806",
-      "related": []
-    },
-    {
-      "id": "181146637d31a1fa",
-      "title": "如果 AI 有意識，該不該給它權利？Anthropic 討論 Claude 的道德地位",
-      "url": "https://technews.tw/2026/12/18/anthropic-debates-whether-ai-chatbot-might-deserve-rights/",
-      "publishedAt": "2026-12-18T08:50:58Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "181146637d31a1fa",
-      "related": []
-    },
-    {
-      "id": "dc3c94708518783d",
-      "title": "繼核三後核二也送審，台灣核電重啟再邁一步",
-      "url": "https://technews.tw/2026/12/18/taiwan-nuclear-restart-maanshan-chinshan-review/",
-      "publishedAt": "2026-12-18T08:50:43Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "dc3c94708518783d",
-      "related": []
-    },
-    {
-      "id": "c4ad5ac31037c6a1",
-      "title": "OpenAI 首款 Apple Watch 版 ChatGPT App 登場，手腕上直接語音呼叫 Dots",
-      "url": "https://technews.tw/2026/12/18/openai-first-apple-watch-app-live/",
-      "publishedAt": "2026-12-18T08:40:29Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c4ad5ac31037c6a1",
-      "related": []
-    },
-    {
-      "id": "6fc34190a30e78a7",
-      "title": "華電網看好 AI 基建、後量子資安帶動 2027 年營收成長",
-      "url": "https://finance.technews.tw/2026/12/18/hwacom-ai-pqc/",
-      "publishedAt": "2026-12-18T08:21:01Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6fc34190a30e78a7",
-      "related": []
-    },
-    {
-      "id": "bcdb9984e03b8268",
-      "title": "三星今年可望重返全球 DRAM 營收龍頭，市占率估達 38%",
-      "url": "https://technews.tw/2026/12/18/samsung-forecast-to-reclaim-no-1-spot-in-global-dram-market-in-2026/",
-      "publishedAt": "2026-12-18T08:20:36Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "bcdb9984e03b8268",
-      "related": []
-    },
-    {
-      "id": "68cfca8af4794a0d",
-      "title": "說話取代打字，Claude 桌面版新增「快速撰寫」功能",
-      "url": "https://technews.tw/2026/12/18/talk-instead-of-type-with-claude-in-more-apps-and-languages/",
-      "publishedAt": "2026-12-18T08:14:43Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "68cfca8af4794a0d",
       "related": []
     },
     {
