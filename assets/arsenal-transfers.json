@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T08:43:41Z",
+  "generatedAt": "2026-12-21T18:50:31Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-21T08:43:41Z"
+      "checkedAt": "2026-12-21T18:50:31Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-21T08:43:41Z"
+      "checkedAt": "2026-12-21T18:50:31Z"
     }
   ],
   "partial": false,
@@ -41,27 +41,6 @@
       "title": "'My job is to give everything!' - Timber eager to win more at Arsenal after signing new contract",
       "url": "https://www.skysports.com/watch/video/13625045/jurrien-timber-eager-to-win-more-at-arsenal",
       "publishedAt": "2026-12-17T18:51:00Z",
-      "source": "Sky Sports"
-    },
-    {
-      "id": "7b67a10cdf26d3d8",
-      "title": "Arsenal transfer latest: Why are Gunners interested in Leipzig's Nusa?",
-      "url": "https://www.skysports.com/watch/video/13624576/antonio-nusa-why-are-arsenal-interested-in-leipzig-winger",
-      "publishedAt": "2026-12-16T19:22:00Z",
-      "source": "Sky Sports"
-    },
-    {
-      "id": "0fd0cae2c00177e7",
-      "title": "Rashford to Arsenal?! O'Hara makes surprise transfer claim",
-      "url": "https://www.skysports.com/watch/video/13624429/marcus-rashford-to-arsenal-jamie-ohara-makes-surprise-transfer-claim",
-      "publishedAt": "2026-12-16T11:48:00Z",
-      "source": "Sky Sports"
-    },
-    {
-      "id": "a1b60b3004457d1f",
-      "title": "'We're not at our top yet' - Timber signs new Arsenal contract",
-      "url": "https://www.skysports.com/football/news/11670/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners",
-      "publishedAt": "2026-12-16T10:00:00Z",
       "source": "Sky Sports"
     },
     {
