@@ -1,27 +1,147 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T01:57:34Z",
-  "contentUpdatedAt": "2026-12-21T01:57:34Z",
+  "generatedAt": "2026-12-21T08:43:41Z",
+  "contentUpdatedAt": "2026-12-21T08:43:41Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-21T01:57:34Z",
+      "lastSuccess": "2026-12-21T08:43:41Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-21T01:57:34Z",
+      "lastSuccess": "2026-12-21T08:43:41Z",
       "ok": true
     }
   ],
   "articles": [
     {
+      "id": "0a89fbe76c65e2b7",
+      "title": "AWS首度揭露與自主AI代理攻擊交手的情況，用戶外洩憑證是入侵受害組織主要管道",
+      "url": "https://www.ithome.com.tw/news/181502",
+      "publishedAt": "2026-12-21T04:12:28Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "0a89fbe76c65e2b7",
+      "related": []
+    },
+    {
+      "id": "1cfccf495b54db05",
+      "title": "Google開源程式碼圖譜工具SpannerCG，AI程式開發代理人Token用量最多減半",
+      "url": "https://www.ithome.com.tw/news/181494",
+      "publishedAt": "2026-12-21T04:12:16Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "1cfccf495b54db05",
+      "related": []
+    },
+    {
+      "id": "1e865ca75f0b93ea",
+      "title": "Acronis修補cPanel與WHM備份外掛程式兩個已遭實際利用的權限提升漏洞",
+      "url": "https://www.ithome.com.tw/news/181504",
+      "publishedAt": "2026-12-21T04:12:11Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "1e865ca75f0b93ea",
+      "related": []
+    },
+    {
+      "id": "0da8e1736053c006",
+      "title": "OpenAI揭AI動態漏洞利用新手法，過去難以利用的記憶體安全漏洞恐面臨更高風險",
+      "url": "https://www.ithome.com.tw/news/181505",
+      "publishedAt": "2026-12-21T04:12:10Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "0da8e1736053c006",
+      "related": []
+    },
+    {
+      "id": "3e38075ae619d4f3",
+      "title": "微軟揭露Azure儲存大規模服務中斷原因，內部安全掃描觸發主機代理程式潛藏缺陷",
+      "url": "https://www.ithome.com.tw/news/181501",
+      "publishedAt": "2026-12-21T03:12:57Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "3e38075ae619d4f3",
+      "related": []
+    },
+    {
+      "id": "28eb93494a2978c5",
+      "title": "Google Search限制桌機版未登入使用者僅能瀏覽前3頁搜尋結果",
+      "url": "https://www.ithome.com.tw/news/181499",
+      "publishedAt": "2026-12-21T03:12:54Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "28eb93494a2978c5",
+      "related": []
+    },
+    {
+      "id": "dc082188f6dfa10a",
+      "title": "日本國產AI模型計畫首度交出成果，瞄準實體AI及機器人市場",
+      "url": "https://www.ithome.com.tw/news/181498",
+      "publishedAt": "2026-12-21T03:12:50Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "dc082188f6dfa10a",
+      "related": []
+    },
+    {
+      "id": "86d49007147aa11e",
+      "title": "國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清",
+      "url": "https://www.ithome.com.tw/news/181500",
+      "publishedAt": "2026-12-21T03:12:02Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "86d49007147aa11e",
+      "related": []
+    },
+    {
+      "id": "68eb69ab3a3b480c",
+      "title": "Meta發表本地端模型Muse Glimmer 1.5，效能媲美數千億參數模型",
+      "url": "https://www.ithome.com.tw/news/181496",
+      "publishedAt": "2026-12-21T02:12:48Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "68eb69ab3a3b480c",
+      "related": []
+    },
+    {
+      "id": "ef3aa074ebe413d8",
+      "title": "Google為Chrome 159修補16個漏洞，其中包含FileAPI重大弱點",
+      "url": "https://www.ithome.com.tw/news/181495",
+      "publishedAt": "2026-12-21T02:12:31Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "ef3aa074ebe413d8",
+      "related": []
+    },
+    {
+      "id": "a67f8c06e22c7516",
+      "title": "Google發表Gemini Helium，效能超越才推出1個月的Hydrogen",
+      "url": "https://www.ithome.com.tw/news/181497",
+      "publishedAt": "2026-12-21T02:12:15Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "a67f8c06e22c7516",
+      "related": []
+    },
+    {
+      "id": "9c8862ca36fbfbb9",
+      "title": "Anthropic開源程式語言Rattle，盼以形式化驗證因應AI時代的軟體安全挑戰",
+      "url": "https://www.ithome.com.tw/news/181492",
+      "publishedAt": "2026-12-21T02:12:02Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "9c8862ca36fbfbb9",
+      "related": []
+    },
+    {
       "id": "b31537f44ac993a8",
-      "title": "AI加劇傳統密碼技術遭破解的風險，微軟提前兩年部署後量子密碼學",
+      "title": "AI加劇傳統密碼學技術遭破解的風險，微軟提前兩年部署後量子密碼學",
       "url": "https://www.ithome.com.tw/news/181491",
       "publishedAt": "2026-12-21T01:12:28Z",
       "sourceId": "ithome",
@@ -47,36 +167,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "43c879531bbc2c05",
-      "related": []
-    },
-    {
-      "id": "215c939305715a9d",
-      "title": "Linux eBPF獨立安全稽核發現25項問題，16項高風險問題全數在上游完成修補",
-      "url": "https://www.ithome.com.tw/news/181461",
-      "publishedAt": "2026-12-21T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "215c939305715a9d",
-      "related": []
-    },
-    {
-      "id": "11be9b442c87ab36",
-      "title": "歐盟網路安全局示警防火牆遭駭風險，駭客利用零時差漏洞竄改防火牆規則並植入後門",
-      "url": "https://www.ithome.com.tw/news/181435",
-      "publishedAt": "2026-12-21T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "11be9b442c87ab36",
-      "related": []
-    },
-    {
-      "id": "b4721a11a3264716",
-      "title": "資安治理平臺業者Vanta併購Pillar Security，強化AI代理安全測試與執行階段防護能力",
-      "url": "https://www.ithome.com.tw/news/181300",
-      "publishedAt": "2026-12-21T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "b4721a11a3264716",
       "related": []
     },
     {
@@ -197,96 +287,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "51b5b259ef56acf0",
-      "related": []
-    },
-    {
-      "id": "908cb054a3ae64fd",
-      "title": "安碁資訊分析AI如何改變資安檢測能力",
-      "url": "https://www.ithome.com.tw/news/181489",
-      "publishedAt": "2026-12-18T18:12:38Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "908cb054a3ae64fd",
-      "related": []
-    },
-    {
-      "id": "14f33e4d51f3e5fb",
-      "title": "名錶品牌OMEGA線上商店漏洞被濫用，外洩2017至2021年下單客戶個資",
-      "url": "https://www.ithome.com.tw/news/181469",
-      "publishedAt": "2026-12-18T04:12:54Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "14f33e4d51f3e5fb",
-      "related": []
-    },
-    {
-      "id": "61332c2dc6d04c6a",
-      "title": "美國CISA警告22個漏洞遭積極利用，涵蓋思科、Fortinet、Veeam、SAP等廠商的產品",
-      "url": "https://www.ithome.com.tw/news/181468",
-      "publishedAt": "2026-12-18T04:12:22Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "61332c2dc6d04c6a",
-      "related": []
-    },
-    {
-      "id": "c32702a6a5a990f3",
-      "title": "Anthropic強化Claude語音功能，支援跨App寫作及以語音交付任務",
-      "url": "https://www.ithome.com.tw/news/181466",
-      "publishedAt": "2026-12-18T03:12:57Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "c32702a6a5a990f3",
-      "related": []
-    },
-    {
-      "id": "d6b130f465aead1d",
-      "title": "Mistral公布和Nvidia合作的Mistral 5 NemoChonks模型家族，規模小但效能強大",
-      "url": "https://www.ithome.com.tw/news/181464",
-      "publishedAt": "2026-12-18T03:12:49Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "d6b130f465aead1d",
-      "related": []
-    },
-    {
-      "id": "e6aaf112f584ff0b",
-      "title": "PHP發布關鍵安全更新，修補存在逾20年的Apache元件重大漏洞",
-      "url": "https://www.ithome.com.tw/news/181465",
-      "publishedAt": "2026-12-18T03:12:38Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "e6aaf112f584ff0b",
-      "related": []
-    },
-    {
-      "id": "cdac155a8213c115",
-      "title": "Node.js 26解析JSON有重大漏洞，遠端攻擊者無須登入就能使應用程式當機",
-      "url": "https://www.ithome.com.tw/news/181462",
-      "publishedAt": "2026-12-18T02:12:30Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "cdac155a8213c115",
-      "related": []
-    },
-    {
-      "id": "14c0bb840c8c7cb7",
-      "title": "MITRE公布2026年CWE Top 25最危險軟體弱點，首度將漏洞利用指標KEV與EPSS納入排名計算公式",
-      "url": "https://www.ithome.com.tw/news/181487",
-      "publishedAt": "2026-12-18T02:12:03Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "14c0bb840c8c7cb7",
-      "related": []
-    },
-    {
-      "id": "1f272b803cf88ec1",
-      "title": "大同、和泰、寬宏藝術、台智雲揭露資安事故",
-      "url": "https://www.ithome.com.tw/news/181460",
-      "publishedAt": "2026-12-18T01:12:37Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "1f272b803cf88ec1",
       "related": []
     }
   ]

@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T01:57:34Z",
+  "generatedAt": "2026-12-21T08:43:41Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-21T01:57:34Z"
+      "checkedAt": "2026-12-21T08:43:41Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-21T01:57:34Z"
+      "checkedAt": "2026-12-21T08:43:41Z"
     }
   ],
   "partial": false,
@@ -55,6 +55,13 @@
       "title": "Rashford to Arsenal?! O'Hara makes surprise transfer claim",
       "url": "https://www.skysports.com/watch/video/13624429/marcus-rashford-to-arsenal-jamie-ohara-makes-surprise-transfer-claim",
       "publishedAt": "2026-12-16T11:48:00Z",
+      "source": "Sky Sports"
+    },
+    {
+      "id": "a1b60b3004457d1f",
+      "title": "'We're not at our top yet' - Timber signs new Arsenal contract",
+      "url": "https://www.skysports.com/football/news/11670/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners",
+      "publishedAt": "2026-12-16T10:00:00Z",
       "source": "Sky Sports"
     },
     {
