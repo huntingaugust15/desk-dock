@@ -1,24 +1,54 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T18:50:31Z",
-  "contentUpdatedAt": "2026-12-21T18:50:31Z",
+  "generatedAt": "2026-12-22T01:17:19Z",
+  "contentUpdatedAt": "2026-12-22T01:17:19Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-21T18:50:31Z",
+      "lastSuccess": "2026-12-22T01:17:19Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-21T18:50:31Z",
+      "lastSuccess": "2026-12-22T01:17:19Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "c38d441f38cd5812",
+      "title": "Palo Alto Networks併購Clutch Security，擴大身分安全布局，強化AI代理的身分識別及存取權限控管",
+      "url": "https://www.ithome.com.tw/news/181509",
+      "publishedAt": "2026-12-22T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "c38d441f38cd5812",
+      "related": []
+    },
+    {
+      "id": "2ffd2035926884bd",
+      "title": "法國700家超市冷凍、冷藏系統遭駭，歐盟制裁伊朗網軍及3名軍方人員",
+      "url": "https://www.ithome.com.tw/news/181493",
+      "publishedAt": "2026-12-22T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "2ffd2035926884bd",
+      "related": []
+    },
+    {
+      "id": "109f083ca3ca31f0",
+      "title": "分析2027年資安威脅發展趨勢，Check Point點出AI加速漏洞利用、AI代理治理缺口與資料竄改風險",
+      "url": "https://www.ithome.com.tw/news/181490",
+      "publishedAt": "2026-12-22T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "109f083ca3ca31f0",
+      "related": []
+    },
     {
       "id": "0a89fbe76c65e2b7",
       "title": "AWS首度揭露與自主AI代理攻擊交手的情況，用戶外洩憑證是入侵受害組織主要管道",
@@ -57,36 +87,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "0da8e1736053c006",
-      "related": []
-    },
-    {
-      "id": "3e38075ae619d4f3",
-      "title": "微軟揭露Azure儲存大規模服務中斷原因，內部安全掃描觸發主機代理程式潛藏缺陷",
-      "url": "https://www.ithome.com.tw/news/181501",
-      "publishedAt": "2026-12-21T03:12:57Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "3e38075ae619d4f3",
-      "related": []
-    },
-    {
-      "id": "28eb93494a2978c5",
-      "title": "Google Search限制桌機版未登入使用者僅能瀏覽前3頁搜尋結果",
-      "url": "https://www.ithome.com.tw/news/181499",
-      "publishedAt": "2026-12-21T03:12:54Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "28eb93494a2978c5",
-      "related": []
-    },
-    {
-      "id": "86d49007147aa11e",
-      "title": "國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清",
-      "url": "https://www.ithome.com.tw/news/181500",
-      "publishedAt": "2026-12-21T03:12:02Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "86d49007147aa11e",
       "related": []
     },
     {
