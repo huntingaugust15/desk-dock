@@ -1,24 +1,154 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T07:53:57Z",
-  "contentUpdatedAt": "2026-12-22T07:53:57Z",
+  "generatedAt": "2026-12-22T15:45:26Z",
+  "contentUpdatedAt": "2026-12-22T15:45:26Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-22T07:53:57Z",
+      "lastSuccess": "2026-12-22T15:45:26Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-22T07:53:57Z",
+      "lastSuccess": "2026-12-22T15:45:26Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "81e6f69d27d39500",
+      "title": "免回電腦也能管 AI 代理，Google 推出 Android 與 iOS 版 Antigravity 原生 App",
+      "url": "https://technews.tw/2026/12/22/google-antigravity-mobile-remote-ai-agents/",
+      "publishedAt": "2026-12-22T07:20:51Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "81e6f69d27d39500",
+      "related": []
+    },
+    {
+      "id": "b81c15174b085bdd",
+      "title": "家登精密花壇大樓動土，提升半導體與航太供應鏈韌性",
+      "url": "https://finance.technews.tw/2026/12/22/groundbreaking-for-gudeng-precisions-huatan-building/",
+      "publishedAt": "2026-12-22T07:20:05Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b81c15174b085bdd",
+      "related": []
+    },
+    {
+      "id": "38fd0c10132398d2",
+      "title": "黃仁勳回鍋首受訪談國安角色，稱遵守出口管制只是第一步",
+      "url": "https://infosecu.technews.tw/2026/12/22/jensen-huang-national-security-export-controls/",
+      "publishedAt": "2026-12-22T07:10:49Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "38fd0c10132398d2",
+      "related": []
+    },
+    {
+      "id": "480ed1ee0b7693c8",
+      "title": "盧超群看好 2027 年半導體景氣，DRAM 缺貨恐延續至 2029 年",
+      "url": "https://finance.technews.tw/2026/12/22/dram-shortage-may-persist-until-2029/",
+      "publishedAt": "2026-12-22T07:10:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "480ed1ee0b7693c8",
+      "related": []
+    },
+    {
+      "id": "0d2255cc2b6f5afe",
+      "title": "Citadel 看淡 AI 應驗、今逆勢翻多：AI 代理看大好",
+      "url": "https://finance.technews.tw/2026/12/22/citadel-%e7%9c%8b%e6%b7%a1-ai-%e6%87%89%e9%a9%97%e3%80%81%e4%bb%8a%e9%80%86%e5%8b%a2%e7%bf%bb%e5%a4%9a%ef%bc%9aai-%e4%bb%a3%e7%90%86%e7%9c%8b%e5%a4%a7%e5%a5%bd/",
+      "publishedAt": "2026-12-22T07:00:07Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "0d2255cc2b6f5afe",
+      "related": []
+    },
+    {
+      "id": "e33c6a56a930c4b8",
+      "title": "黃仁勳籲用免費 AI 防駭 CPO 出貨、Vera Rubin量產",
+      "url": "https://infosecu.technews.tw/2026/12/22/jensen-huang-urges-use-of-free-ai-tools-for-cybersecurity/",
+      "publishedAt": "2026-12-22T06:40:00Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "e33c6a56a930c4b8",
+      "related": []
+    },
+    {
+      "id": "afba009ef1014aca",
+      "title": "AI 網路升級推動網通 ASIC Chiplet 化，高速互連、先進封裝需求升溫",
+      "url": "https://technews.tw/2026/12/22/ai-network-upgrade-networking-asic-chiplet-high-speed-interconnect-advanced-packaging/",
+      "publishedAt": "2026-12-22T06:35:33Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "afba009ef1014aca",
+      "related": []
+    },
+    {
+      "id": "ac9852978ee91654",
+      "title": "美國會通過最嚴晶片管制法案，重點一次看",
+      "url": "https://finance.technews.tw/2026/12/22/us-congress-passes-strictest-chip-control-bill/",
+      "publishedAt": "2026-12-22T06:20:05Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "ac9852978ee91654",
+      "related": []
+    },
+    {
+      "id": "9b7a881a06753a87",
+      "title": "Google 雲端發文認 AI 搜尋侵蝕點擊遭急刪，官方歸咎編輯疏失滅火",
+      "url": "https://technews.tw/2026/12/22/google-admits-ai-search-traffic-decline/",
+      "publishedAt": "2026-12-22T06:10:30Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "9b7a881a06753a87",
+      "related": []
+    },
+    {
+      "id": "11ac5a466e7db6d6",
+      "title": "EFF 推出免費開源擴充功能「Just the Links」，移除搜尋頂端 AI 摘要並保留實用功能",
+      "url": "https://technews.tw/2026/12/22/eff-open-source-extension-google-bing-pure-link-search/",
+      "publishedAt": "2026-12-22T06:00:45Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "11ac5a466e7db6d6",
+      "related": []
+    },
+    {
+      "id": "7261e3e03a27c907",
+      "title": "OpenAI 今年發表 51 款模型近每週一款，最新兩款僅限申請獲選客戶",
+      "url": "https://technews.tw/2026/12/22/openai-released-51-ai-models-this-year-nearly-one-a-week/",
+      "publishedAt": "2026-12-22T05:50:13Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "7261e3e03a27c907",
+      "related": []
+    },
+    {
+      "id": "75bc7fe550efc4ec",
+      "title": "Agility 躋身大摩人型機器人百強 股價飆創掛牌高",
+      "url": "https://finance.technews.tw/2026/12/22/agility-joins-morgan-stanley-top-100-humanoid-robotics-list-as-shares-hit-record-highs/",
+      "publishedAt": "2026-12-22T05:40:15Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "75bc7fe550efc4ec",
+      "related": []
+    },
+    {
+      "id": "a7f56073313dae66",
+      "title": "輝達 130 億美元併購 Hugging Face 添變數，美重量級參議員籲司法部出手阻擋",
+      "url": "https://technews.tw/2026/12/22/nvidia-hugging-face-acquisition-blocked-us-senators/",
+      "publishedAt": "2026-12-22T05:30:25Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "a7f56073313dae66",
+      "related": []
+    },
     {
       "id": "6d92c8715ed6ea36",
       "title": "OpenAI推出GPT-6.2 Cyber，強化自主漏洞探索及修補能力",
@@ -41,7 +171,7 @@
     },
     {
       "id": "92614856525bc3bf",
-      "title": "Broadcom修補VMware平臺13個漏洞，包含涉及攻擊者可能突破虛擬機器隔離的重大漏洞",
+      "title": "Broadcom修補VMware平臺13個漏洞，涉及可能讓攻擊者突破虛擬機器隔離的重大漏洞",
       "url": "https://www.ithome.com.tw/news/181551",
       "publishedAt": "2026-12-22T04:12:35Z",
       "sourceId": "ithome",
@@ -61,7 +191,7 @@
     },
     {
       "id": "d2b5f599d8b7287b",
-      "title": "雀巢證實遭駭，外洩資料可能涉及逾百萬個帳號",
+      "title": "雀巢證實遭駭，外洩資料可能包含逾百萬組電子郵件地址",
       "url": "https://www.ithome.com.tw/news/181556",
       "publishedAt": "2026-12-22T04:12:22Z",
       "sourceId": "ithome",
@@ -87,26 +217,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "adca6293e16166a8",
-      "related": []
-    },
-    {
-      "id": "1edd43433f133044",
-      "title": "中國囤積 343 台浸沒式 DUV 曝光機！ASML 維修服務若斷，36 個月產線停擺",
-      "url": "https://finance.technews.tw/2026/12/22/httpstranslate-google-comslzh-twtlentext%e4%b8%ad%e5%9c%8b%e5%9b%a4%e7%a9%8d-343-%e5%8f%b0%e6%b5%b8%e6%b2%92%e5%bc%8f-duv-%e6%9b%9d%e5%85%89%e6%a9%9foptranslatetextchina-sto/",
-      "publishedAt": "2026-12-22T03:30:49Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "1edd43433f133044",
-      "related": []
-    },
-    {
-      "id": "9a64838bf966226f",
-      "title": "華爾街日報：輝達靠東南亞業者大賺中國算力商機",
-      "url": "https://technews.tw/2026/12/22/wsj-nvidia-southeast-asia-china-computing-power/",
-      "publishedAt": "2026-12-22T03:20:42Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "9a64838bf966226f",
       "related": []
     },
     {
@@ -150,76 +260,6 @@
       "related": []
     },
     {
-      "id": "5722bd31c38c18b0",
-      "title": "美光未與中國客戶簽署長約，2027 財年中國營收占比降至個位數",
-      "url": "https://finance.technews.tw/2026/12/22/micron-says-it-has-no-long-term-supply-deals-with-china-based-customers/",
-      "publishedAt": "2026-12-22T03:10:20Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5722bd31c38c18b0",
-      "related": []
-    },
-    {
-      "id": "7e8f588c1707ef76",
-      "title": "中國記憶體廠 2027 年進軍全球，長鑫擴產 HBM 受 EUV 限制考驗、長江存儲拚 NAND 龍頭",
-      "url": "https://technews.tw/2026/12/22/chinas-memory-chip-makers-will-take-on-the-world-in-2027/",
-      "publishedAt": "2026-12-22T03:00:43Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "7e8f588c1707ef76",
-      "related": []
-    },
-    {
-      "id": "708a77c98f47addd",
-      "title": "新加坡擴大 Megaspeed 調查，再納三家公司",
-      "url": "https://technews.tw/2026/12/22/singapore-expands-megaspeed-investigation-three-companies/",
-      "publishedAt": "2026-12-22T02:50:46Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "708a77c98f47addd",
-      "related": []
-    },
-    {
-      "id": "5e6d8ed5c2cd457d",
-      "title": "輝達、亞馬遜等科技巨頭搶聘能源交易員，Anthropic 開最高 48.5 萬美元年薪",
-      "url": "https://finance.technews.tw/2026/12/22/nvidia-amazon-and-other-tech-firms-hire-energy-traders-for-ai/",
-      "publishedAt": "2026-12-22T02:40:49Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5e6d8ed5c2cd457d",
-      "related": []
-    },
-    {
-      "id": "73a80d2c0734f334",
-      "title": "黃仁勳年終致信 NVIDIA 全體員工！坦言讓大家失望了，承諾重新贏回信任",
-      "url": "https://finance.technews.tw/2026/12/22/jensen-huangs-year-end-letter-to-all-nvidia-employees/",
-      "publishedAt": "2026-12-22T02:40:41Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "73a80d2c0734f334",
-      "related": []
-    },
-    {
-      "id": "11f32262ec8c7d35",
-      "title": "亞馬遜攜 X-energy 規劃建置 12 座 SMR，朝 5 GW 核能目標邁進",
-      "url": "https://technews.tw/2026/12/22/amazon-x-energy-third-nuclear-project-5gw-goal/",
-      "publishedAt": "2026-12-22T02:23:06Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "11f32262ec8c7d35",
-      "related": []
-    },
-    {
-      "id": "d916db057627e82e",
-      "title": "美國會變天 華爾街看好明年太陽能股有望翻身",
-      "url": "https://finance.technews.tw/2026/12/22/us-political-shift-wall-street-bullish-solar-stocks-rebound/",
-      "publishedAt": "2026-12-22T02:20:59Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d916db057627e82e",
-      "related": []
-    },
-    {
       "id": "c4251dc41d58d600",
       "title": "Akamai旗下Guardicore技術環境遭未經授權存取，已通知客戶並展開調查",
       "url": "https://www.ithome.com.tw/news/181544",
@@ -230,53 +270,33 @@
       "related": []
     },
     {
-      "id": "2f499676a75f8e65",
-      "title": "印度國營銀行遭駭，逾9億盧比遭非法移轉，警方調查指向OTP及交易核准機制",
-      "url": "https://www.ithome.com.tw/news/181543",
-      "publishedAt": "2026-12-22T02:12:10Z",
+      "id": "67427bec3279b097",
+      "title": "現行數位身分驗證機制難以因應AI代理人，英學者建議建立專屬代理授權機制",
+      "url": "https://www.ithome.com.tw/news/181576",
+      "publishedAt": "2026-12-21T21:12:56Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "2f499676a75f8e65",
+      "clusterId": "67427bec3279b097",
       "related": []
     },
     {
-      "id": "f36c095996e30f19",
-      "title": "歐盟與英國再延電動車關稅，盼減輕車廠負擔",
-      "url": "https://technews.tw/2026/12/22/eu-uk-delay-ev-tariffs-ease-automakers-burden/",
-      "publishedAt": "2026-12-22T02:10:14Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f36c095996e30f19",
-      "related": []
-    },
-    {
-      "id": "2a5730aa03df88fc",
-      "title": "當科技執法會移動？德州小城考慮自動駕駛巡邏警車",
-      "url": "https://technews.tw/2026/12/22/automated-drive-police-car/",
-      "publishedAt": "2026-12-22T02:04:10Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2a5730aa03df88fc",
-      "related": []
-    },
-    {
-      "id": "c9783df5da3f66dc",
-      "title": "跨平臺多媒體函式庫SDL 3.6進入Beta測試，GPU API新增WebGPU及OpenXR支援",
-      "url": "https://www.ithome.com.tw/news/181540",
-      "publishedAt": "2026-12-22T01:12:58Z",
+      "id": "26fc45d79614b968",
+      "title": "兩家波蘭能源業者遭網攻，Orlen一度中斷油庫出貨，Tauron傳客戶個資疑外洩",
+      "url": "https://www.ithome.com.tw/news/181579",
+      "publishedAt": "2026-12-21T21:12:41Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "c9783df5da3f66dc",
+      "clusterId": "26fc45d79614b968",
       "related": []
     },
     {
-      "id": "28c8eba1ded08e70",
-      "title": "Anthropic推出Claude 5.6，強化空間推理及科研安全限制",
-      "url": "https://www.ithome.com.tw/news/181542",
-      "publishedAt": "2026-12-22T01:12:20Z",
+      "id": "45433cbc9c9a1760",
+      "title": "疑似與中國利益一致的ARTEX攻擊行動鎖定美國半導體與媒體機構，濫用高權限帳密滲透企業",
+      "url": "https://www.ithome.com.tw/news/181575",
+      "publishedAt": "2026-12-21T21:12:39Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "28c8eba1ded08e70",
+      "clusterId": "45433cbc9c9a1760",
       "related": []
     }
   ]
