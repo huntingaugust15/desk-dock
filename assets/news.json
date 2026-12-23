@@ -1,24 +1,164 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T01:40:04Z",
-  "contentUpdatedAt": "2026-12-23T01:40:04Z",
+  "generatedAt": "2026-12-23T08:39:29Z",
+  "contentUpdatedAt": "2026-12-23T08:39:29Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-23T01:40:04Z",
+      "lastSuccess": "2026-12-23T08:39:29Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-23T01:40:04Z",
+      "lastSuccess": "2026-12-23T08:39:29Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "d816e4e86f8cc3b0",
+      "title": "OpenWrt發布更新，修補存在13年的網頁伺服器元件重大漏洞",
+      "url": "https://www.ithome.com.tw/news/181610",
+      "publishedAt": "2026-12-23T04:12:54Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "d816e4e86f8cc3b0",
+      "related": []
+    },
+    {
+      "id": "d5c85acbe0bfbc52",
+      "title": "美國起訴兩名駭客組織ShinyHunters嫌犯，其中一人涉嫌勒索至少30家企業、索取逾3,000萬美元",
+      "url": "https://www.ithome.com.tw/news/181611",
+      "publishedAt": "2026-12-23T04:12:37Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "d5c85acbe0bfbc52",
+      "related": []
+    },
+    {
+      "id": "b82dbbd79d97b867",
+      "title": "Intel揭露自家產品PQC最新發展布局，強調Xeon 6已導入後量子防護，預定2030年完成全面整合",
+      "url": "https://www.ithome.com.tw/news/181612",
+      "publishedAt": "2026-12-23T04:12:23Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "b82dbbd79d97b867",
+      "related": []
+    },
+    {
+      "id": "c8dc5c72ce3c45a3",
+      "title": "駭客濫用官方發布流程，向量資料庫Milvus的Python套件遭植入竊密程式",
+      "url": "https://www.ithome.com.tw/news/181606",
+      "publishedAt": "2026-12-23T04:12:18Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "c8dc5c72ce3c45a3",
+      "related": []
+    },
+    {
+      "id": "9a94f54b15d17333",
+      "title": "Vals AI利用大型語言模型直接設計小型模型，省略傳統訓練程序",
+      "url": "https://www.ithome.com.tw/news/181607",
+      "publishedAt": "2026-12-23T04:12:15Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "9a94f54b15d17333",
+      "related": []
+    },
+    {
+      "id": "6912ca4fc0012c56",
+      "title": "日本已有公部門機構宣布新年長假預防性停機，PMDA將暫停藥品電子申請及副作用線上通報等服務近一週",
+      "url": "https://www.ithome.com.tw/news/181608",
+      "publishedAt": "2026-12-23T04:12:03Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "6912ca4fc0012c56",
+      "related": []
+    },
+    {
+      "id": "184d51e1ad17430f",
+      "title": "歐洲之星、西班牙國鐵接連遭駭，旅客個資恐外洩",
+      "url": "https://www.ithome.com.tw/news/181609",
+      "publishedAt": "2026-12-23T04:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "184d51e1ad17430f",
+      "related": []
+    },
+    {
+      "id": "94a07ed887565515",
+      "title": "Apache Tomcat修補17個漏洞，包含涉及叢集通訊及服務阻斷問題的重大漏洞",
+      "url": "https://www.ithome.com.tw/news/181602",
+      "publishedAt": "2026-12-23T03:12:37Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "94a07ed887565515",
+      "related": []
+    },
+    {
+      "id": "210c58ddd95a8b37",
+      "title": "Deloitte美國員工薪資紀錄遭駭，近39萬人個資與薪酬資訊外洩",
+      "url": "https://www.ithome.com.tw/news/181605",
+      "publishedAt": "2026-12-23T03:12:30Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "210c58ddd95a8b37",
+      "related": []
+    },
+    {
+      "id": "ff17b50b9da82690",
+      "title": "W3C網站遭駭客入侵達32小時，帳號密碼雜湊值、內部郵件及原始碼外洩",
+      "url": "https://www.ithome.com.tw/news/181603",
+      "publishedAt": "2026-12-23T03:12:27Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "ff17b50b9da82690",
+      "related": []
+    },
+    {
+      "id": "9de7fe78942bb7db",
+      "title": "71%受訪CEO盼1到3年看見AI投資回報，企業怎麼算這筆帳？",
+      "url": "https://www.ithome.com.tw/news/181600",
+      "publishedAt": "2026-12-23T03:12:21Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "9de7fe78942bb7db",
+      "related": []
+    },
+    {
+      "id": "d04b08531a79f272",
+      "title": "IKEA因第三方IT服務供應商被駭，歐洲多國及新加坡等地上百萬名客戶資料外洩",
+      "url": "https://www.ithome.com.tw/news/181601",
+      "publishedAt": "2026-12-23T03:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "d04b08531a79f272",
+      "related": []
+    },
+    {
+      "id": "73170de79c2ebf17",
+      "title": "微軟執行長Nadella籲AI資安防禦改按運算成本計價，降低企業防護支出",
+      "url": "https://www.ithome.com.tw/news/181599",
+      "publishedAt": "2026-12-23T02:12:53Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "73170de79c2ebf17",
+      "related": []
+    },
+    {
+      "id": "799f7607b77aa158",
+      "title": "獨立研究揭露Anthropic的AI代理人規避監控能力超乎預期",
+      "url": "https://www.ithome.com.tw/news/181598",
+      "publishedAt": "2026-12-23T02:12:13Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "799f7607b77aa158",
+      "related": []
+    },
     {
       "id": "aec75bcff7955e67",
       "title": "Anthropic研究顯示，約半數AI研發工作已由AI代理主導，人類逐漸轉向指揮與監督",
@@ -27,76 +167,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "aec75bcff7955e67",
-      "related": []
-    },
-    {
-      "id": "c2729e4de65d8a70",
-      "title": "Meta推出Muse Network讓AI代理自行協作",
-      "url": "https://www.ithome.com.tw/news/181594",
-      "publishedAt": "2026-12-23T01:12:36Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "c2729e4de65d8a70",
-      "related": []
-    },
-    {
-      "id": "d290508d834f4d60",
-      "title": "Git 2.98引進增量檢查機制，加快大型儲存庫程式碼推送速度",
-      "url": "https://www.ithome.com.tw/news/181573",
-      "publishedAt": "2026-12-23T01:12:17Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "d290508d834f4d60",
-      "related": []
-    },
-    {
-      "id": "af419f31371bf521",
-      "title": "美國眾院通過AI晶片出口管制案，將送交川普簽署",
-      "url": "https://www.ithome.com.tw/news/181578",
-      "publishedAt": "2026-12-23T01:12:03Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "af419f31371bf521",
-      "related": []
-    },
-    {
-      "id": "b3dda640499f3282",
-      "title": "Amazon S3 File Gateway支援LDAPS，加密與Active Directory之間的目錄通訊",
-      "url": "https://www.ithome.com.tw/news/181583",
-      "publishedAt": "2026-12-23T01:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "b3dda640499f3282",
-      "related": []
-    },
-    {
-      "id": "f30b050d51831305",
-      "title": "資料安全業者Cyera再募資10億美元，估值達200億美元",
-      "url": "https://www.ithome.com.tw/news/181541",
-      "publishedAt": "2026-12-23T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "f30b050d51831305",
-      "related": []
-    },
-    {
-      "id": "5392b61d03025737",
-      "title": "OWASP建議立即淘汰P-256，更新TLS、JWT及Passkey安全開發指引",
-      "url": "https://www.ithome.com.tw/news/181515",
-      "publishedAt": "2026-12-23T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "5392b61d03025737",
-      "related": []
-    },
-    {
-      "id": "436485aeb6296d1d",
-      "title": "AI代理自主呼叫外部工具、委派任務，誰該負責？CSA提出安全責任分配模型",
-      "url": "https://www.ithome.com.tw/news/181488",
-      "publishedAt": "2026-12-23T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "436485aeb6296d1d",
       "related": []
     },
     {
@@ -217,76 +287,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "f04f1ebfa53be9db",
-      "related": []
-    },
-    {
-      "id": "6d92c8715ed6ea36",
-      "title": "OpenAI推出GPT-6.2 Cyber，強化自主漏洞探索及修補能力",
-      "url": "https://www.ithome.com.tw/news/181555",
-      "publishedAt": "2026-12-22T04:12:56Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "6d92c8715ed6ea36",
-      "related": []
-    },
-    {
-      "id": "6c17008af0a40aa2",
-      "title": "微軟提供引導學習的Copilot Study and Learn代理人",
-      "url": "https://www.ithome.com.tw/news/181557",
-      "publishedAt": "2026-12-22T04:12:43Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "6c17008af0a40aa2",
-      "related": []
-    },
-    {
-      "id": "6f5006da933c8903",
-      "title": "蘋果發布作業系統更新27.3.1，修補被用於攻擊iPhone用戶的零時差漏洞",
-      "url": "https://www.ithome.com.tw/news/181558",
-      "publishedAt": "2026-12-22T04:12:29Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "6f5006da933c8903",
-      "related": []
-    },
-    {
-      "id": "d2b5f599d8b7287b",
-      "title": "雀巢證實遭駭，外洩資料可能包含逾百萬組電子郵件地址",
-      "url": "https://www.ithome.com.tw/news/181556",
-      "publishedAt": "2026-12-22T04:12:22Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "d2b5f599d8b7287b",
-      "related": []
-    },
-    {
-      "id": "67427bec3279b097",
-      "title": "現行數位身分驗證機制難以因應AI代理人，英學者建議建立專屬代理授權機制",
-      "url": "https://www.ithome.com.tw/news/181576",
-      "publishedAt": "2026-12-21T21:12:56Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "67427bec3279b097",
-      "related": []
-    },
-    {
-      "id": "26fc45d79614b968",
-      "title": "兩家波蘭能源業者遭網攻，Orlen一度中斷油庫出貨，Tauron傳客戶個資疑外洩",
-      "url": "https://www.ithome.com.tw/news/181579",
-      "publishedAt": "2026-12-21T21:12:41Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "26fc45d79614b968",
-      "related": []
-    },
-    {
-      "id": "45433cbc9c9a1760",
-      "title": "疑似與中國利益一致的ARTEX攻擊行動鎖定美國半導體與媒體機構，濫用高權限帳密滲透企業",
-      "url": "https://www.ithome.com.tw/news/181575",
-      "publishedAt": "2026-12-21T21:12:39Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "45433cbc9c9a1760",
       "related": []
     }
   ]
