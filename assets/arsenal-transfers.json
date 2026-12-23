@@ -1,20 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T08:39:30Z",
+  "generatedAt": "2026-12-23T16:28:16Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-23T08:39:30Z"
+      "checkedAt": "2026-12-23T16:28:16Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-23T08:39:30Z"
+      "checkedAt": "2026-12-23T16:28:16Z"
     }
   ],
   "partial": false,
   "articles": [
+    {
+      "id": "16efd2a26cd074ec",
+      "title": "Arteta on keeping Mosquera, recalling Nwaneri, Hincapie deal & Havertz contract",
+      "url": "https://arseblog.news/2026/12/arteta-on-keeping-mosquera-recalling-nwaneri-hincapie-deal-havertz-contract/",
+      "publishedAt": "2026-12-23T15:59:16Z",
+      "source": "Arseblog"
+    },
+    {
+      "id": "b704ac052c582b16",
+      "title": "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
+      "url": "https://www.skysports.com/football/news/11670/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons",
+      "publishedAt": "2026-12-23T14:55:00Z",
+      "source": "Sky Sports"
+    },
     {
       "id": "b44e5fb31c243c71",
       "title": "Every Premier League club's January transfer plans revealed",
@@ -41,13 +55,6 @@
       "title": "'Talks are going on!' - Arteta confirms Odegaard contract conversations",
       "url": "https://www.skysports.com/watch/video/13625341/arsenal-latest-mikel-arteta-confirms-new-martin-odegaard-contract-talks",
       "publishedAt": "2026-12-18T15:05:00Z",
-      "source": "Sky Sports"
-    },
-    {
-      "id": "7f90661fa1cd5226",
-      "title": "'My job is to give everything!' - Timber eager to win more at Arsenal after signing new contract",
-      "url": "https://www.skysports.com/watch/video/13625045/jurrien-timber-eager-to-win-more-at-arsenal",
-      "publishedAt": "2026-12-17T18:51:00Z",
       "source": "Sky Sports"
     },
     {
