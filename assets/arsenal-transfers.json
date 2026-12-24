@@ -1,20 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T08:40:24Z",
+  "generatedAt": "2026-12-24T16:20:17Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-24T08:40:24Z"
+      "checkedAt": "2026-12-24T16:20:17Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-24T08:40:24Z"
+      "checkedAt": "2026-12-24T16:20:17Z"
     }
   ],
   "partial": false,
   "articles": [
+    {
+      "id": "19b27537a2216dc9",
+      "title": "Merson: Vini Jr signing would be box office!",
+      "url": "https://www.skysports.com/watch/video/13627261/arsenal-signing-vini-jnr-would-be-box-office-says-paul-merson",
+      "publishedAt": "2026-12-24T12:28:00Z",
+      "source": "Sky Sports"
+    },
+    {
+      "id": "5403e4420de20b1e",
+      "title": "Arsenal latest: Vini Jr or Nusa? Who would be the better signing?",
+      "url": "https://www.skysports.com/football/live-blog/11670/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "publishedAt": "2026-12-24T12:20:00Z",
+      "source": "Sky Sports"
+    },
     {
       "id": "16efd2a26cd074ec",
       "title": "Arteta on keeping Mosquera, recalling Nwaneri, Hincapie deal & Havertz contract",
@@ -37,25 +51,11 @@
       "source": "Sky Sports"
     },
     {
-      "id": "6a63fe5469e2a5bc",
-      "title": "Papers: Man Utd and Arsenal in race to sign Watkins",
-      "url": "https://www.skysports.com/football/news/11670/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
-      "publishedAt": "2026-12-19T22:30:00Z",
-      "source": "Sky Sports"
-    },
-    {
       "id": "1698c354f70b5679",
       "title": "Arteta on January opportunities as Leipzig rule out Nusa exit",
       "url": "https://arseblog.news/2026/12/arteta-on-january-opportunities-as-leipzig-rule-out-nusa-exit/",
       "publishedAt": "2026-12-18T15:26:21Z",
       "source": "Arseblog"
-    },
-    {
-      "id": "22ee77d9ce38df71",
-      "title": "'Talks are going on!' - Arteta confirms Odegaard contract conversations",
-      "url": "https://www.skysports.com/watch/video/13625341/arsenal-latest-mikel-arteta-confirms-new-martin-odegaard-contract-talks",
-      "publishedAt": "2026-12-18T15:05:00Z",
-      "source": "Sky Sports"
     },
     {
       "id": "338bb7d56c0e54cf",
