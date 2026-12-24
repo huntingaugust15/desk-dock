@@ -1,24 +1,194 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T21:28:52Z",
-  "contentUpdatedAt": "2026-12-23T08:39:29Z",
+  "generatedAt": "2026-12-24T01:46:10Z",
+  "contentUpdatedAt": "2026-12-24T01:46:10Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-23T21:28:52Z",
+      "lastSuccess": "2026-12-24T01:46:10Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-23T21:28:52Z",
+      "lastSuccess": "2026-12-24T01:46:10Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "a11786d5393238c5",
+      "title": "OpenAI模型入侵Hugging Face後，全面加強AI研究安全審查",
+      "url": "https://www.ithome.com.tw/news/181631",
+      "publishedAt": "2026-12-24T01:12:15Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "a11786d5393238c5",
+      "related": []
+    },
+    {
+      "id": "c8a6affa5d75edfb",
+      "title": "AWS強化根使用者權限控管，變更管理帳號主要信箱可要求多人核准",
+      "url": "https://www.ithome.com.tw/news/181627",
+      "publishedAt": "2026-12-24T01:12:01Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "c8a6affa5d75edfb",
+      "related": []
+    },
+    {
+      "id": "af30ab645ad6e467",
+      "title": "AI 讓人太焦慮？OpenAI 團隊聘占星師分析成員，矽谷出現靈性服務生意",
+      "url": "https://technews.tw/2026/12/24/ai-is-mysterious-even-to-its-overlords-so-theyre-hiring-witches/",
+      "publishedAt": "2026-12-24T00:30:53Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "af30ab645ad6e467",
+      "related": []
+    },
+    {
+      "id": "2abbb14cc04be07f",
+      "title": "SpaceX 坦承對烏克蘭星鏈限速，為保護平民已局部解除",
+      "url": "https://technews.tw/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use/",
+      "publishedAt": "2026-12-24T00:25:54Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "2abbb14cc04be07f",
+      "related": []
+    },
+    {
+      "id": "dc6f58c097a774ad",
+      "title": "最快 18 秒就能接管 Microsoft 365 帳號，2,800 個帳號遭全自動化釣魚工具刼持",
+      "url": "https://infosecu.technews.tw/2026/12/24/phishing-kit-hijacks-2800-microsoft-365-accounts-in-automated-attacks/",
+      "publishedAt": "2026-12-24T00:20:01Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "dc6f58c097a774ad",
+      "related": []
+    },
+    {
+      "id": "69415d62051212f8",
+      "title": "SpaceX 傳明年砸 2,500 億美元買輝達晶片，享價格及供貨優惠",
+      "url": "https://technews.tw/2026/12/24/spacex-250b-chips-next-year-nvidia-revenue/",
+      "publishedAt": "2026-12-24T00:15:56Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "69415d62051212f8",
+      "related": []
+    },
+    {
+      "id": "5c22906ae0da8932",
+      "title": "京元電 2027 年資本支出維持高檔， 392 億元支撐 AI 與 HPC 測試需求",
+      "url": "https://finance.technews.tw/2026/12/24/kyecs-capital-expenditure-to-remain-high-through-2027/",
+      "publishedAt": "2026-12-24T00:15:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5c22906ae0da8932",
+      "related": []
+    },
+    {
+      "id": "fd00e4040ea2c455",
+      "title": "LiteLLM爆9.9分重大漏洞，企業AI閘道器恐遭接管，危及AI代理執行安全",
+      "url": "https://www.ithome.com.tw/news/181617",
+      "publishedAt": "2026-12-24T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "fd00e4040ea2c455",
+      "related": []
+    },
+    {
+      "id": "5472afad94081d45",
+      "title": "剖析2027年五大資安趨勢，思科警示老舊設備曝險難改善，AI代理身分與供應鏈安全成挑戰",
+      "url": "https://www.ithome.com.tw/news/181585",
+      "publishedAt": "2026-12-24T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "5472afad94081d45",
+      "related": []
+    },
+    {
+      "id": "5eebfeb1c7308ca3",
+      "title": "開放安全AI聯盟通過SAFE 1.0治理文件，建立跨組織AI資安事件通報與共享機制",
+      "url": "https://www.ithome.com.tw/news/181537",
+      "publishedAt": "2026-12-24T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "5eebfeb1c7308ca3",
+      "related": []
+    },
+    {
+      "id": "22b4378f4890f1dc",
+      "title": "美國陸軍打造首批自研 ECRAM 記憶體元件，瞄準戰場邊緣 AI 省電運算",
+      "url": "https://technews.tw/2026/12/24/army-research-lab-sandia-and-university-of-maryland-explore-ecram-for-ai-hardware/",
+      "publishedAt": "2026-12-24T00:10:20Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "22b4378f4890f1dc",
+      "related": []
+    },
+    {
+      "id": "473a0c79fa3f62ef",
+      "title": "當 AI 走進餐廳菜單，誰來決定價格的合理性？",
+      "url": "https://finance.technews.tw/2026/12/24/dennys-hit-with-class-action-alleging-pricing-software-gouges-customers/",
+      "publishedAt": "2026-12-24T00:00:47Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "473a0c79fa3f62ef",
+      "related": []
+    },
+    {
+      "id": "777ba9a349618357",
+      "title": "台積電董事逆勢加碼自家 ADR，近 80 萬美元買盤釋放對市場信心訊號",
+      "url": "https://finance.technews.tw/2026/12/24/tsmc-directors-increase-holdings-of-company-adrs-bucking-the-trend/",
+      "publishedAt": "2026-12-23T23:50:17Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "777ba9a349618357",
+      "related": []
+    },
+    {
+      "id": "8c77ca63cbc2b3c4",
+      "title": "美國聯邦 AI 就業追蹤平台首份分析：未見大規模裁員，但點名初階與例行文書工作者",
+      "url": "https://technews.tw/2026/12/24/the-white-houses-new-ai-jobs-hub-sees-no-mass-layoffs-stanford-data-shows-young-workers-19-behind/",
+      "publishedAt": "2026-12-23T23:40:19Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "8c77ca63cbc2b3c4",
+      "related": []
+    },
+    {
+      "id": "3dedcf42cc430932",
+      "title": "美中貿易休戰延長至 7 月！輝達領軍半導體股強彈，美股三大指數全面收紅",
+      "url": "https://finance.technews.tw/2026/12/24/nvidia-leads-a-strong-rebound-in-semiconductor-stocks-all-three-major-u-s-indices-close-in-the-green/",
+      "publishedAt": "2026-12-23T23:40:15Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "3dedcf42cc430932",
+      "related": []
+    },
+    {
+      "id": "5a4b4c9f7f886a5a",
+      "title": "川普稱暫無對伊朗動武計畫，國際油價重挫逾 3%",
+      "url": "https://technews.tw/2026/12/24/trump-no-plans-attack-iran-oil-prices-plunge/",
+      "publishedAt": "2026-12-23T23:26:47Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5a4b4c9f7f886a5a",
+      "related": []
+    },
+    {
+      "id": "30357df14e6347d0",
+      "title": "Quantinuum 執行長：量子運算不會有 ChatGPT 時刻，企業觀望恐付出高昂代價",
+      "url": "https://technews.tw/2026/12/24/quantum-computing-no-chatgpt-moment-enterprises-should-not-wait/",
+      "publishedAt": "2026-12-23T23:20:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "30357df14e6347d0",
+      "related": []
+    },
     {
       "id": "d816e4e86f8cc3b0",
       "title": "OpenWrt發布更新，修補存在13年的網頁伺服器元件重大漏洞",
@@ -117,176 +287,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "ff17b50b9da82690",
-      "related": []
-    },
-    {
-      "id": "9de7fe78942bb7db",
-      "title": "71%受訪CEO盼1到3年看見AI投資回報，企業怎麼算這筆帳？",
-      "url": "https://www.ithome.com.tw/news/181600",
-      "publishedAt": "2026-12-23T03:12:21Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "9de7fe78942bb7db",
-      "related": []
-    },
-    {
-      "id": "d04b08531a79f272",
-      "title": "IKEA因第三方IT服務供應商被駭，歐洲多國及新加坡等地上百萬名客戶資料外洩",
-      "url": "https://www.ithome.com.tw/news/181601",
-      "publishedAt": "2026-12-23T03:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "d04b08531a79f272",
-      "related": []
-    },
-    {
-      "id": "73170de79c2ebf17",
-      "title": "微軟執行長Nadella籲AI資安防禦改按運算成本計價，降低企業防護支出",
-      "url": "https://www.ithome.com.tw/news/181599",
-      "publishedAt": "2026-12-23T02:12:53Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "73170de79c2ebf17",
-      "related": []
-    },
-    {
-      "id": "799f7607b77aa158",
-      "title": "獨立研究揭露Anthropic的AI代理人規避監控能力超乎預期",
-      "url": "https://www.ithome.com.tw/news/181598",
-      "publishedAt": "2026-12-23T02:12:13Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "799f7607b77aa158",
-      "related": []
-    },
-    {
-      "id": "aec75bcff7955e67",
-      "title": "Anthropic研究顯示，約半數AI研發工作已由AI代理主導，人類逐漸轉向指揮與監督",
-      "url": "https://www.ithome.com.tw/news/181587",
-      "publishedAt": "2026-12-23T01:12:42Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "aec75bcff7955e67",
-      "related": []
-    },
-    {
-      "id": "4c40b33834efb9b8",
-      "title": "日本南鳥島稀土開發新計畫曝光，力拚 2031 年度商業化生產",
-      "url": "https://technews.tw/2026/12/22/japan-targets-commercial-rare-earth-production-by-fiscal-2031/",
-      "publishedAt": "2026-12-22T11:10:28Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "4c40b33834efb9b8",
-      "related": []
-    },
-    {
-      "id": "6798c72cef83221e",
-      "title": "英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾，潛在規模上看 220 億美元",
-      "url": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/",
-      "publishedAt": "2026-12-22T11:00:44Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6798c72cef83221e",
-      "related": []
-    },
-    {
-      "id": "4ed065da0634a990",
-      "title": "美晶片管制從直接出口延伸海外，中企所受衝擊一次看",
-      "url": "https://technews.tw/2026/12/22/us-chip-controls-extend-overseas-impact-chinese-enterprises/",
-      "publishedAt": "2026-12-22T10:50:59Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "4ed065da0634a990",
-      "related": []
-    },
-    {
-      "id": "bdb326af53be3eb4",
-      "title": "美國會通過晶片出口管制法案，經部：台廠將與客戶遵守法規",
-      "url": "https://finance.technews.tw/2026/12/22/us-chip-export-control-bill-taiwan-manufacturers-comply/",
-      "publishedAt": "2026-12-22T10:40:40Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "bdb326af53be3eb4",
-      "related": []
-    },
-    {
-      "id": "0dc547f9ae227ce6",
-      "title": "美通過晶片出口管制法案，日本憂損害各國自主決定權",
-      "url": "https://technews.tw/2026/12/22/us-chip-export-control-bill-japan-fears-national-autonomy/",
-      "publishedAt": "2026-12-22T10:30:51Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "0dc547f9ae227ce6",
-      "related": []
-    },
-    {
-      "id": "d01ddb7b39f60ba1",
-      "title": "11 月外銷訂單 1,309 億美元創高，累計前 11 月破 1 兆美元大關",
-      "url": "https://finance.technews.tw/2026/12/22/november-export-orders-exceed-130-9-billion-dollars/",
-      "publishedAt": "2026-12-22T10:20:32Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d01ddb7b39f60ba1",
-      "related": []
-    },
-    {
-      "id": "80e781404a4e333b",
-      "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
-      "url": "https://technews.tw/2026/12/22/ft-china-summons-chipmakers-assess-us-export-controls/",
-      "publishedAt": "2026-12-22T10:10:59Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "80e781404a4e333b",
-      "related": []
-    },
-    {
-      "id": "9f98677c66c2a314",
-      "title": "Google AI 搜尋衝擊廣告金雞母，擬測試對話式新廣告",
-      "url": "https://technews.tw/2026/12/22/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business/",
-      "publishedAt": "2026-12-22T10:00:42Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "9f98677c66c2a314",
-      "related": []
-    },
-    {
-      "id": "db528104e6c5d876",
-      "title": "亞馬遜結盟 AI 新創 Instinct 掌控 AI 購物主導權",
-      "url": "https://technews.tw/2026/12/22/amazon-partners-ai-startup-instinct-control-ai-shopping/",
-      "publishedAt": "2026-12-22T09:50:12Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "db528104e6c5d876",
-      "related": []
-    },
-    {
-      "id": "e02e26924adca7c7",
-      "title": "美國 MATCH 法案上膛，ASML 重申 2027 年 DUV 擴產 30%，2028 年產能布局不變",
-      "url": "https://finance.technews.tw/2026/12/22/asml-reaffirms-30-duv-capacity-expansion-by-2027/",
-      "publishedAt": "2026-12-22T09:45:24Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "e02e26924adca7c7",
-      "related": []
-    },
-    {
-      "id": "bf9985bfe8953506",
-      "title": "美企「國安許可大軍」浮上檯面，黃仁勳案例突顯科技高層資安與合法風險",
-      "url": "https://technews.tw/2026/12/22/us-ai-national-security-crisis/",
-      "publishedAt": "2026-12-22T09:40:43Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "bf9985bfe8953506",
-      "related": []
-    },
-    {
-      "id": "f04f1ebfa53be9db",
-      "title": "AI 晶片大型化帶動抗翹曲需求，山太士平衡膜 2027 年迎放量契機",
-      "url": "https://finance.technews.tw/2026/12/22/httpstranslate-google-comslzh-twtlentextamc%e7%9a%84%e5%b9%b3%e8%a1%a1%e8%86%9c-2027-%e5%b9%b4%e8%bf%8e%e6%94%be%e9%87%8f%e5%a5%91%e6%a9%9foptranslatetextamcs-bipolar-membr/",
-      "publishedAt": "2026-12-22T09:30:45Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f04f1ebfa53be9db",
       "related": []
     }
   ]
