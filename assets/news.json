@@ -1,24 +1,154 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T01:46:10Z",
-  "contentUpdatedAt": "2026-12-24T01:46:10Z",
+  "generatedAt": "2026-12-24T08:40:23Z",
+  "contentUpdatedAt": "2026-12-24T08:40:23Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-24T01:46:10Z",
+      "lastSuccess": "2026-12-24T08:40:23Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-24T01:46:10Z",
+      "lastSuccess": "2026-12-24T08:40:23Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "c4a829ca8b106345",
+      "title": "SAP擬收購AI企業規劃平臺新創Pigment，金額可能高達30億歐元",
+      "url": "https://www.ithome.com.tw/news/181645",
+      "publishedAt": "2026-12-24T04:12:59Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "c4a829ca8b106345",
+      "related": []
+    },
+    {
+      "id": "2939c17e33299783",
+      "title": "Palo Alto Networks併購Terra Security，迎戰AI自動化網攻",
+      "url": "https://www.ithome.com.tw/news/181642",
+      "publishedAt": "2026-12-24T04:12:55Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "2939c17e33299783",
+      "related": []
+    },
+    {
+      "id": "7cb43c14c2cd8899",
+      "title": "OpenAI推出支援全雙工視訊的模型GPT-Live-1.2",
+      "url": "https://www.ithome.com.tw/news/181641",
+      "publishedAt": "2026-12-24T04:12:37Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "7cb43c14c2cd8899",
+      "related": []
+    },
+    {
+      "id": "7e0868b588b16e80",
+      "title": "ServiceNow AI平臺沙箱逃逸漏洞已遭利用，攻擊者無須登入就可能執行任意程式碼",
+      "url": "https://www.ithome.com.tw/news/181640",
+      "publishedAt": "2026-12-24T04:12:23Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "7e0868b588b16e80",
+      "related": []
+    },
+    {
+      "id": "f2d48eca1daae9e8",
+      "title": "Unit 42與多所大學合作發現DNSSEC快取汙染漏洞，偽造回應可能通過驗證",
+      "url": "https://www.ithome.com.tw/news/181646",
+      "publishedAt": "2026-12-24T04:12:14Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "f2d48eca1daae9e8",
+      "related": []
+    },
+    {
+      "id": "ceae49da980853fa",
+      "title": "Google公布多代理人研究系統Model Specializer協助領域專家調校LLM",
+      "url": "https://www.ithome.com.tw/news/181647",
+      "publishedAt": "2026-12-24T04:12:09Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "ceae49da980853fa",
+      "related": []
+    },
+    {
+      "id": "a22e94a144b7ba01",
+      "title": "近萬項惡意AI技能湧入skills.sh平臺，攻擊者企圖搶占熱門排行榜散布竊資程式",
+      "url": "https://www.ithome.com.tw/news/181638",
+      "publishedAt": "2026-12-24T03:12:13Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "a22e94a144b7ba01",
+      "related": []
+    },
+    {
+      "id": "924207852daa3a5d",
+      "title": "Apricorn調查指出，美國企業能從備份完整還原資料比率降至41%，逾半只能取回部分資料",
+      "url": "https://www.ithome.com.tw/news/181639",
+      "publishedAt": "2026-12-24T03:12:02Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "924207852daa3a5d",
+      "related": []
+    },
+    {
+      "id": "f73dbdcb1b253d19",
+      "title": "Meta公布Muse Video 2、Muse Image 2模型，能以Muse建立和編輯影片與圖片",
+      "url": "https://www.ithome.com.tw/news/181636",
+      "publishedAt": "2026-12-24T02:12:54Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "f73dbdcb1b253d19",
+      "related": []
+    },
+    {
+      "id": "782d8d06fb5779ad",
+      "title": "美歐逾130家航太國防供應鏈遭鎖定，駭客透過AI大規模掃描JFrog Artifactory伺服器",
+      "url": "https://www.ithome.com.tw/news/181637",
+      "publishedAt": "2026-12-24T02:12:30Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "782d8d06fb5779ad",
+      "related": []
+    },
+    {
+      "id": "391166f27b046713",
+      "title": "Cloudflare揭露AI自動化網攻激增，資安事件應變求助量暴增3,000%",
+      "url": "https://www.ithome.com.tw/news/181635",
+      "publishedAt": "2026-12-24T02:12:12Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "391166f27b046713",
+      "related": []
+    },
+    {
+      "id": "16426326a653cc05",
+      "title": "揚秦、宜鼎、研華揭露資訊系統遭受攻擊",
+      "url": "https://www.ithome.com.tw/news/181634",
+      "publishedAt": "2026-12-24T02:12:07Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "16426326a653cc05",
+      "related": []
+    },
+    {
+      "id": "0c745729f24f28c4",
+      "title": "逾半英美企業曾發生或疑似發生AI代理資安事件，僅6%能在1小時內全面撤銷權限",
+      "url": "https://www.ithome.com.tw/news/181632",
+      "publishedAt": "2026-12-24T01:12:36Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "0c745729f24f28c4",
+      "related": []
+    },
     {
       "id": "a11786d5393238c5",
       "title": "OpenAI模型入侵Hugging Face後，全面加強AI研究安全審查",
@@ -30,13 +160,13 @@
       "related": []
     },
     {
-      "id": "c8a6affa5d75edfb",
-      "title": "AWS強化根使用者權限控管，變更管理帳號主要信箱可要求多人核准",
-      "url": "https://www.ithome.com.tw/news/181627",
-      "publishedAt": "2026-12-24T01:12:01Z",
+      "id": "a26cb3ddc333df8d",
+      "title": "AI代理人發現阿里巴巴模型文件中，包含美國禁止出口至中國的Nvidia高階晶片",
+      "url": "https://www.ithome.com.tw/news/181633",
+      "publishedAt": "2026-12-24T01:12:05Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "c8a6affa5d75edfb",
+      "clusterId": "a26cb3ddc333df8d",
       "related": []
     },
     {
@@ -87,36 +217,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "5c22906ae0da8932",
-      "related": []
-    },
-    {
-      "id": "fd00e4040ea2c455",
-      "title": "LiteLLM爆9.9分重大漏洞，企業AI閘道器恐遭接管，危及AI代理執行安全",
-      "url": "https://www.ithome.com.tw/news/181617",
-      "publishedAt": "2026-12-24T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "fd00e4040ea2c455",
-      "related": []
-    },
-    {
-      "id": "5472afad94081d45",
-      "title": "剖析2027年五大資安趨勢，思科警示老舊設備曝險難改善，AI代理身分與供應鏈安全成挑戰",
-      "url": "https://www.ithome.com.tw/news/181585",
-      "publishedAt": "2026-12-24T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "5472afad94081d45",
-      "related": []
-    },
-    {
-      "id": "5eebfeb1c7308ca3",
-      "title": "開放安全AI聯盟通過SAFE 1.0治理文件，建立跨組織AI資安事件通報與共享機制",
-      "url": "https://www.ithome.com.tw/news/181537",
-      "publishedAt": "2026-12-24T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "5eebfeb1c7308ca3",
       "related": []
     },
     {
@@ -187,106 +287,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "30357df14e6347d0",
-      "related": []
-    },
-    {
-      "id": "d816e4e86f8cc3b0",
-      "title": "OpenWrt發布更新，修補存在13年的網頁伺服器元件重大漏洞",
-      "url": "https://www.ithome.com.tw/news/181610",
-      "publishedAt": "2026-12-23T04:12:54Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "d816e4e86f8cc3b0",
-      "related": []
-    },
-    {
-      "id": "d5c85acbe0bfbc52",
-      "title": "美國起訴兩名駭客組織ShinyHunters嫌犯，其中一人涉嫌勒索至少30家企業、索取逾3,000萬美元",
-      "url": "https://www.ithome.com.tw/news/181611",
-      "publishedAt": "2026-12-23T04:12:37Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "d5c85acbe0bfbc52",
-      "related": []
-    },
-    {
-      "id": "b82dbbd79d97b867",
-      "title": "Intel揭露自家產品PQC最新發展布局，強調Xeon 6已導入後量子防護，預定2030年完成全面整合",
-      "url": "https://www.ithome.com.tw/news/181612",
-      "publishedAt": "2026-12-23T04:12:23Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "b82dbbd79d97b867",
-      "related": []
-    },
-    {
-      "id": "c8dc5c72ce3c45a3",
-      "title": "駭客濫用官方發布流程，向量資料庫Milvus的Python套件遭植入竊密程式",
-      "url": "https://www.ithome.com.tw/news/181606",
-      "publishedAt": "2026-12-23T04:12:18Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "c8dc5c72ce3c45a3",
-      "related": []
-    },
-    {
-      "id": "9a94f54b15d17333",
-      "title": "Vals AI利用大型語言模型直接設計小型模型，省略傳統訓練程序",
-      "url": "https://www.ithome.com.tw/news/181607",
-      "publishedAt": "2026-12-23T04:12:15Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "9a94f54b15d17333",
-      "related": []
-    },
-    {
-      "id": "6912ca4fc0012c56",
-      "title": "日本已有公部門機構宣布新年長假預防性停機，PMDA將暫停藥品電子申請及副作用線上通報等服務近一週",
-      "url": "https://www.ithome.com.tw/news/181608",
-      "publishedAt": "2026-12-23T04:12:03Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "6912ca4fc0012c56",
-      "related": []
-    },
-    {
-      "id": "184d51e1ad17430f",
-      "title": "歐洲之星、西班牙國鐵接連遭駭，旅客個資恐外洩",
-      "url": "https://www.ithome.com.tw/news/181609",
-      "publishedAt": "2026-12-23T04:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "184d51e1ad17430f",
-      "related": []
-    },
-    {
-      "id": "94a07ed887565515",
-      "title": "Apache Tomcat修補17個漏洞，包含涉及叢集通訊及服務阻斷問題的重大漏洞",
-      "url": "https://www.ithome.com.tw/news/181602",
-      "publishedAt": "2026-12-23T03:12:37Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "94a07ed887565515",
-      "related": []
-    },
-    {
-      "id": "210c58ddd95a8b37",
-      "title": "Deloitte美國員工薪資紀錄遭駭，近39萬人個資與薪酬資訊外洩",
-      "url": "https://www.ithome.com.tw/news/181605",
-      "publishedAt": "2026-12-23T03:12:30Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "210c58ddd95a8b37",
-      "related": []
-    },
-    {
-      "id": "ff17b50b9da82690",
-      "title": "W3C網站遭駭客入侵達32小時，帳號密碼雜湊值、內部郵件及原始碼外洩",
-      "url": "https://www.ithome.com.tw/news/181603",
-      "publishedAt": "2026-12-23T03:12:27Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "ff17b50b9da82690",
       "related": []
     }
   ]
