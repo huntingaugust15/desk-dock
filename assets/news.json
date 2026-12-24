@@ -1,114 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T16:20:17Z",
-  "contentUpdatedAt": "2026-12-24T16:20:17Z",
+  "generatedAt": "2026-12-24T21:25:57Z",
+  "contentUpdatedAt": "2026-12-24T21:25:57Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-24T16:20:17Z",
+      "lastSuccess": "2026-12-24T21:25:57Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-24T16:20:17Z",
+      "lastSuccess": "2026-12-24T21:25:57Z",
       "ok": true
     }
   ],
   "articles": [
-    {
-      "id": "d611f43751869d16",
-      "title": "好市多 870 筆會員個資外洩，已通知受影響會員全力保障權益",
-      "url": "https://infosecu.technews.tw/2026/12/24/costco-870-member-data-leak-notified/",
-      "publishedAt": "2026-12-24T09:50:41Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d611f43751869d16",
-      "related": []
-    },
-    {
-      "id": "25afeb16c4929c23",
-      "title": "遭遇逆風，技嘉葉培城喊沒有在怕：明年仍要高度成長",
-      "url": "https://finance.technews.tw/2026/12/24/2026-gigabyte/",
-      "publishedAt": "2026-12-24T09:44:19Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "25afeb16c4929c23",
-      "related": []
-    },
-    {
-      "id": "c3884f79ba54a515",
-      "title": "Claude Code 怎麼用更有效率？Boris Cherny 親授 12 項實戰技巧",
-      "url": "https://technews.tw/2026/12/24/boris-cherny-s-tips-for-using-claude-code-in-2026/",
-      "publishedAt": "2026-12-24T09:29:24Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c3884f79ba54a515",
-      "related": []
-    },
-    {
-      "id": "b680129d646c3150",
-      "title": "AI 是否泡沫有三大觀察指標！國泰證期逆勢看台股 2027 挑戰 47,000 點",
-      "url": "https://finance.technews.tw/2026/12/24/observation-indicators/",
-      "publishedAt": "2026-12-24T08:47:11Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b680129d646c3150",
-      "related": []
-    },
-    {
-      "id": "284173d4bdddbeca",
-      "title": "交通部終於放行，特斯拉 FSD 改名 TAD 展開道路測試",
-      "url": "https://technews.tw/2026/12/24/tesla-fsd-in-taiwan-tad-road-test/",
-      "publishedAt": "2026-12-24T08:15:21Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "284173d4bdddbeca",
-      "related": []
-    },
-    {
-      "id": "f7a13c65169039bb",
-      "title": "不靠傳統電池也能飛，美國大學成功以 SOFC 驅動無人機",
-      "url": "https://technews.tw/2026/12/24/us-university-powers-drone-with-sofc/",
-      "publishedAt": "2026-12-24T08:12:54Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f7a13c65169039bb",
-      "related": []
-    },
-    {
-      "id": "08467c64fb82b9f0",
-      "title": "日企祭出 AI 時代「刀狩令」，員工擅自動手工作就扣考績",
-      "url": "https://finance.technews.tw/2026/12/24/metareal-translation-task-ban-ai-work/",
-      "publishedAt": "2026-12-24T08:10:05Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "08467c64fb82b9f0",
-      "related": []
-    },
-    {
-      "id": "4e98b496ab83eeb9",
-      "title": "黃仁勳與馬斯克十年情誼，合作密切卻因定價生摩擦",
-      "url": "https://technews.tw/2026/12/24/jensen-huang-elon-musk-friendship-collaboration-pricing-friction/",
-      "publishedAt": "2026-12-24T07:50:18Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "4e98b496ab83eeb9",
-      "related": []
-    },
-    {
-      "id": "809148c8a52a2499",
-      "title": "電力需求持續攀升，移動式儲能掀起租賃新商機",
-      "url": "https://technews.tw/2026/12/24/power-demand-rise-mobile-energy-storage-rental-opportunities/",
-      "publishedAt": "2026-12-24T07:08:16Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "809148c8a52a2499",
-      "related": []
-    },
     {
       "id": "c4a829ca8b106345",
       "title": "SAP擬收購AI企業規劃平臺新創Pigment，金額可能高達30億歐元",
@@ -237,6 +147,126 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "a26cb3ddc333df8d",
+      "related": []
+    },
+    {
+      "id": "af30ab645ad6e467",
+      "title": "AI 讓人太焦慮？OpenAI 團隊聘占星師分析成員，矽谷出現靈性服務生意",
+      "url": "https://technews.tw/2026/12/24/ai-is-mysterious-even-to-its-overlords-so-theyre-hiring-witches/",
+      "publishedAt": "2026-12-24T00:30:53Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "af30ab645ad6e467",
+      "related": []
+    },
+    {
+      "id": "2abbb14cc04be07f",
+      "title": "SpaceX 坦承對烏克蘭星鏈限速，為保護平民已局部解除",
+      "url": "https://technews.tw/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use/",
+      "publishedAt": "2026-12-24T00:25:54Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "2abbb14cc04be07f",
+      "related": []
+    },
+    {
+      "id": "dc6f58c097a774ad",
+      "title": "最快 18 秒就能接管 Microsoft 365 帳號，2,800 個帳號遭全自動化釣魚工具刼持",
+      "url": "https://infosecu.technews.tw/2026/12/24/phishing-kit-hijacks-2800-microsoft-365-accounts-in-automated-attacks/",
+      "publishedAt": "2026-12-24T00:20:01Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "dc6f58c097a774ad",
+      "related": []
+    },
+    {
+      "id": "69415d62051212f8",
+      "title": "SpaceX 傳明年砸 2,500 億美元買輝達晶片，享價格及供貨優惠",
+      "url": "https://technews.tw/2026/12/24/spacex-250b-chips-next-year-nvidia-revenue/",
+      "publishedAt": "2026-12-24T00:15:56Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "69415d62051212f8",
+      "related": []
+    },
+    {
+      "id": "5c22906ae0da8932",
+      "title": "京元電 2027 年資本支出維持高檔， 392 億元支撐 AI 與 HPC 測試需求",
+      "url": "https://finance.technews.tw/2026/12/24/kyecs-capital-expenditure-to-remain-high-through-2027/",
+      "publishedAt": "2026-12-24T00:15:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5c22906ae0da8932",
+      "related": []
+    },
+    {
+      "id": "22b4378f4890f1dc",
+      "title": "美國陸軍打造首批自研 ECRAM 記憶體元件，瞄準戰場邊緣 AI 省電運算",
+      "url": "https://technews.tw/2026/12/24/army-research-lab-sandia-and-university-of-maryland-explore-ecram-for-ai-hardware/",
+      "publishedAt": "2026-12-24T00:10:20Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "22b4378f4890f1dc",
+      "related": []
+    },
+    {
+      "id": "473a0c79fa3f62ef",
+      "title": "當 AI 走進餐廳菜單，誰來決定價格的合理性？",
+      "url": "https://finance.technews.tw/2026/12/24/dennys-hit-with-class-action-alleging-pricing-software-gouges-customers/",
+      "publishedAt": "2026-12-24T00:00:47Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "473a0c79fa3f62ef",
+      "related": []
+    },
+    {
+      "id": "777ba9a349618357",
+      "title": "台積電董事逆勢加碼自家 ADR，近 80 萬美元買盤釋放對市場信心訊號",
+      "url": "https://finance.technews.tw/2026/12/24/tsmc-directors-increase-holdings-of-company-adrs-bucking-the-trend/",
+      "publishedAt": "2026-12-23T23:50:17Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "777ba9a349618357",
+      "related": []
+    },
+    {
+      "id": "8c77ca63cbc2b3c4",
+      "title": "美國聯邦 AI 就業追蹤平台首份分析：未見大規模裁員，但點名初階與例行文書工作者",
+      "url": "https://technews.tw/2026/12/24/the-white-houses-new-ai-jobs-hub-sees-no-mass-layoffs-stanford-data-shows-young-workers-19-behind/",
+      "publishedAt": "2026-12-23T23:40:19Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "8c77ca63cbc2b3c4",
+      "related": []
+    },
+    {
+      "id": "3dedcf42cc430932",
+      "title": "美中貿易休戰延長至 7 月！輝達領軍半導體股強彈，美股三大指數全面收紅",
+      "url": "https://finance.technews.tw/2026/12/24/nvidia-leads-a-strong-rebound-in-semiconductor-stocks-all-three-major-u-s-indices-close-in-the-green/",
+      "publishedAt": "2026-12-23T23:40:15Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "3dedcf42cc430932",
+      "related": []
+    },
+    {
+      "id": "5a4b4c9f7f886a5a",
+      "title": "川普稱暫無對伊朗動武計畫，國際油價重挫逾 3%",
+      "url": "https://technews.tw/2026/12/24/trump-no-plans-attack-iran-oil-prices-plunge/",
+      "publishedAt": "2026-12-23T23:26:47Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5a4b4c9f7f886a5a",
+      "related": []
+    },
+    {
+      "id": "30357df14e6347d0",
+      "title": "Quantinuum 執行長：量子運算不會有 ChatGPT 時刻，企業觀望恐付出高昂代價",
+      "url": "https://technews.tw/2026/12/24/quantum-computing-no-chatgpt-moment-enterprises-should-not-wait/",
+      "publishedAt": "2026-12-23T23:20:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "30357df14e6347d0",
       "related": []
     },
     {
