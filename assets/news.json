@@ -1,24 +1,174 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T01:41:19Z",
-  "contentUpdatedAt": "2026-12-25T01:41:19Z",
+  "generatedAt": "2026-12-25T08:52:18Z",
+  "contentUpdatedAt": "2026-12-25T08:52:18Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-25T01:41:19Z",
+      "lastSuccess": "2026-12-25T08:52:18Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-25T01:41:19Z",
+      "lastSuccess": "2026-12-25T08:52:18Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "7ca86f69e931248e",
+      "title": "靠「遊客地圖」還原 158 公尺恐龍足跡，澳洲學者揭 1.1 億年前幼年高棘龍步態之謎",
+      "url": "https://technews.tw/2026/12/25/australian-scholars-remote-research-dinosaur-footprints/",
+      "publishedAt": "2026-12-25T08:30:02Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "7ca86f69e931248e",
+      "related": []
+    },
+    {
+      "id": "2ffcc51f58164946",
+      "title": "韓國海關疑遭 AI 駭客入侵，恐釀約 86 萬人個資外洩",
+      "url": "https://infosecu.technews.tw/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
+      "publishedAt": "2026-12-25T08:10:52Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "2ffcc51f58164946",
+      "related": []
+    },
+    {
+      "id": "48875fe8ca7dc7df",
+      "title": "只花 300 歐元就取代瑪麗亞·凱莉？德國聖誕市集為省授權費，整條街都播 AI 聖誕歌",
+      "url": "https://technews.tw/2026/12/25/german-christmas-markets-turn-to-ai-carols-to-avoid-licensing-fees/",
+      "publishedAt": "2026-12-25T08:00:02Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "48875fe8ca7dc7df",
+      "related": []
+    },
+    {
+      "id": "27e686d894bccbbe",
+      "title": "日本行政系統 My Number 遭駭，恐 30 萬人個資外洩",
+      "url": "https://infosecu.technews.tw/2026/12/25/japan-my-number-system-hack-data-leak/",
+      "publishedAt": "2026-12-25T07:50:22Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "27e686d894bccbbe",
+      "related": []
+    },
+    {
+      "id": "f6b79efc5e7d3623",
+      "title": "彭博：軟銀子公司暫緩上市，美 5,000 億美元資料中心遇考驗",
+      "url": "https://finance.technews.tw/2026/12/25/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/",
+      "publishedAt": "2026-12-25T07:45:04Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f6b79efc5e7d3623",
+      "related": []
+    },
+    {
+      "id": "e15d4679b6f27f50",
+      "title": "AI 揭露最致命腦癌的弱點，有望將腫瘤細胞導向較溫和狀態",
+      "url": "https://technews.tw/2026/12/25/ai-reveals-a-hidden-weakness-in-the-deadliest-form-of-brain-cancer/",
+      "publishedAt": "2026-12-25T07:30:25Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "e15d4679b6f27f50",
+      "related": []
+    },
+    {
+      "id": "fe50636dbe4a56d8",
+      "title": "遠勝人類智慧數千兆倍！馬斯克將在太空軌道打造太陽驅動 AI",
+      "url": "https://technews.tw/2026/12/25/musk-solar-powered-ai-space-orbit/",
+      "publishedAt": "2026-12-25T07:00:54Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "fe50636dbe4a56d8",
+      "related": []
+    },
+    {
+      "id": "fe99875befda8bb2",
+      "title": "「我在思考生命意義」AI 代理人主動寫信向哲學家提問，是真情流露還是精準演技？",
+      "url": "https://technews.tw/2026/12/25/ai-agents-discuss-inner-life/",
+      "publishedAt": "2026-12-25T06:30:44Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "fe99875befda8bb2",
+      "related": []
+    },
+    {
+      "id": "f56fb8c26b99807f",
+      "title": "SpaceX 成 AI 基建關鍵推手，分析師看好 2027 年帶動 AI 概念股",
+      "url": "https://technews.tw/2026/12/25/spacex-ai-infrastructure-driver-2027-stocks/",
+      "publishedAt": "2026-12-25T06:15:08Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f56fb8c26b99807f",
+      "related": []
+    },
+    {
+      "id": "baa5b23908a46aa9",
+      "title": "綠氫生產新路徑，挑戰傳統電解水製氫模式",
+      "url": "https://technews.tw/2026/12/25/sunhydrogen-challenges-traditional-green-hydrogen-production/",
+      "publishedAt": "2026-12-25T06:03:30Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "baa5b23908a46aa9",
+      "related": []
+    },
+    {
+      "id": "df0a17f45c5df31f",
+      "title": "Google 訊息顯示官方最新警訊，「僅傳送 SMS 簡訊」的切換選項即將移除",
+      "url": "https://technews.tw/2026/12/25/google-messages-warns-users-that-only-send-sms-toggle-is-going-away/",
+      "publishedAt": "2026-12-25T06:00:52Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "df0a17f45c5df31f",
+      "related": []
+    },
+    {
+      "id": "e5a9b6cea932e8e6",
+      "title": "分析：美晶片管制對台積電影響有限，留意台廠客戶結構",
+      "url": "https://technews.tw/2026/12/25/analysis-us-chip-controls-limited-impact-tsmc-taiwanese-clients/",
+      "publishedAt": "2026-12-25T05:45:55Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "e5a9b6cea932e8e6",
+      "related": []
+    },
+    {
+      "id": "7799928563000928",
+      "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
+      "url": "https://www.ithome.com.tw/news/181673",
+      "publishedAt": "2026-12-25T04:12:44Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "7799928563000928",
+      "related": []
+    },
+    {
+      "id": "e4759a07f49770e8",
+      "title": "Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞",
+      "url": "https://www.ithome.com.tw/news/181668",
+      "publishedAt": "2026-12-25T04:12:43Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "e4759a07f49770e8",
+      "related": []
+    },
+    {
+      "id": "8eae4c4f45c8d188",
+      "title": "荷蘭法院下令Meta立即停售智慧眼鏡",
+      "url": "https://www.ithome.com.tw/news/181672",
+      "publishedAt": "2026-12-25T04:12:01Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "8eae4c4f45c8d188",
+      "related": []
+    },
     {
       "id": "2d123d661807b0c2",
       "title": "Arctic Wolf將併購RAD Security，擴大AI安全布局，強化企業AI工具與代理的使用管控能力",
@@ -30,93 +180,33 @@
       "related": []
     },
     {
-      "id": "d611f43751869d16",
-      "title": "好市多 870 筆會員個資外洩，已通知受影響會員全力保障權益",
-      "url": "https://infosecu.technews.tw/2026/12/24/costco-870-member-data-leak-notified/",
-      "publishedAt": "2026-12-24T09:50:41Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d611f43751869d16",
+      "id": "c0e6050cf346b82c",
+      "title": "Rust 1.101開放逐一設定函式最佳化策略，兼顧執行速度與程式碼大小",
+      "url": "https://www.ithome.com.tw/news/181676",
+      "publishedAt": "2026-12-24T19:12:28Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "c0e6050cf346b82c",
       "related": []
     },
     {
-      "id": "25afeb16c4929c23",
-      "title": "遭遇逆風，技嘉葉培城喊沒有在怕：明年仍要高度成長",
-      "url": "https://finance.technews.tw/2026/12/24/2026-gigabyte/",
-      "publishedAt": "2026-12-24T09:44:19Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "25afeb16c4929c23",
+      "id": "dd952983669849f9",
+      "title": "Nvidia App臭蟲導致消費端SSD異常寫入，單次開機應用程式寫入量達157GB",
+      "url": "https://www.ithome.com.tw/news/181675",
+      "publishedAt": "2026-12-24T18:12:48Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "dd952983669849f9",
       "related": []
     },
     {
-      "id": "c3884f79ba54a515",
-      "title": "Claude Code 怎麼用更有效率？Boris Cherny 親授 12 項實戰技巧",
-      "url": "https://technews.tw/2026/12/24/boris-cherny-s-tips-for-using-claude-code-in-2026/",
-      "publishedAt": "2026-12-24T09:29:24Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c3884f79ba54a515",
-      "related": []
-    },
-    {
-      "id": "b680129d646c3150",
-      "title": "AI 是否泡沫有三大觀察指標！國泰證期逆勢看台股 2027 挑戰 47,000 點",
-      "url": "https://finance.technews.tw/2026/12/24/observation-indicators/",
-      "publishedAt": "2026-12-24T08:47:11Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b680129d646c3150",
-      "related": []
-    },
-    {
-      "id": "284173d4bdddbeca",
-      "title": "交通部終於放行，特斯拉 FSD 改名 TAD 展開道路測試",
-      "url": "https://technews.tw/2026/12/24/tesla-fsd-in-taiwan-tad-road-test/",
-      "publishedAt": "2026-12-24T08:15:21Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "284173d4bdddbeca",
-      "related": []
-    },
-    {
-      "id": "f7a13c65169039bb",
-      "title": "不靠傳統電池也能飛，美國大學成功以 SOFC 驅動無人機",
-      "url": "https://technews.tw/2026/12/24/us-university-powers-drone-with-sofc/",
-      "publishedAt": "2026-12-24T08:12:54Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f7a13c65169039bb",
-      "related": []
-    },
-    {
-      "id": "08467c64fb82b9f0",
-      "title": "日企祭出 AI 時代「刀狩令」，員工擅自動手工作就扣考績",
-      "url": "https://finance.technews.tw/2026/12/24/metareal-translation-task-ban-ai-work/",
-      "publishedAt": "2026-12-24T08:10:05Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "08467c64fb82b9f0",
-      "related": []
-    },
-    {
-      "id": "4e98b496ab83eeb9",
-      "title": "黃仁勳與馬斯克十年情誼，合作密切卻因定價生摩擦",
-      "url": "https://technews.tw/2026/12/24/jensen-huang-elon-musk-friendship-collaboration-pricing-friction/",
-      "publishedAt": "2026-12-24T07:50:18Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "4e98b496ab83eeb9",
-      "related": []
-    },
-    {
-      "id": "809148c8a52a2499",
-      "title": "電力需求持續攀升，移動式儲能掀起租賃新商機",
-      "url": "https://technews.tw/2026/12/24/power-demand-rise-mobile-energy-storage-rental-opportunities/",
-      "publishedAt": "2026-12-24T07:08:16Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "809148c8a52a2499",
+      "id": "0e6a2458b38eac8a",
+      "title": "美國公布2026年網路戰略，將借助超級智慧以及民間企業強化網路作戰",
+      "url": "https://www.ithome.com.tw/news/181674",
+      "publishedAt": "2026-12-24T17:12:09Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "0e6a2458b38eac8a",
       "related": []
     },
     {
@@ -177,66 +267,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "ceae49da980853fa",
-      "related": []
-    },
-    {
-      "id": "a22e94a144b7ba01",
-      "title": "近萬項可疑AI技能湧入skills.sh平臺，攻擊者企圖搶占熱門排行榜散布竊資程式",
-      "url": "https://www.ithome.com.tw/news/181638",
-      "publishedAt": "2026-12-24T03:12:13Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "a22e94a144b7ba01",
-      "related": []
-    },
-    {
-      "id": "924207852daa3a5d",
-      "title": "Apricorn調查指出，美國企業能從備份完整還原資料比率降至41%，逾半只能取回部分資料",
-      "url": "https://www.ithome.com.tw/news/181639",
-      "publishedAt": "2026-12-24T03:12:02Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "924207852daa3a5d",
-      "related": []
-    },
-    {
-      "id": "f73dbdcb1b253d19",
-      "title": "Meta公布Muse Video 2、Muse Image 2模型，能以Muse建立和編輯影片與圖片",
-      "url": "https://www.ithome.com.tw/news/181636",
-      "publishedAt": "2026-12-24T02:12:54Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "f73dbdcb1b253d19",
-      "related": []
-    },
-    {
-      "id": "782d8d06fb5779ad",
-      "title": "美歐逾130家航太國防供應鏈遭鎖定，駭客透過AI大規模掃描JFrog Artifactory伺服器",
-      "url": "https://www.ithome.com.tw/news/181637",
-      "publishedAt": "2026-12-24T02:12:30Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "782d8d06fb5779ad",
-      "related": []
-    },
-    {
-      "id": "391166f27b046713",
-      "title": "Cloudflare揭露AI自動化網攻激增，資安事件應變求助量暴增3,000%",
-      "url": "https://www.ithome.com.tw/news/181635",
-      "publishedAt": "2026-12-24T02:12:12Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "391166f27b046713",
-      "related": []
-    },
-    {
-      "id": "16426326a653cc05",
-      "title": "揚秦、宜鼎、研華揭露資訊系統遭受攻擊",
-      "url": "https://www.ithome.com.tw/news/181634",
-      "publishedAt": "2026-12-24T02:12:07Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "16426326a653cc05",
       "related": []
     },
     {
