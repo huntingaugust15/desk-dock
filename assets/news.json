@@ -1,24 +1,44 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T14:50:12Z",
-  "contentUpdatedAt": "2026-12-26T07:46:32Z",
+  "generatedAt": "2026-12-26T19:22:06Z",
+  "contentUpdatedAt": "2026-12-26T19:22:06Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-26T14:50:12Z",
+      "lastSuccess": "2026-12-26T19:22:06Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-26T14:50:12Z",
+      "lastSuccess": "2026-12-26T19:22:06Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "0b75bb638599ae68",
+      "title": "從 AI 融資破兆到 CCC 級債警訊！PIMCO 用 11 張圖解讀 2027 年信用分化",
+      "url": "https://finance.technews.tw/2026/12/26/pimco-ccc/",
+      "publishedAt": "2026-12-26T09:43:59Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "0b75bb638599ae68",
+      "related": []
+    },
+    {
+      "id": "78d45df60b098dfe",
+      "title": "幫程式碼「瘦身」能解決 AI 吃電怪獸危機，MIT 學者揭資料中心減碳新解方",
+      "url": "https://technews.tw/2026/12/26/fast-code-halves-energy-consumption-ai-data-centers/",
+      "publishedAt": "2026-12-26T08:30:06Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "78d45df60b098dfe",
+      "related": []
+    },
     {
       "id": "a43d2fbfcf7dacc3",
       "title": "CBAM 與碳費帶動減碳需求！淨零永續、智慧能源雙展明年 10/27 登場",
@@ -117,46 +137,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "f751ab4bfc4b15aa",
-      "related": []
-    },
-    {
-      "id": "ffc50b732637eb3e",
-      "title": "未點名台灣卻可能要買單？美國晶片新法過關，伺服器廠恐增合規成本",
-      "url": "https://technews.tw/2026/12/26/strictest-chip-export-controls-approved-what-they-mean-for-taiwanese-suppliers/",
-      "publishedAt": "2026-12-26T02:00:35Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ffc50b732637eb3e",
-      "related": []
-    },
-    {
-      "id": "18a9e93b9b3b5013",
-      "title": "量子電腦真的要來了？Ripple 啟動 XRP 拚 2027 年首季交付驗證者投票",
-      "url": "https://infosecu.technews.tw/2026/12/26/ripple-xrp/",
-      "publishedAt": "2026-12-26T01:32:47Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "18a9e93b9b3b5013",
-      "related": []
-    },
-    {
-      "id": "473e28442d13990b",
-      "title": "Superheat 將發表 AI 伺服器熱水器 I2C：雙 RTX 4090 廢熱燒水，出租算力月賺最高 600 美元",
-      "url": "https://technews.tw/2026/12/26/superheat-ai-inference-water-heater-i2c/",
-      "publishedAt": "2026-12-26T01:30:54Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "473e28442d13990b",
-      "related": []
-    },
-    {
-      "id": "e599e73c3a311d28",
-      "title": "美光為何願以每股至少 900 元認購環球晶可轉債？徐秀蘭解析 10 年長約布局",
-      "url": "https://finance.technews.tw/2026/12/26/micron-subscribes-to-500-million-in-globalwafers-convertible-bonds/",
-      "publishedAt": "2026-12-26T01:00:20Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "e599e73c3a311d28",
       "related": []
     },
     {
