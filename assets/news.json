@@ -1,52 +1,172 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T00:52:55Z",
-  "contentUpdatedAt": "2026-12-28T00:52:55Z",
+  "generatedAt": "2026-12-28T07:56:44Z",
+  "contentUpdatedAt": "2026-12-28T07:56:44Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-28T00:52:55Z",
+      "lastSuccess": "2026-12-28T07:56:44Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-28T00:52:55Z",
+      "lastSuccess": "2026-12-28T07:56:44Z",
       "ok": true
     }
   ],
   "articles": [
     {
-      "id": "ae26ca410925566e",
-      "title": "G7籲大型企業透過採購要求強化供應鏈安全，並藉金融保險機制鼓勵中小企業投資資安",
-      "url": "https://www.ithome.com.tw/news/181670",
-      "publishedAt": "2026-12-28T00:12:00Z",
+      "id": "8423c08dae30d870",
+      "title": "印尼大學網路中的防火牆遭利用，駭客大規模攻擊WordPress網站並植入Webshell",
+      "url": "https://www.ithome.com.tw/news/181702",
+      "publishedAt": "2026-12-28T04:12:52Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "ae26ca410925566e",
+      "clusterId": "8423c08dae30d870",
       "related": []
     },
     {
-      "id": "3c74774a2c5984b1",
-      "title": "逾9成組織已採用AI，僅4成建立正式AI治理架構，Gartner調查發現專業人才不足成最大障礙",
-      "url": "https://www.ithome.com.tw/news/181569",
-      "publishedAt": "2026-12-28T00:12:00Z",
+      "id": "201485ace1893082",
+      "title": "展望2027年企業資料保護挑戰，NetApp揭AI時代的儲存系統安全策略",
+      "url": "https://www.ithome.com.tw/news/181684",
+      "publishedAt": "2026-12-28T04:12:38Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "3c74774a2c5984b1",
+      "clusterId": "201485ace1893082",
       "related": []
     },
     {
-      "id": "c9ca8af3cd23321d",
-      "title": "開放安全AI聯盟公布多項技術成果，聚焦AI安全評測與防護",
-      "url": "https://www.ithome.com.tw/news/181538",
-      "publishedAt": "2026-12-28T00:12:00Z",
+      "id": "b1b3f565d3448f5a",
+      "title": "wolfSSL修補三個用戶端憑證驗證繞過漏洞，若未更新可能導致攻擊者藉此冒充合法用戶端連線",
+      "url": "https://www.ithome.com.tw/news/181698",
+      "publishedAt": "2026-12-28T04:12:35Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "c9ca8af3cd23321d",
+      "clusterId": "b1b3f565d3448f5a",
+      "related": []
+    },
+    {
+      "id": "ad3abfae0d8594ad",
+      "title": "Eclipse Adoptium自動化帳號遭濫用，CI/CD憑證外洩、Temurin下載連結遭竄改",
+      "url": "https://www.ithome.com.tw/news/181700",
+      "publishedAt": "2026-12-28T04:12:09Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "ad3abfae0d8594ad",
+      "related": []
+    },
+    {
+      "id": "c1592804a7782a90",
+      "title": "Forescout揭露476個釣魚主機名稱，仿冒Apple、Walmart禮物卡查詢頁面試圖竊取PIN碼",
+      "url": "https://www.ithome.com.tw/news/181699",
+      "publishedAt": "2026-12-28T04:12:05Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "c1592804a7782a90",
+      "related": []
+    },
+    {
+      "id": "f4aef48967a18e46",
+      "title": "5家上市櫃公司接連揭露資安事件，瑞興銀行與晶豪科技透露遭到駭客攻擊",
+      "url": "https://www.ithome.com.tw/news/181697",
+      "publishedAt": "2026-12-28T03:12:36Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "f4aef48967a18e46",
+      "related": []
+    },
+    {
+      "id": "737c2575b45bcec5",
+      "title": "MongoDB修補Ops Manager重大漏洞，涉及可能導致未經驗證攻擊者取得管理權限的密碼重設流程缺陷",
+      "url": "https://www.ithome.com.tw/news/181695",
+      "publishedAt": "2026-12-28T03:12:28Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "737c2575b45bcec5",
+      "related": []
+    },
+    {
+      "id": "2028fe3c5a4e186b",
+      "title": "新加坡公立醫療集團約110萬人個資遭未授權存取，涉及雲端CRM系統及第三方問卷應用程式弱點",
+      "url": "https://www.ithome.com.tw/news/181692",
+      "publishedAt": "2026-12-28T03:12:05Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "2028fe3c5a4e186b",
+      "related": []
+    },
+    {
+      "id": "7c14796dbd17faf7",
+      "title": "韓國海關入境申報網站遭疑似AI攻擊，可能外洩86萬旅客個資、護照資料",
+      "url": "https://www.ithome.com.tw/news/181690",
+      "publishedAt": "2026-12-28T02:12:59Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "7c14796dbd17faf7",
+      "related": []
+    },
+    {
+      "id": "a0349538a0d81b9c",
+      "title": "加密貨幣交易所Coinbase遭遇漏洞利用攻擊，恐有逾8,000萬美元加密貨幣遭竊",
+      "url": "https://www.ithome.com.tw/news/181689",
+      "publishedAt": "2026-12-28T02:12:40Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "a0349538a0d81b9c",
+      "related": []
+    },
+    {
+      "id": "99cac1afc753b5d9",
+      "title": "Google跟進Anthropic及OpenAI，禁止利用Gemini破解主流密碼學技術",
+      "url": "https://www.ithome.com.tw/news/181686",
+      "publishedAt": "2026-12-28T02:12:33Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "99cac1afc753b5d9",
+      "related": []
+    },
+    {
+      "id": "7d98dde6a020bd9d",
+      "title": "中國Podcast服務業者聲湃限制Anthropic爬蟲存取內容",
+      "url": "https://www.ithome.com.tw/news/181688",
+      "publishedAt": "2026-12-28T02:12:09Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "7d98dde6a020bd9d",
+      "related": []
+    },
+    {
+      "id": "68a9242a78d68f3e",
+      "title": "澳洲多個政府機關為防網攻，耶誕節長假預防性停機至1月4日，金融監管、稅務及醫藥部分線上服務暫停",
+      "url": "https://www.ithome.com.tw/news/181687",
+      "publishedAt": "2026-12-28T02:12:04Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "68a9242a78d68f3e",
+      "related": []
+    },
+    {
+      "id": "b775bd186d339887",
+      "title": "SK海力士提前量產HBM4E，能源效率較前代提升逾20%",
+      "url": "https://www.ithome.com.tw/news/181691",
+      "publishedAt": "2026-12-28T02:12:03Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "b775bd186d339887",
+      "related": []
+    },
+    {
+      "id": "ec33044e79c64679",
+      "title": "Casio受行銷平臺Yotpo遭駭事件波及，日、美、英線上商店逾135萬筆用戶資料可能外洩",
+      "url": "https://www.ithome.com.tw/news/181685",
+      "publishedAt": "2026-12-28T01:12:33Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "ec33044e79c64679",
       "related": []
     },
     {
@@ -167,126 +287,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "ff1e328ecbd04fd2",
-      "related": []
-    },
-    {
-      "id": "f751ab4bfc4b15aa",
-      "title": "開源韌體coreboot 26.12支援AMD雙處理器伺服器，新增Ampere Arm處理器支援",
-      "url": "https://www.ithome.com.tw/news/181680",
-      "publishedAt": "2026-12-26T02:12:43Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "f751ab4bfc4b15aa",
-      "related": []
-    },
-    {
-      "id": "7799928563000928",
-      "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
-      "url": "https://www.ithome.com.tw/news/181673",
-      "publishedAt": "2026-12-25T04:12:44Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "7799928563000928",
-      "related": []
-    },
-    {
-      "id": "e4759a07f49770e8",
-      "title": "Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞",
-      "url": "https://www.ithome.com.tw/news/181668",
-      "publishedAt": "2026-12-25T04:12:43Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "e4759a07f49770e8",
-      "related": []
-    },
-    {
-      "id": "8eae4c4f45c8d188",
-      "title": "荷蘭法院下令Meta立即停售智慧眼鏡",
-      "url": "https://www.ithome.com.tw/news/181672",
-      "publishedAt": "2026-12-25T04:12:01Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "8eae4c4f45c8d188",
-      "related": []
-    },
-    {
-      "id": "2d123d661807b0c2",
-      "title": "Arctic Wolf將併購RAD Security，擴大AI安全布局，強化企業AI工具與代理的使用管控能力",
-      "url": "https://www.ithome.com.tw/news/181604",
-      "publishedAt": "2026-12-25T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "2d123d661807b0c2",
-      "related": []
-    },
-    {
-      "id": "8fb14ea60775ff66",
-      "title": "GitHub Copilot支援在JetBrains IDE排程執行AI任務，並正式提供AI輔助核准功能",
-      "url": "https://www.ithome.com.tw/news/181679",
-      "publishedAt": "2026-12-24T22:12:10Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "8fb14ea60775ff66",
-      "related": []
-    },
-    {
-      "id": "04568e7160a3beae",
-      "title": "Google公布AI代理人行為的多層次監督架構，攻擊成功率降至原本的四分之一",
-      "url": "https://www.ithome.com.tw/news/181678",
-      "publishedAt": "2026-12-24T21:12:55Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "04568e7160a3beae",
-      "related": []
-    },
-    {
-      "id": "7d321ac82b60b060",
-      "title": "駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統，原廠籲立即封鎖外部存取",
-      "url": "https://www.ithome.com.tw/news/181677",
-      "publishedAt": "2026-12-24T21:12:51Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "7d321ac82b60b060",
-      "related": []
-    },
-    {
-      "id": "c0e6050cf346b82c",
-      "title": "Rust 1.101開放逐一設定函式最佳化策略，兼顧執行速度與程式碼大小",
-      "url": "https://www.ithome.com.tw/news/181676",
-      "publishedAt": "2026-12-24T19:12:28Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "c0e6050cf346b82c",
-      "related": []
-    },
-    {
-      "id": "dd952983669849f9",
-      "title": "Nvidia App臭蟲導致消費端SSD異常寫入，單次開機應用程式寫入量達157GB",
-      "url": "https://www.ithome.com.tw/news/181675",
-      "publishedAt": "2026-12-24T18:12:48Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "dd952983669849f9",
-      "related": []
-    },
-    {
-      "id": "0e6a2458b38eac8a",
-      "title": "美國公布2026年網路戰略，將借助超級智慧以及民間企業強化網路作戰",
-      "url": "https://www.ithome.com.tw/news/181674",
-      "publishedAt": "2026-12-24T17:12:09Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "0e6a2458b38eac8a",
-      "related": []
-    },
-    {
-      "id": "a685e3e78c8ead7f",
-      "title": "AI趨勢周報第297期：中信銀派8支AI代理解讀老COBOL程式",
-      "url": "https://www.ithome.com.tw/news/181669",
-      "publishedAt": "2026-12-23T23:12:20Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "a685e3e78c8ead7f",
       "related": []
     }
   ]
