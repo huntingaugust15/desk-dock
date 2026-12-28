@@ -1,42 +1,32 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T07:56:44Z",
-  "contentUpdatedAt": "2026-12-28T07:56:44Z",
+  "generatedAt": "2026-12-28T18:52:36Z",
+  "contentUpdatedAt": "2026-12-28T18:52:36Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-28T07:56:44Z",
+      "lastSuccess": "2026-12-28T18:52:36Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-28T07:56:44Z",
+      "lastSuccess": "2026-12-28T18:52:36Z",
       "ok": true
     }
   ],
   "articles": [
     {
       "id": "8423c08dae30d870",
-      "title": "印尼大學網路中的防火牆遭利用，駭客大規模攻擊WordPress網站並植入Webshell",
+      "title": "印尼大學網路環境的開源防火牆遭利用，大規模鎖定具有漏洞的WordPress網站，企圖植入Webshell",
       "url": "https://www.ithome.com.tw/news/181702",
       "publishedAt": "2026-12-28T04:12:52Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "8423c08dae30d870",
-      "related": []
-    },
-    {
-      "id": "201485ace1893082",
-      "title": "展望2027年企業資料保護挑戰，NetApp揭AI時代的儲存系統安全策略",
-      "url": "https://www.ithome.com.tw/news/181684",
-      "publishedAt": "2026-12-28T04:12:38Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "201485ace1893082",
       "related": []
     },
     {
@@ -61,7 +51,7 @@
     },
     {
       "id": "c1592804a7782a90",
-      "title": "Forescout揭露476個釣魚主機名稱，仿冒Apple、Walmart禮物卡查詢頁面試圖竊取PIN碼",
+      "title": "Forescout揭露476個釣魚主機名稱，仿冒Apple、Walmart網站試圖竊取禮物卡資訊",
       "url": "https://www.ithome.com.tw/news/181699",
       "publishedAt": "2026-12-28T04:12:05Z",
       "sourceId": "ithome",
@@ -160,16 +150,6 @@
       "related": []
     },
     {
-      "id": "ec33044e79c64679",
-      "title": "Casio受行銷平臺Yotpo遭駭事件波及，日、美、英線上商店逾135萬筆用戶資料可能外洩",
-      "url": "https://www.ithome.com.tw/news/181685",
-      "publishedAt": "2026-12-28T01:12:33Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "ec33044e79c64679",
-      "related": []
-    },
-    {
       "id": "12dceccf3e7d54e3",
       "title": "AI 抬高職場新人門檻！例行工作被吸收，初階職位加速「資深化」",
       "url": "https://technews.tw/2026/12/28/ai-routine-tasks-entry-level-jobs-senior-managerial/",
@@ -207,6 +187,26 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "0119433eb7599912",
+      "related": []
+    },
+    {
+      "id": "c17dd92d8fa09d49",
+      "title": "既有生成式AI系統得加上「機器看得懂」的標記，歐盟AI內容標記寬限期12月2日屆滿",
+      "url": "https://www.ithome.com.tw/news/181732",
+      "publishedAt": "2026-12-27T22:12:18Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "c17dd92d8fa09d49",
+      "related": []
+    },
+    {
+      "id": "3fe624be503b4cd5",
+      "title": "AI乳癌篩檢報告能否不經醫師判讀？美國FDA明年1月將審議自主判讀AI",
+      "url": "https://www.ithome.com.tw/news/181734",
+      "publishedAt": "2026-12-27T22:12:07Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "3fe624be503b4cd5",
       "related": []
     },
     {
