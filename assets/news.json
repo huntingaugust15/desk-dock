@@ -1,24 +1,94 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T20:55:57Z",
-  "contentUpdatedAt": "2026-12-27T20:55:57Z",
+  "generatedAt": "2026-12-28T00:52:55Z",
+  "contentUpdatedAt": "2026-12-28T00:52:55Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-27T20:55:57Z",
+      "lastSuccess": "2026-12-28T00:52:55Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-27T20:55:57Z",
+      "lastSuccess": "2026-12-28T00:52:55Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "ae26ca410925566e",
+      "title": "G7籲大型企業透過採購要求強化供應鏈安全，並藉金融保險機制鼓勵中小企業投資資安",
+      "url": "https://www.ithome.com.tw/news/181670",
+      "publishedAt": "2026-12-28T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "ae26ca410925566e",
+      "related": []
+    },
+    {
+      "id": "3c74774a2c5984b1",
+      "title": "逾9成組織已採用AI，僅4成建立正式AI治理架構，Gartner調查發現專業人才不足成最大障礙",
+      "url": "https://www.ithome.com.tw/news/181569",
+      "publishedAt": "2026-12-28T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "3c74774a2c5984b1",
+      "related": []
+    },
+    {
+      "id": "c9ca8af3cd23321d",
+      "title": "開放安全AI聯盟公布多項技術成果，聚焦AI安全評測與防護",
+      "url": "https://www.ithome.com.tw/news/181538",
+      "publishedAt": "2026-12-28T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "c9ca8af3cd23321d",
+      "related": []
+    },
+    {
+      "id": "12dceccf3e7d54e3",
+      "title": "AI 抬高職場新人門檻！例行工作被吸收，初階職位加速「資深化」",
+      "url": "https://technews.tw/2026/12/28/ai-routine-tasks-entry-level-jobs-senior-managerial/",
+      "publishedAt": "2026-12-27T23:40:21Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "12dceccf3e7d54e3",
+      "related": []
+    },
+    {
+      "id": "b065ba9b4d4a0b23",
+      "title": "資安新創 Cyera 完成 10 億美元 H 輪融資，估值躍升 200 億美元強攻 AI 代理人防護",
+      "url": "https://infosecu.technews.tw/2026/12/28/cyera-secures-1b-funding-20b-valuation-ai-agent-security/",
+      "publishedAt": "2026-12-27T23:20:53Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b065ba9b4d4a0b23",
+      "related": []
+    },
+    {
+      "id": "7e01351e03384586",
+      "title": "單季營收翻 4 倍、預付款破 266 億美元仍遭拋售，美光能靠 AI 長約打破記憶體魔咒嗎？",
+      "url": "https://finance.technews.tw/2026/12/28/memory-profitability-micron-gross-margin-business-cycle-risk/",
+      "publishedAt": "2026-12-27T23:10:02Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "7e01351e03384586",
+      "related": []
+    },
+    {
+      "id": "0119433eb7599912",
+      "title": "揭曉下世代通訊藍圖！IEEE GLOBECOM 2026 鎖定 AI 原生 6G 與雲端核心服務",
+      "url": "https://technews.tw/2026/12/28/ieee-globecom-2026-ai-native-6g-cloud-services/",
+      "publishedAt": "2026-12-27T23:00:42Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "0119433eb7599912",
+      "related": []
+    },
     {
       "id": "b04505caa5cb1068",
       "title": "慢性病患者「久病成良醫」，自己開發穿戴裝置 Juno Band 用語音記錄症狀",
@@ -97,46 +167,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "ff1e328ecbd04fd2",
-      "related": []
-    },
-    {
-      "id": "1c366561270fe7aa",
-      "title": "像吃麵一樣幫體內裝置充電，復旦大學研發可吞服「麵條電池」",
-      "url": "https://technews.tw/2026/12/27/edible-battery-noodles-used-to-power-implants/",
-      "publishedAt": "2026-12-27T02:30:18Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "1c366561270fe7aa",
-      "related": []
-    },
-    {
-      "id": "6013dc7138e32ada",
-      "title": "AI 加速挖漏洞，iOS 還比 Android 安全嗎？",
-      "url": "https://infosecu.technews.tw/2026/12/27/ai-security-vulnerability-ios-android/",
-      "publishedAt": "2026-12-27T01:45:23Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6013dc7138e32ada",
-      "related": []
-    },
-    {
-      "id": "8cf3af12a4679071",
-      "title": "AI 寫作助手悄悄改變措辭，也牽動使用者心中的社交距離",
-      "url": "https://technews.tw/2026/12/27/ai-could-be-influencing-our-relationships-one-email-at-a-time/",
-      "publishedAt": "2026-12-27T01:30:47Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "8cf3af12a4679071",
-      "related": []
-    },
-    {
-      "id": "9c8f85ae75867c73",
-      "title": "SK 海力士提前量產 HBM4E，韓系記憶體雙雄競爭升溫",
-      "url": "https://finance.technews.tw/2026/12/27/skhynix-hbm4e/",
-      "publishedAt": "2026-12-27T01:21:50Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "9c8f85ae75867c73",
       "related": []
     },
     {
@@ -250,16 +280,6 @@
       "related": []
     },
     {
-      "id": "ceae49da980853fa",
-      "title": "Google公布多代理人研究系統Model Specializer協助領域專家調校LLM",
-      "url": "https://www.ithome.com.tw/news/181647",
-      "publishedAt": "2026-12-24T04:12:09Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "ceae49da980853fa",
-      "related": []
-    },
-    {
       "id": "a685e3e78c8ead7f",
       "title": "AI趨勢周報第297期：中信銀派8支AI代理解讀老COBOL程式",
       "url": "https://www.ithome.com.tw/news/181669",
@@ -267,26 +287,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "a685e3e78c8ead7f",
-      "related": []
-    },
-    {
-      "id": "3349dd6f97327f61",
-      "title": "要幫保險業者走完AI開發的前30步，國泰人壽揭露保險大語言模型建置策略",
-      "url": "https://www.ithome.com.tw/news/181667",
-      "publishedAt": "2026-12-23T22:12:41Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "3349dd6f97327f61",
-      "related": []
-    },
-    {
-      "id": "fa49339c74f936ab",
-      "title": "GitHub推送保護新增8類憑證攔截，防範CI/CD權杖與雲端金鑰外洩",
-      "url": "https://www.ithome.com.tw/news/181662",
-      "publishedAt": "2026-12-23T22:12:20Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "fa49339c74f936ab",
       "related": []
     }
   ]
