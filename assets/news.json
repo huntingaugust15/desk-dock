@@ -1,144 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T09:56:07Z",
-  "contentUpdatedAt": "2026-12-29T09:56:07Z",
+  "generatedAt": "2026-12-29T17:51:33Z",
+  "contentUpdatedAt": "2026-12-29T17:51:33Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-29T09:56:07Z",
+      "lastSuccess": "2026-12-29T17:51:33Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-29T09:56:07Z",
+      "lastSuccess": "2026-12-29T17:51:33Z",
       "ok": true
     }
   ],
   "articles": [
-    {
-      "id": "18281b09a8e30da4",
-      "title": "中國營收占比最高近 4 成！美國出口管制升級，設備商客戶恐重新洗牌",
-      "url": "https://technews.tw/2026/12/29/us-china-equipment/",
-      "publishedAt": "2026-12-29T07:22:05Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "18281b09a8e30da4",
-      "related": []
-    },
-    {
-      "id": "1730bd801b7eedbd",
-      "title": "遠征 2.5 萬公里通過冰封測試！台塑新智能國產電池切入氫能巴士供應鏈",
-      "url": "https://finance.technews.tw/2026/12/29/fuel-cell-electric-vehicle/",
-      "publishedAt": "2026-12-29T07:05:24Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "1730bd801b7eedbd",
-      "related": []
-    },
-    {
-      "id": "c10bf6eb61b89fc0",
-      "title": "台灣大「撬走」愛爾達，MyVideo TV 搶攻體育轉播市場",
-      "url": "https://finance.technews.tw/2026/12/29/myvideo-tv/",
-      "publishedAt": "2026-12-29T07:04:28Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c10bf6eb61b89fc0",
-      "related": []
-    },
-    {
-      "id": "31ccb500161877f6",
-      "title": "同樣價格記憶體容量減半，Nothing 新機僅配 4GB RAM",
-      "url": "https://technews.tw/2026/12/29/nothing-4gb-ram/",
-      "publishedAt": "2026-12-29T06:44:27Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "31ccb500161877f6",
-      "related": []
-    },
-    {
-      "id": "60bab767eb6caf39",
-      "title": "Google DeepMind 揭密「駕訓班教練」安全機制，先假設代理不可信、以 AI 監控 AI",
-      "url": "https://infosecu.technews.tw/2026/12/29/google-deepmind-driving-instructor-safety-mechanism/",
-      "publishedAt": "2026-12-29T06:40:42Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "60bab767eb6caf39",
-      "related": []
-    },
-    {
-      "id": "b169e6aea8348212",
-      "title": "美 AI 晶片出口管制趨嚴、Bloom Energy 反將受惠？",
-      "url": "https://technews.tw/2026/12/29/tighter-ai-chip-controls-could-benefit-bloom-energy/",
-      "publishedAt": "2026-12-29T06:40:14Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b169e6aea8348212",
-      "related": []
-    },
-    {
-      "id": "b683ec0d0b51a395",
-      "title": "美國強化出口管制、消費性需求不振，1Q27 DRAM 合約價估漲幅收斂，NAND Flash 轉為下跌",
-      "url": "https://technews.tw/2026/12/29/us-export-controls-weak-demand-1q27-dram-price-gains-nand-flash-decline/",
-      "publishedAt": "2026-12-29T06:31:13Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b683ec0d0b51a395",
-      "related": []
-    },
-    {
-      "id": "e2b92e2b7eab40e9",
-      "title": "粉絲靠 AI 製鬼滅之刃電影完結篇，索尼出手下架",
-      "url": "https://technews.tw/2026/12/29/fans-ai-demon-slayer-finale-sony-takedown/",
-      "publishedAt": "2026-12-29T06:30:51Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "e2b92e2b7eab40e9",
-      "related": []
-    },
-    {
-      "id": "9dc2c65e847ed214",
-      "title": "中國 LNG 船接單激增 韓造船業最後堡壘拉警報",
-      "url": "https://finance.technews.tw/2026/12/29/south-korea-shipbuilding-industry-faces-growing-competition-from-china/",
-      "publishedAt": "2026-12-29T06:20:00Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "9dc2c65e847ed214",
-      "related": []
-    },
-    {
-      "id": "d3e540cf55dd2d45",
-      "title": "中國加緊布局軍用機器人，引起美國專家警惕",
-      "url": "https://technews.tw/2026/12/29/china-military-robots-deployment-us-experts-alarm/",
-      "publishedAt": "2026-12-29T06:10:38Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d3e540cf55dd2d45",
-      "related": []
-    },
-    {
-      "id": "ed51e47e5ddbcaa6",
-      "title": "因應 HNDL 攻擊威脅！安瑞科技攜手安誠資訊對接金管會 PQC 遷移指引",
-      "url": "https://infosecu.technews.tw/2026/12/29/harvest-now/",
-      "publishedAt": "2026-12-29T06:07:33Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ed51e47e5ddbcaa6",
-      "related": []
-    },
-    {
-      "id": "ce7933a7ced42c70",
-      "title": "傳明年先進製程漲價，台積電：與客戶合作提供價值",
-      "url": "https://technews.tw/2026/12/29/tsmc-advanced-process-price-hike-rumors-response/",
-      "publishedAt": "2026-12-29T06:00:24Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ce7933a7ced42c70",
-      "related": []
-    },
     {
       "id": "6352a950029cc738",
       "title": "韓國Naver Cloud代管Kubernetes服務遭網攻，約200家公部門客戶受影響，部分管理員資訊外洩",
@@ -270,16 +150,6 @@
       "related": []
     },
     {
-      "id": "963acfa14774111c",
-      "title": "Claude Desktop被爆內藏裝置掃描模組，Anthropic緊急撤銷",
-      "url": "https://www.ithome.com.tw/news/181737",
-      "publishedAt": "2026-12-29T02:12:56Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "963acfa14774111c",
-      "related": []
-    },
-    {
       "id": "2a855369fda500d8",
       "title": "伊萊克斯澳洲零售網站被植入惡意Script，近1.8萬名客戶信用卡資訊恐外洩",
       "url": "https://www.ithome.com.tw/news/181738",
@@ -287,6 +157,136 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "2a855369fda500d8",
+      "related": []
+    },
+    {
+      "id": "595aa90960f2a7cb",
+      "title": "Ansible Galaxy遭零時差漏洞攻擊，官方緊急關閉套件分享平臺",
+      "url": "https://www.ithome.com.tw/news/181739",
+      "publishedAt": "2026-12-29T02:12:46Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "595aa90960f2a7cb",
+      "related": []
+    },
+    {
+      "id": "44e36d39192d7675",
+      "title": "AI 爬蟲癱瘓英國檔案館網站，使典藏機構成本攀升、公共服務受威脅",
+      "url": "https://infosecu.technews.tw/2026/12/29/how-ai-bad-bots-are-threatening-public-access-to-uk-cultural-archives/",
+      "publishedAt": "2026-12-29T00:30:09Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "44e36d39192d7675",
+      "related": []
+    },
+    {
+      "id": "640276c9d3f37eb1",
+      "title": "中國 DRAM 大廠長鑫存儲，被美國防部移出黑名單",
+      "url": "https://technews.tw/2026/12/29/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies/",
+      "publishedAt": "2026-12-29T00:25:41Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "640276c9d3f37eb1",
+      "related": []
+    },
+    {
+      "id": "bd5920060460841b",
+      "title": "AI 代理助攻入侵五個遊戲下載網站，將合法下載檔案替換成惡意程式",
+      "url": "https://infosecu.technews.tw/2026/12/29/attacker-uses-ai-to-hijack-five-gaming-and-software-download-sites-to-spread-windows-malware/",
+      "publishedAt": "2026-12-29T00:20:42Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "bd5920060460841b",
+      "related": []
+    },
+    {
+      "id": "1637482a34863c5f",
+      "title": "2026 年全球 IPO 籌資額翻倍 Anthropic／SpaceX 占一半",
+      "url": "https://finance.technews.tw/2026/12/29/2026-global-ipo-fundraising-double-anthropic-spacex/",
+      "publishedAt": "2026-12-29T00:15:45Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "1637482a34863c5f",
+      "related": []
+    },
+    {
+      "id": "2385478f04387d9f",
+      "title": "大日本印刷擴建半導體生產基地，日本材料大廠看準 AI 世代商機",
+      "url": "https://finance.technews.tw/2026/12/29/dnp-ai/",
+      "publishedAt": "2026-12-29T00:00:21Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "2385478f04387d9f",
+      "related": []
+    },
+    {
+      "id": "d66c12913acabd0b",
+      "title": "切勿輕忽美國《出口管制現代化法案》對台灣「受管制」晶片供應鏈的影響",
+      "url": "https://finance.technews.tw/2026/12/29/us-export-control-reform-act-impact-taiwan-chip-supply-chain/",
+      "publishedAt": "2026-12-28T23:50:19Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "d66c12913acabd0b",
+      "related": []
+    },
+    {
+      "id": "be44c4709b6d33e5",
+      "title": "AI 產品展示為何都愛木質自然風？設計師揭兩大關鍵：沖淡不安感與同溫層效應",
+      "url": "https://technews.tw/2026/12/29/ai-advertising-warm-aesthetic/",
+      "publishedAt": "2026-12-28T23:40:45Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "be44c4709b6d33e5",
+      "related": []
+    },
+    {
+      "id": "be3aa843b641d383",
+      "title": "沙烏地阿拉伯主權基金將旗下遊戲部門與美商藝電合併為全球遊戲新巨頭",
+      "url": "https://finance.technews.tw/2026/12/29/pif-confirms-savvy-merger-with-ea/",
+      "publishedAt": "2026-12-28T23:30:33Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "be3aa843b641d383",
+      "related": []
+    },
+    {
+      "id": "5e6a61c9fb83a029",
+      "title": "瑞典團隊開發 3 分鐘檢測法，快速估算退役電動車電池剩餘容量",
+      "url": "https://technews.tw/2026/12/29/a-3-minute-test-could-give-old-ev-batteries-a-second-life/",
+      "publishedAt": "2026-12-28T23:20:10Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5e6a61c9fb83a029",
+      "related": []
+    },
+    {
+      "id": "63b01a6dd94307c4",
+      "title": "微軟推出 Windows XP 經典桌布致敬版，全程沒用生成式 AI",
+      "url": "https://technews.tw/2026/12/29/microsoft-unveils-windows-xp-wallpaper-tribute-created-without-generative-ai/",
+      "publishedAt": "2026-12-28T23:10:26Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "63b01a6dd94307c4",
+      "related": []
+    },
+    {
+      "id": "4fee0f713df52f52",
+      "title": "輝達 RTX 5090 疑自韓大量流入中國，拆散熱器運裸板致韓顯卡飆上 1,600 萬韓圜",
+      "url": "https://technews.tw/2026/12/28/nvidia-rtx-5090-smuggled-south-korea-china/",
+      "publishedAt": "2026-12-28T10:00:27Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "4fee0f713df52f52",
+      "related": []
+    },
+    {
+      "id": "f01b493eed454f2b",
+      "title": "關鍵零組件缺貨！上海微電子 DUV 設備今年恐僅產 5 台，追上 ASML 難上加難",
+      "url": "https://technews.tw/2026/12/28/component-shortages-china-top-duv-toolmaker/",
+      "publishedAt": "2026-12-28T09:51:52Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f01b493eed454f2b",
       "related": []
     }
   ]
