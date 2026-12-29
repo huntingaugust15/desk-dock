@@ -1,24 +1,114 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T17:51:33Z",
-  "contentUpdatedAt": "2026-12-29T17:51:33Z",
+  "generatedAt": "2026-12-29T23:24:49Z",
+  "contentUpdatedAt": "2026-12-29T23:24:49Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-29T17:51:33Z",
+      "lastSuccess": "2026-12-29T23:24:49Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-29T17:51:33Z",
+      "lastSuccess": "2026-12-29T23:24:49Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "6a94000b2f4e1f9a",
+      "title": "MyData 爆資安事件 數發部：45 萬戶籍資料恐被不當下載",
+      "url": "https://infosecu.technews.tw/2026/12/29/mydata-data-breach-security-incident-ministry-of-information-and-communications-450000-household-registration-data-may-be-improperly-downloaded/",
+      "publishedAt": "2026-12-29T12:12:08Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "6a94000b2f4e1f9a",
+      "related": []
+    },
+    {
+      "id": "5ec34fb186829ec2",
+      "title": "Instagram 負責人承認 2026 年 AI 預測兩項落空，OpenAI 未上市、模型龍頭頻換手",
+      "url": "https://technews.tw/2026/12/29/instagram-boss-reveals-what-he-got-wrong-about-ai-in-2026/",
+      "publishedAt": "2026-12-29T10:50:28Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5ec34fb186829ec2",
+      "related": []
+    },
+    {
+      "id": "4ac8bc9f576e365d",
+      "title": "南茂砸 16.8 億建自動倉儲大樓，另簽 240 億聯貸；宇瞻亦加碼籌資 50 億",
+      "url": "https://finance.technews.tw/2026/12/29/chipmos-apacer-invest-and-money/",
+      "publishedAt": "2026-12-29T09:09:34Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "4ac8bc9f576e365d",
+      "related": []
+    },
+    {
+      "id": "962ea797edb249e9",
+      "title": "強化半導體測試設備維修量能！南茂砸 2.28 億元取得捷創 7.74% 股權",
+      "url": "https://finance.technews.tw/2026/12/29/chipmos-jtron-stock/",
+      "publishedAt": "2026-12-29T08:50:22Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "962ea797edb249e9",
+      "related": []
+    },
+    {
+      "id": "f347560b3a64dcec",
+      "title": "赴美設廠成本與回收壓力浮現，台積電曾走過艱辛韓廠如今也遇上",
+      "url": "https://finance.technews.tw/2026/12/29/costs-and-payback-pressures-emerge-for-us-manufacturing-expansion/",
+      "publishedAt": "2026-12-29T08:45:22Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f347560b3a64dcec",
+      "related": []
+    },
+    {
+      "id": "176dca70d56e8362",
+      "title": "東元攜手台廠簽署 MOU，搶攻國產氫能巴士商機",
+      "url": "https://technews.tw/2026/12/29/teco-hydrogen-valley-power-mou-domestic-hydrogen-bus/",
+      "publishedAt": "2026-12-29T08:39:05Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "176dca70d56e8362",
+      "related": []
+    },
+    {
+      "id": "f0eba94c0b99e2a3",
+      "title": "外媒爆 SpaceX 狂掃 2,500 億美元晶片享破盤價？馬斯克親上火線闢謠：輝達訂價超嚴格",
+      "url": "https://finance.technews.tw/2026/12/29/musk-nvidia-no-special-discounts-spacex/",
+      "publishedAt": "2026-12-29T08:10:36Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f0eba94c0b99e2a3",
+      "related": []
+    },
+    {
+      "id": "c1ebdc23f6b75676",
+      "title": "ChatGPT 解鎖 iOS 開發新體驗，直接在 iPhone 預覽 App 原型",
+      "url": "https://technews.tw/2026/12/29/you-can-now-build-and-preview-iphone-apps-from-your-iphone/",
+      "publishedAt": "2026-12-29T07:59:34Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "c1ebdc23f6b75676",
+      "related": []
+    },
+    {
+      "id": "b8cf89bbf51cd89f",
+      "title": "加百裕降低 3C 電池依賴，無人機、BBU 接棒成長",
+      "url": "https://technews.tw/2026/12/29/gateway-transforms-high-end-battery-market-non-3c-revenue-80-percent/",
+      "publishedAt": "2026-12-29T07:43:25Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b8cf89bbf51cd89f",
+      "related": []
+    },
     {
       "id": "6352a950029cc738",
       "title": "韓國Naver Cloud代管Kubernetes服務遭網攻，約200家公部門客戶受影響，部分管理員資訊外洩",
@@ -167,126 +257,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "595aa90960f2a7cb",
-      "related": []
-    },
-    {
-      "id": "44e36d39192d7675",
-      "title": "AI 爬蟲癱瘓英國檔案館網站，使典藏機構成本攀升、公共服務受威脅",
-      "url": "https://infosecu.technews.tw/2026/12/29/how-ai-bad-bots-are-threatening-public-access-to-uk-cultural-archives/",
-      "publishedAt": "2026-12-29T00:30:09Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "44e36d39192d7675",
-      "related": []
-    },
-    {
-      "id": "640276c9d3f37eb1",
-      "title": "中國 DRAM 大廠長鑫存儲，被美國防部移出黑名單",
-      "url": "https://technews.tw/2026/12/29/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies/",
-      "publishedAt": "2026-12-29T00:25:41Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "640276c9d3f37eb1",
-      "related": []
-    },
-    {
-      "id": "bd5920060460841b",
-      "title": "AI 代理助攻入侵五個遊戲下載網站，將合法下載檔案替換成惡意程式",
-      "url": "https://infosecu.technews.tw/2026/12/29/attacker-uses-ai-to-hijack-five-gaming-and-software-download-sites-to-spread-windows-malware/",
-      "publishedAt": "2026-12-29T00:20:42Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "bd5920060460841b",
-      "related": []
-    },
-    {
-      "id": "1637482a34863c5f",
-      "title": "2026 年全球 IPO 籌資額翻倍 Anthropic／SpaceX 占一半",
-      "url": "https://finance.technews.tw/2026/12/29/2026-global-ipo-fundraising-double-anthropic-spacex/",
-      "publishedAt": "2026-12-29T00:15:45Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "1637482a34863c5f",
-      "related": []
-    },
-    {
-      "id": "2385478f04387d9f",
-      "title": "大日本印刷擴建半導體生產基地，日本材料大廠看準 AI 世代商機",
-      "url": "https://finance.technews.tw/2026/12/29/dnp-ai/",
-      "publishedAt": "2026-12-29T00:00:21Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2385478f04387d9f",
-      "related": []
-    },
-    {
-      "id": "d66c12913acabd0b",
-      "title": "切勿輕忽美國《出口管制現代化法案》對台灣「受管制」晶片供應鏈的影響",
-      "url": "https://finance.technews.tw/2026/12/29/us-export-control-reform-act-impact-taiwan-chip-supply-chain/",
-      "publishedAt": "2026-12-28T23:50:19Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d66c12913acabd0b",
-      "related": []
-    },
-    {
-      "id": "be44c4709b6d33e5",
-      "title": "AI 產品展示為何都愛木質自然風？設計師揭兩大關鍵：沖淡不安感與同溫層效應",
-      "url": "https://technews.tw/2026/12/29/ai-advertising-warm-aesthetic/",
-      "publishedAt": "2026-12-28T23:40:45Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "be44c4709b6d33e5",
-      "related": []
-    },
-    {
-      "id": "be3aa843b641d383",
-      "title": "沙烏地阿拉伯主權基金將旗下遊戲部門與美商藝電合併為全球遊戲新巨頭",
-      "url": "https://finance.technews.tw/2026/12/29/pif-confirms-savvy-merger-with-ea/",
-      "publishedAt": "2026-12-28T23:30:33Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "be3aa843b641d383",
-      "related": []
-    },
-    {
-      "id": "5e6a61c9fb83a029",
-      "title": "瑞典團隊開發 3 分鐘檢測法，快速估算退役電動車電池剩餘容量",
-      "url": "https://technews.tw/2026/12/29/a-3-minute-test-could-give-old-ev-batteries-a-second-life/",
-      "publishedAt": "2026-12-28T23:20:10Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5e6a61c9fb83a029",
-      "related": []
-    },
-    {
-      "id": "63b01a6dd94307c4",
-      "title": "微軟推出 Windows XP 經典桌布致敬版，全程沒用生成式 AI",
-      "url": "https://technews.tw/2026/12/29/microsoft-unveils-windows-xp-wallpaper-tribute-created-without-generative-ai/",
-      "publishedAt": "2026-12-28T23:10:26Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "63b01a6dd94307c4",
-      "related": []
-    },
-    {
-      "id": "4fee0f713df52f52",
-      "title": "輝達 RTX 5090 疑自韓大量流入中國，拆散熱器運裸板致韓顯卡飆上 1,600 萬韓圜",
-      "url": "https://technews.tw/2026/12/28/nvidia-rtx-5090-smuggled-south-korea-china/",
-      "publishedAt": "2026-12-28T10:00:27Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "4fee0f713df52f52",
-      "related": []
-    },
-    {
-      "id": "f01b493eed454f2b",
-      "title": "關鍵零組件缺貨！上海微電子 DUV 設備今年恐僅產 5 台，追上 ASML 難上加難",
-      "url": "https://technews.tw/2026/12/28/component-shortages-china-top-duv-toolmaker/",
-      "publishedAt": "2026-12-28T09:51:52Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f01b493eed454f2b",
       "related": []
     }
   ]

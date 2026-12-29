@@ -1,27 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T17:51:35Z",
+  "generatedAt": "2026-12-29T23:24:50Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-29T17:51:35Z"
+      "checkedAt": "2026-12-29T23:24:50Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-29T17:51:35Z"
+      "checkedAt": "2026-12-29T23:24:50Z"
     }
   ],
   "partial": false,
   "articles": [
-    {
-      "id": "5403e4420de20b1e",
-      "title": "Arsenal latest: French club want to sign highly-rated academy player",
-      "url": "https://www.skysports.com/football/live-blog/11670/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "publishedAt": "2026-12-28T17:49:00Z",
-      "source": "Sky Sports"
-    },
     {
       "id": "19b27537a2216dc9",
       "title": "Merson: Vini Jr signing would be box office!",
