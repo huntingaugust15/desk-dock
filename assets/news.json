@@ -1,24 +1,104 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T23:24:49Z",
-  "contentUpdatedAt": "2026-12-29T23:24:49Z",
+  "generatedAt": "2026-12-30T03:41:39Z",
+  "contentUpdatedAt": "2026-12-30T03:41:39Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-29T23:24:49Z",
+      "lastSuccess": "2026-12-30T03:41:39Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-29T23:24:49Z",
+      "lastSuccess": "2026-12-30T03:41:39Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "0020d7f0f457a6ef",
+      "title": "數發部開放MyData個資外洩事件查詢服務，民眾可上網確認是否受影響",
+      "url": "https://www.ithome.com.tw/news/181792",
+      "publishedAt": "2026-12-30T03:12:43Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "0020d7f0f457a6ef",
+      "related": []
+    },
+    {
+      "id": "125ad2fe9278e9bb",
+      "title": "CISA新增4個已遭利用漏洞至KEV，涵蓋GLPI、CAREL及Nu Html Checker",
+      "url": "https://www.ithome.com.tw/news/181795",
+      "publishedAt": "2026-12-30T03:12:41Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "125ad2fe9278e9bb",
+      "related": []
+    },
+    {
+      "id": "732a286ca5ad7a2f",
+      "title": "駭客從測試環境竊走Google Gemini 4 Hydrogen、Carbon部分版本的程式碼",
+      "url": "https://www.ithome.com.tw/news/181793",
+      "publishedAt": "2026-12-30T03:12:40Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "732a286ca5ad7a2f",
+      "related": []
+    },
+    {
+      "id": "1f5ee7240323ded8",
+      "title": "AI代理人發現glibc潛藏26年的漏洞，可免密碼取得Linux最高權限",
+      "url": "https://www.ithome.com.tw/news/181796",
+      "publishedAt": "2026-12-30T03:12:10Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "1f5ee7240323ded8",
+      "related": []
+    },
+    {
+      "id": "fe52ed874abdfb39",
+      "title": "日本政府Mynaportal相關電子申請系統遭駭，約30萬人個資恐外洩，涉及個人編號及銀行帳號",
+      "url": "https://www.ithome.com.tw/news/181791",
+      "publishedAt": "2026-12-30T03:12:06Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "fe52ed874abdfb39",
+      "related": []
+    },
+    {
+      "id": "8acaa66f0930f3cd",
+      "title": "開源網路監控工具Cacti爆出9.8分重大漏洞，駭客可在特定Nginx組態下無須登入就建立管理員帳號",
+      "url": "https://www.ithome.com.tw/news/181790",
+      "publishedAt": "2026-12-30T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "8acaa66f0930f3cd",
+      "related": []
+    },
+    {
+      "id": "2cfddfa8a7e6621f",
+      "title": "駭客利用AI代理加速入侵、重大漏洞迅速遭利用，SentinelOne揭示2026年資安威脅變化",
+      "url": "https://www.ithome.com.tw/news/181735",
+      "publishedAt": "2026-12-30T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "2cfddfa8a7e6621f",
+      "related": []
+    },
+    {
+      "id": "448778d788950fb4",
+      "title": "Cohere與Aleph Alpha完成合併，擴大AI業務並推動歐洲主權AI基礎設施發展",
+      "url": "https://www.ithome.com.tw/news/181671",
+      "publishedAt": "2026-12-30T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "448778d788950fb4",
+      "related": []
+    },
     {
       "id": "6a94000b2f4e1f9a",
       "title": "MyData 爆資安事件 數發部：45 萬戶籍資料恐被不當下載",
@@ -177,86 +257,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "7d03589348532511",
-      "related": []
-    },
-    {
-      "id": "e2ff70399e930ecf",
-      "title": "美國CISA警告SonicWall SMA 1000等3個系統的漏洞遭積極利用",
-      "url": "https://www.ithome.com.tw/news/181746",
-      "publishedAt": "2026-12-29T04:12:11Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "e2ff70399e930ecf",
-      "related": []
-    },
-    {
-      "id": "210747e148e4886a",
-      "title": "VMware vCenter重大漏洞公開5天即遭利用，駭客69秒竊取逾1,500筆SSO目錄資料",
-      "url": "https://www.ithome.com.tw/news/181750",
-      "publishedAt": "2026-12-29T04:12:08Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "210747e148e4886a",
-      "related": []
-    },
-    {
-      "id": "422051a68199356d",
-      "title": "Proxmox VE修補主控臺重大漏洞，若未更新可能導致容器使用者取得底層主機root權限",
-      "url": "https://www.ithome.com.tw/news/181745",
-      "publishedAt": "2026-12-29T03:12:41Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "422051a68199356d",
-      "related": []
-    },
-    {
-      "id": "815109d317dcbf9e",
-      "title": "三商家購會員資料遭未授權存取、宏塑伺服器遭加密攻擊",
-      "url": "https://www.ithome.com.tw/news/181744",
-      "publishedAt": "2026-12-29T03:12:28Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "815109d317dcbf9e",
-      "related": []
-    },
-    {
-      "id": "1ad6bb8abad668ea",
-      "title": "Windows 11與Windows Server傳出尚未修補的SMB簽章漏洞，攻擊者可能藉此竄改檔案分享流量",
-      "url": "https://www.ithome.com.tw/news/181743",
-      "publishedAt": "2026-12-29T03:12:09Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "1ad6bb8abad668ea",
-      "related": []
-    },
-    {
-      "id": "2ec20d8f9860630e",
-      "title": "資安署公布2026政府網路攻防演練成果，發掘近400項潛在弱點，存取控管及身分驗證問題占逾四成",
-      "url": "https://www.ithome.com.tw/news/181740",
-      "publishedAt": "2026-12-29T03:12:06Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "2ec20d8f9860630e",
-      "related": []
-    },
-    {
-      "id": "2a855369fda500d8",
-      "title": "伊萊克斯澳洲零售網站被植入惡意Script，近1.8萬名客戶信用卡資訊恐外洩",
-      "url": "https://www.ithome.com.tw/news/181738",
-      "publishedAt": "2026-12-29T02:12:48Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "2a855369fda500d8",
-      "related": []
-    },
-    {
-      "id": "595aa90960f2a7cb",
-      "title": "Ansible Galaxy遭零時差漏洞攻擊，官方緊急關閉套件分享平臺",
-      "url": "https://www.ithome.com.tw/news/181739",
-      "publishedAt": "2026-12-29T02:12:46Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "595aa90960f2a7cb",
       "related": []
     }
   ]
