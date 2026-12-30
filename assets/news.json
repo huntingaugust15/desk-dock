@@ -1,27 +1,177 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T03:41:39Z",
-  "contentUpdatedAt": "2026-12-30T03:41:39Z",
+  "generatedAt": "2026-12-30T11:44:39Z",
+  "contentUpdatedAt": "2026-12-30T11:44:39Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-30T03:41:39Z",
+      "lastSuccess": "2026-12-30T11:44:39Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-30T03:41:39Z",
+      "lastSuccess": "2026-12-30T11:44:39Z",
       "ok": true
     }
   ],
   "articles": [
     {
+      "id": "b78089cb39ecf322",
+      "title": "《哈利波特》影集開播收視告捷 刷新 HBO 首播紀錄",
+      "url": "https://technews.tw/2026/12/30/harry-potter-tv-series-breaks-hbo-premiere-records/",
+      "publishedAt": "2026-12-30T04:20:54Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b78089cb39ecf322",
+      "related": []
+    },
+    {
+      "id": "c64abe6fe77b54a3",
+      "title": "美國國會推動強制性AI監管，5大科技業執行長明年2月將赴眾院作證",
+      "url": "https://www.ithome.com.tw/news/181797",
+      "publishedAt": "2026-12-30T04:12:56Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "c64abe6fe77b54a3",
+      "related": []
+    },
+    {
+      "id": "c9e8f956f0cabcb9",
+      "title": "攻擊者利用NemesIIS漏洞部署NukeRAT開源控制框架，研究人員發現61種建置版本",
+      "url": "https://www.ithome.com.tw/news/181800",
+      "publishedAt": "2026-12-30T04:12:54Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "c9e8f956f0cabcb9",
+      "related": []
+    },
+    {
+      "id": "cf86a8c11dd6b4be",
+      "title": "Apache Axis已知漏洞未修補，Citrix端點管理雲端服務遭駭導致客戶資料外洩",
+      "url": "https://www.ithome.com.tw/news/181799",
+      "publishedAt": "2026-12-30T04:12:10Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "cf86a8c11dd6b4be",
+      "related": []
+    },
+    {
+      "id": "b847de2cff8a8fd1",
+      "title": "SOCRadar統計2026年末全球銀行資安事件，近半數遭第三方供應商波及，5家供應商就牽涉74起",
+      "url": "https://www.ithome.com.tw/news/181802",
+      "publishedAt": "2026-12-30T04:12:04Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "b847de2cff8a8fd1",
+      "related": []
+    },
+    {
+      "id": "8a17a2f8bedcc2b2",
+      "title": "日立與京都大學共建 AI 平台，加速無鉛鈣鈦礦太陽能電池走向量產",
+      "url": "https://technews.tw/2026/12/30/hitachi-kyoto-university-build-ai-platform-for-lead-free-perovskites/",
+      "publishedAt": "2026-12-30T04:10:03Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "8a17a2f8bedcc2b2",
+      "related": []
+    },
+    {
+      "id": "488d1f8ca80a9b76",
+      "title": "Nothing 執行長評 iPhone Duo 為市面上最佳摺疊機，稱對手靠供應鏈外洩搶推寬版設計",
+      "url": "https://ccc.technews.tw/2026/12/30/nothing-ceo-praises-iphone-duo-best-foldable/",
+      "publishedAt": "2026-12-30T04:00:59Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "488d1f8ca80a9b76",
+      "related": []
+    },
+    {
+      "id": "183ebe97f3c7de7b",
+      "title": "LINE 收到不明壓縮檔，資安署示警暗藏惡意程式勿開啟",
+      "url": "https://infosecu.technews.tw/2026/12/30/fake-tax-notices-on-line-contain-malware/",
+      "publishedAt": "2026-12-30T03:50:26Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "183ebe97f3c7de7b",
+      "related": []
+    },
+    {
+      "id": "507db8c64cd7cf97",
+      "title": "1X 家用人型機器人 Neo 開始出貨，首批僅限親友並取消真人遠端操控",
+      "url": "https://technews.tw/2026/12/30/1x-says-its-shipping-robots-to-friends-and-family-and-remote-operators-wont-control-them/",
+      "publishedAt": "2026-12-30T03:40:01Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "507db8c64cd7cf97",
+      "related": []
+    },
+    {
+      "id": "85c71c4d85218b03",
+      "title": "北韓駭客今年竊幣近 70 億美元 創歷史新高",
+      "url": "https://infosecu.technews.tw/2026/12/30/north-korea-stole-virtual-assets-worth-6-9-billion-in-2026-seoul-says/",
+      "publishedAt": "2026-12-30T03:35:03Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "85c71c4d85218b03",
+      "related": []
+    },
+    {
+      "id": "b596db858400675d",
+      "title": "從歐美醫院停擺到新加坡百萬個資外洩，AI 駭客工具 Artex 引爆全球網攻潮",
+      "url": "https://infosecu.technews.tw/2026/12/30/ai-hacking-tool-artex-sweeps-globe/",
+      "publishedAt": "2026-12-30T03:30:26Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b596db858400675d",
+      "related": []
+    },
+    {
+      "id": "f4de7c44b650f344",
+      "title": "不用換顯卡就能免費升級？開源工具解鎖 RTX 40 系列隱藏核心",
+      "url": "https://technews.tw/2026/12/30/nvidia-geforce-rtx-40-series-cuda/",
+      "publishedAt": "2026-12-30T03:30:14Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f4de7c44b650f344",
+      "related": []
+    },
+    {
+      "id": "d14bf1b85ef8eeda",
+      "title": "企業 AI 閘道成駭客新跳板！開源 LiteLLM 爆多起攻擊，目標從盜算力轉向入侵內網",
+      "url": "https://infosecu.technews.tw/2026/12/30/attacker-targets-ai-gateways-for-cloud-takeover-and-credential-theft/",
+      "publishedAt": "2026-12-30T03:25:26Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "d14bf1b85ef8eeda",
+      "related": []
+    },
+    {
+      "id": "91b5965a48ceb99b",
+      "title": "身價 3,820 億美元卻只領 8 萬年薪，貝佐斯：多拿會覺得很彆扭",
+      "url": "https://finance.technews.tw/2026/12/30/bezos-380b-net-worth-80k-salary-refuses-bonus/",
+      "publishedAt": "2026-12-30T03:15:47Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "91b5965a48ceb99b",
+      "related": []
+    },
+    {
+      "id": "fb7ff6c4456d7474",
+      "title": "記憶體晶片現貨價跌近三成，消費者為何仍買不到便宜貨？",
+      "url": "https://technews.tw/2026/12/30/memory-consumer-electronics/",
+      "publishedAt": "2026-12-30T03:14:29Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "fb7ff6c4456d7474",
+      "related": []
+    },
+    {
       "id": "0020d7f0f457a6ef",
-      "title": "數發部開放MyData個資外洩事件查詢服務，民眾可上網確認是否受影響",
+      "title": "數發部開放MyData個資影響查詢服務，民眾可上網確認是否受影響",
       "url": "https://www.ithome.com.tw/news/181792",
       "publishedAt": "2026-12-30T03:12:43Z",
       "sourceId": "ithome",
@@ -31,7 +181,7 @@
     },
     {
       "id": "125ad2fe9278e9bb",
-      "title": "CISA新增4個已遭利用漏洞至KEV，涵蓋GLPI、CAREL及Nu Html Checker",
+      "title": "CISA新增4個已遭利用漏洞至KEV，涵蓋GLPI、Carel及Nu Html Checker",
       "url": "https://www.ithome.com.tw/news/181795",
       "publishedAt": "2026-12-30T03:12:41Z",
       "sourceId": "ithome",
@@ -47,6 +197,16 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "732a286ca5ad7a2f",
+      "related": []
+    },
+    {
+      "id": "b0ee42591ff9464e",
+      "title": "Anthropic證實行動版Claude亦涉及裝置掃描測試，將移除程式碼及刪除資料",
+      "url": "https://www.ithome.com.tw/news/181798",
+      "publishedAt": "2026-12-30T03:12:21Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "b0ee42591ff9464e",
       "related": []
     },
     {
@@ -67,6 +227,26 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "fe52ed874abdfb39",
+      "related": []
+    },
+    {
+      "id": "1d9f7fca88f2e90c",
+      "title": "Carel冷凍空調監控設備重大漏洞早在半年多前修補，直到近期才公開揭露，且已遭駭客利用",
+      "url": "https://www.ithome.com.tw/news/181794",
+      "publishedAt": "2026-12-30T03:12:03Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "1d9f7fca88f2e90c",
+      "related": []
+    },
+    {
+      "id": "5460d7ebe6b93494",
+      "title": "SK 海力士徵才點名英特爾，3D 堆疊 DRAM「sHBM」應用可能擴及伺服器 CPU",
+      "url": "https://finance.technews.tw/2026/12/30/sk-hynix-prepares-stacked-shbm-memory-and-explores-intel-processor-tie-up/",
+      "publishedAt": "2026-12-30T03:10:58Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5460d7ebe6b93494",
       "related": []
     },
     {
@@ -100,163 +280,13 @@
       "related": []
     },
     {
-      "id": "6a94000b2f4e1f9a",
-      "title": "MyData 爆資安事件 數發部：45 萬戶籍資料恐被不當下載",
-      "url": "https://infosecu.technews.tw/2026/12/29/mydata-data-breach-security-incident-ministry-of-information-and-communications-450000-household-registration-data-may-be-improperly-downloaded/",
-      "publishedAt": "2026-12-29T12:12:08Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6a94000b2f4e1f9a",
-      "related": []
-    },
-    {
-      "id": "5ec34fb186829ec2",
-      "title": "Instagram 負責人承認 2026 年 AI 預測兩項落空，OpenAI 未上市、模型龍頭頻換手",
-      "url": "https://technews.tw/2026/12/29/instagram-boss-reveals-what-he-got-wrong-about-ai-in-2026/",
-      "publishedAt": "2026-12-29T10:50:28Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5ec34fb186829ec2",
-      "related": []
-    },
-    {
-      "id": "4ac8bc9f576e365d",
-      "title": "南茂砸 16.8 億建自動倉儲大樓，另簽 240 億聯貸；宇瞻亦加碼籌資 50 億",
-      "url": "https://finance.technews.tw/2026/12/29/chipmos-apacer-invest-and-money/",
-      "publishedAt": "2026-12-29T09:09:34Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "4ac8bc9f576e365d",
-      "related": []
-    },
-    {
-      "id": "962ea797edb249e9",
-      "title": "強化半導體測試設備維修量能！南茂砸 2.28 億元取得捷創 7.74% 股權",
-      "url": "https://finance.technews.tw/2026/12/29/chipmos-jtron-stock/",
-      "publishedAt": "2026-12-29T08:50:22Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "962ea797edb249e9",
-      "related": []
-    },
-    {
-      "id": "f347560b3a64dcec",
-      "title": "赴美設廠成本與回收壓力浮現，台積電曾走過艱辛韓廠如今也遇上",
-      "url": "https://finance.technews.tw/2026/12/29/costs-and-payback-pressures-emerge-for-us-manufacturing-expansion/",
-      "publishedAt": "2026-12-29T08:45:22Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f347560b3a64dcec",
-      "related": []
-    },
-    {
-      "id": "176dca70d56e8362",
-      "title": "東元攜手台廠簽署 MOU，搶攻國產氫能巴士商機",
-      "url": "https://technews.tw/2026/12/29/teco-hydrogen-valley-power-mou-domestic-hydrogen-bus/",
-      "publishedAt": "2026-12-29T08:39:05Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "176dca70d56e8362",
-      "related": []
-    },
-    {
-      "id": "f0eba94c0b99e2a3",
-      "title": "外媒爆 SpaceX 狂掃 2,500 億美元晶片享破盤價？馬斯克親上火線闢謠：輝達訂價超嚴格",
-      "url": "https://finance.technews.tw/2026/12/29/musk-nvidia-no-special-discounts-spacex/",
-      "publishedAt": "2026-12-29T08:10:36Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f0eba94c0b99e2a3",
-      "related": []
-    },
-    {
-      "id": "c1ebdc23f6b75676",
-      "title": "ChatGPT 解鎖 iOS 開發新體驗，直接在 iPhone 預覽 App 原型",
-      "url": "https://technews.tw/2026/12/29/you-can-now-build-and-preview-iphone-apps-from-your-iphone/",
-      "publishedAt": "2026-12-29T07:59:34Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c1ebdc23f6b75676",
-      "related": []
-    },
-    {
-      "id": "b8cf89bbf51cd89f",
-      "title": "加百裕降低 3C 電池依賴，無人機、BBU 接棒成長",
-      "url": "https://technews.tw/2026/12/29/gateway-transforms-high-end-battery-market-non-3c-revenue-80-percent/",
-      "publishedAt": "2026-12-29T07:43:25Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b8cf89bbf51cd89f",
-      "related": []
-    },
-    {
-      "id": "6352a950029cc738",
-      "title": "韓國Naver Cloud代管Kubernetes服務遭網攻，約200家公部門客戶受影響，部分管理員資訊外洩",
-      "url": "https://www.ithome.com.tw/news/181747",
-      "publishedAt": "2026-12-29T04:12:48Z",
+      "id": "a9c7040308bbeceb",
+      "title": "Telegram語音辨識模型TinyASR改採Apache 2.0授權，支援手機離線轉錄",
+      "url": "https://www.ithome.com.tw/news/181815",
+      "publishedAt": "2026-12-29T23:12:51Z",
       "sourceId": "ithome",
       "sourceName": "iThome",
-      "clusterId": "6352a950029cc738",
-      "related": []
-    },
-    {
-      "id": "ad31041f62fecb5b",
-      "title": "新加坡首度起訴Megaspeed，涉嫌共謀非法轉移搭載Nvidia晶片的伺服器",
-      "url": "https://www.ithome.com.tw/news/181755",
-      "publishedAt": "2026-12-29T04:12:39Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "ad31041f62fecb5b",
-      "related": []
-    },
-    {
-      "id": "9da031025be7e903",
-      "title": "OpenSSH 10.7更換預設金鑰演算法，從Ed25519改用ECDSA P-384",
-      "url": "https://www.ithome.com.tw/news/181758",
-      "publishedAt": "2026-12-29T04:12:38Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "9da031025be7e903",
-      "related": []
-    },
-    {
-      "id": "59f561f1c65edcee",
-      "title": "ChatGPT現在可在iPhone上開發、預覽App，不需要Xcode",
-      "url": "https://www.ithome.com.tw/news/181760",
-      "publishedAt": "2026-12-29T04:12:33Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "59f561f1c65edcee",
-      "related": []
-    },
-    {
-      "id": "e94eebdc92f3cc2b",
-      "title": "川普政府超級智慧工作小組要求聯邦機關運用現行法規因應AI風險",
-      "url": "https://www.ithome.com.tw/news/181759",
-      "publishedAt": "2026-12-29T04:12:15Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "e94eebdc92f3cc2b",
-      "related": []
-    },
-    {
-      "id": "efdeed4ca188cbe1",
-      "title": "中國逾50家支付業者傳遭入侵，駭客操控銀行與企業直連介面，盜走數百萬元人民幣",
-      "url": "https://www.ithome.com.tw/news/181754",
-      "publishedAt": "2026-12-29T04:12:14Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "efdeed4ca188cbe1",
-      "related": []
-    },
-    {
-      "id": "7d03589348532511",
-      "title": "美國防部將長鑫儲存移出中國軍事企業名單，聯邦採購限制不受影響",
-      "url": "https://www.ithome.com.tw/news/181741",
-      "publishedAt": "2026-12-29T04:12:12Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "7d03589348532511",
+      "clusterId": "a9c7040308bbeceb",
       "related": []
     }
   ]
