@@ -1,24 +1,124 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T00:37:22Z",
-  "contentUpdatedAt": "2026-12-31T00:37:22Z",
+  "generatedAt": "2026-12-31T07:51:39Z",
+  "contentUpdatedAt": "2026-12-31T07:51:39Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-31T00:37:22Z",
+      "lastSuccess": "2026-12-31T07:51:39Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-31T00:37:22Z",
+      "lastSuccess": "2026-12-31T07:51:39Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "c3527a96b5e58e34",
+      "title": "Snap以最高5億美元和解青少年安全案，將限制每日使用時間",
+      "url": "https://www.ithome.com.tw/news/181831",
+      "publishedAt": "2026-12-31T04:12:47Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "c3527a96b5e58e34",
+      "related": []
+    },
+    {
+      "id": "9df7b3d001a34ba5",
+      "title": "Apache軟體基金會遭駭，Syncope展示環境成入侵破口，備份與憑證遭存取",
+      "url": "https://www.ithome.com.tw/news/181828",
+      "publishedAt": "2026-12-31T04:12:28Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "9df7b3d001a34ba5",
+      "related": []
+    },
+    {
+      "id": "5bc93a1597b7fb32",
+      "title": "和泰汽車委外教育訓練平臺遭駭，部分員工個資外洩",
+      "url": "https://www.ithome.com.tw/news/181830",
+      "publishedAt": "2026-12-31T04:12:26Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "5bc93a1597b7fb32",
+      "related": []
+    },
+    {
+      "id": "e6b264bbeafe577e",
+      "title": "國際刑警組織協調跨國執法行動HAECHI-VII打擊網路詐騙，查扣1.42億美元資產",
+      "url": "https://www.ithome.com.tw/news/181832",
+      "publishedAt": "2026-12-31T04:12:11Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "e6b264bbeafe577e",
+      "related": []
+    },
+    {
+      "id": "213db4ec7647db52",
+      "title": "日本數位廳電子申請系統、檔案共享系統接連被駭，恐有大量個資外洩",
+      "url": "https://www.ithome.com.tw/news/181833",
+      "publishedAt": "2026-12-31T04:12:06Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "213db4ec7647db52",
+      "related": []
+    },
+    {
+      "id": "58e13fb482abd176",
+      "title": "CISA新增8項已遭利用漏洞至KEV，涵蓋Trellix、PaperCut與VMware vCenter",
+      "url": "https://www.ithome.com.tw/news/181827",
+      "publishedAt": "2026-12-31T03:12:53Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "58e13fb482abd176",
+      "related": []
+    },
+    {
+      "id": "649b093370788bf2",
+      "title": "聲稱竊取三星資料的Hyflock駭客疑公開部分資訊，還要資安公司驗證真實性",
+      "url": "https://www.ithome.com.tw/news/181826",
+      "publishedAt": "2026-12-31T03:12:31Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "649b093370788bf2",
+      "related": []
+    },
+    {
+      "id": "dae43ad161c58b8c",
+      "title": "韓國金管會計畫分三階段實測AI代理金融交易，要求付款需本人逐筆核准",
+      "url": "https://www.ithome.com.tw/news/181824",
+      "publishedAt": "2026-12-31T03:12:24Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "dae43ad161c58b8c",
+      "related": []
+    },
+    {
+      "id": "6c81c37634b3413a",
+      "title": "SpaceX被爆暗中蒸餾Claude模型逾一年，以提升Grok能力",
+      "url": "https://www.ithome.com.tw/news/181825",
+      "publishedAt": "2026-12-31T03:12:15Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "6c81c37634b3413a",
+      "related": []
+    },
+    {
+      "id": "89c9e5a357c7c665",
+      "title": "美國保險比價平臺支援MCP，AI代理可取得多家車險核實後的保費",
+      "url": "https://www.ithome.com.tw/news/181816",
+      "publishedAt": "2026-12-31T00:12:28Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "89c9e5a357c7c665",
+      "related": []
+    },
     {
       "id": "3604f05e6714e346",
       "title": "微軟分析2027年AI資安趨勢，AI代理安全控管、網路犯罪自動化與AI輔助犯罪調查成焦點",
@@ -47,6 +147,26 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "4357414f49a74f1e",
+      "related": []
+    },
+    {
+      "id": "2da8824687c5589b",
+      "title": "Node.js 27測試版新增FileReader，前後端可共用更多檔案處理程式碼",
+      "url": "https://www.ithome.com.tw/news/181837",
+      "publishedAt": "2026-12-30T19:12:50Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "2da8824687c5589b",
+      "related": []
+    },
+    {
+      "id": "b1751082cd536cd9",
+      "title": "MyData個資外洩將主動寄發紙本通知信，卓榮泰要求全面檢討資安防護",
+      "url": "https://www.ithome.com.tw/news/181838",
+      "publishedAt": "2026-12-30T18:12:53Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "b1751082cd536cd9",
       "related": []
     },
     {
@@ -157,126 +277,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "5511186ae43d8948",
-      "related": []
-    },
-    {
-      "id": "c64abe6fe77b54a3",
-      "title": "美國國會推動強制性AI監管，5大科技業執行長明年2月將赴眾院作證",
-      "url": "https://www.ithome.com.tw/news/181797",
-      "publishedAt": "2026-12-30T04:12:56Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "c64abe6fe77b54a3",
-      "related": []
-    },
-    {
-      "id": "c9e8f956f0cabcb9",
-      "title": "攻擊者利用NemesIIS漏洞部署NukeRAT開源控制框架，研究人員發現61種建置版本",
-      "url": "https://www.ithome.com.tw/news/181800",
-      "publishedAt": "2026-12-30T04:12:54Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "c9e8f956f0cabcb9",
-      "related": []
-    },
-    {
-      "id": "cf86a8c11dd6b4be",
-      "title": "Apache Axis已知漏洞未修補，Citrix端點管理雲端服務遭駭導致客戶資料外洩",
-      "url": "https://www.ithome.com.tw/news/181799",
-      "publishedAt": "2026-12-30T04:12:10Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "cf86a8c11dd6b4be",
-      "related": []
-    },
-    {
-      "id": "b847de2cff8a8fd1",
-      "title": "SOCRadar統計2026年末全球銀行資安事件，近半數遭第三方供應商波及，5家供應商就牽涉74起",
-      "url": "https://www.ithome.com.tw/news/181802",
-      "publishedAt": "2026-12-30T04:12:04Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "b847de2cff8a8fd1",
-      "related": []
-    },
-    {
-      "id": "0020d7f0f457a6ef",
-      "title": "數發部開放MyData個資影響查詢服務，民眾可上網確認是否受影響",
-      "url": "https://www.ithome.com.tw/news/181792",
-      "publishedAt": "2026-12-30T03:12:43Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "0020d7f0f457a6ef",
-      "related": []
-    },
-    {
-      "id": "125ad2fe9278e9bb",
-      "title": "CISA新增4個已遭利用漏洞至KEV，涵蓋GLPI、Carel及Nu Html Checker",
-      "url": "https://www.ithome.com.tw/news/181795",
-      "publishedAt": "2026-12-30T03:12:41Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "125ad2fe9278e9bb",
-      "related": []
-    },
-    {
-      "id": "732a286ca5ad7a2f",
-      "title": "駭客從測試環境竊走Google Gemini 4 Hydrogen、Carbon部分版本的程式碼",
-      "url": "https://www.ithome.com.tw/news/181793",
-      "publishedAt": "2026-12-30T03:12:40Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "732a286ca5ad7a2f",
-      "related": []
-    },
-    {
-      "id": "b0ee42591ff9464e",
-      "title": "Anthropic證實行動版Claude亦涉及裝置掃描測試，將移除程式碼及刪除資料",
-      "url": "https://www.ithome.com.tw/news/181798",
-      "publishedAt": "2026-12-30T03:12:21Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "b0ee42591ff9464e",
-      "related": []
-    },
-    {
-      "id": "1f5ee7240323ded8",
-      "title": "AI代理人發現glibc潛藏26年的漏洞，可免密碼取得Linux最高權限",
-      "url": "https://www.ithome.com.tw/news/181796",
-      "publishedAt": "2026-12-30T03:12:10Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "1f5ee7240323ded8",
-      "related": []
-    },
-    {
-      "id": "fe52ed874abdfb39",
-      "title": "日本政府Mynaportal相關電子申請系統遭駭，約30萬人個資恐外洩，涉及個人編號及銀行帳號",
-      "url": "https://www.ithome.com.tw/news/181791",
-      "publishedAt": "2026-12-30T03:12:06Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "fe52ed874abdfb39",
-      "related": []
-    },
-    {
-      "id": "1d9f7fca88f2e90c",
-      "title": "Carel冷凍空調監控設備重大漏洞早在半年多前修補，直到近期才公開揭露，且已遭駭客利用",
-      "url": "https://www.ithome.com.tw/news/181794",
-      "publishedAt": "2026-12-30T03:12:03Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "1d9f7fca88f2e90c",
-      "related": []
-    },
-    {
-      "id": "8acaa66f0930f3cd",
-      "title": "開源網路監控工具Cacti爆出9.8分重大漏洞，駭客可在特定Nginx組態下無須登入就建立管理員帳號",
-      "url": "https://www.ithome.com.tw/news/181790",
-      "publishedAt": "2026-12-30T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "8acaa66f0930f3cd",
       "related": []
     }
   ]
