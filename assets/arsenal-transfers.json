@@ -1,25 +1,39 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T07:51:40Z",
+  "generatedAt": "2026-12-31T16:15:39Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-31T07:51:40Z"
+      "checkedAt": "2026-12-31T16:15:39Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-31T07:51:40Z"
+      "checkedAt": "2026-12-31T16:15:39Z"
     }
   ],
   "partial": false,
   "articles": [
     {
-      "id": "19b27537a2216dc9",
-      "title": "Merson: Vini Jr signing would be box office!",
-      "url": "https://www.skysports.com/watch/video/13627261/arsenal-signing-vini-jnr-would-be-box-office-says-paul-merson",
-      "publishedAt": "2026-12-24T12:28:00Z",
+      "id": "bce335492d705ab7",
+      "title": "Transfer Centre LIVE! 'Arsenal to rival Chelsea for Bournemouth's Scott'",
+      "url": "https://www.skysports.com/football/live-blog/11670/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "publishedAt": "2026-12-31T12:14:00Z",
+      "source": "Sky Sports"
+    },
+    {
+      "id": "935eab79f6c3d541",
+      "title": "'He's a superstar!' - Merse reacts to Dowman's new Arsenal contract",
+      "url": "https://www.skysports.com/watch/video/13628833/premier-league-paul-merson-reacts-to-max-dowmans-new-contract-at-arsenal",
+      "publishedAt": "2026-12-31T12:00:00Z",
+      "source": "Sky Sports"
+    },
+    {
+      "id": "8e6947e225f77fbb",
+      "title": "Dowman signs first professional Arsenal contract after turning 17",
+      "url": "https://www.skysports.com/football/news/11670/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
+      "publishedAt": "2026-12-31T12:00:00Z",
       "source": "Sky Sports"
     },
     {
@@ -28,13 +42,6 @@
       "url": "https://arseblog.news/2026/12/arteta-on-keeping-mosquera-recalling-nwaneri-hincapie-deal-havertz-contract/",
       "publishedAt": "2026-12-23T15:59:16Z",
       "source": "Arseblog"
-    },
-    {
-      "id": "b704ac052c582b16",
-      "title": "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
-      "url": "https://www.skysports.com/football/news/11670/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons",
-      "publishedAt": "2026-12-23T14:55:00Z",
-      "source": "Sky Sports"
     },
     {
       "id": "1698c354f70b5679",
