@@ -1,32 +1,162 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T19:23:33Z",
-  "contentUpdatedAt": "2026-12-30T11:44:39Z",
+  "generatedAt": "2026-12-31T00:37:22Z",
+  "contentUpdatedAt": "2026-12-31T00:37:22Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-30T19:23:33Z",
+      "lastSuccess": "2026-12-31T00:37:22Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-30T19:23:33Z",
+      "lastSuccess": "2026-12-31T00:37:22Z",
       "ok": true
     }
   ],
   "articles": [
     {
-      "id": "b78089cb39ecf322",
-      "title": "《哈利波特》影集開播收視告捷 刷新 HBO 首播紀錄",
-      "url": "https://technews.tw/2026/12/30/harry-potter-tv-series-breaks-hbo-premiere-records/",
-      "publishedAt": "2026-12-30T04:20:54Z",
+      "id": "3604f05e6714e346",
+      "title": "微軟分析2027年AI資安趨勢，AI代理安全控管、網路犯罪自動化與AI輔助犯罪調查成焦點",
+      "url": "https://www.ithome.com.tw/news/181812",
+      "publishedAt": "2026-12-31T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "3604f05e6714e346",
+      "related": []
+    },
+    {
+      "id": "46c573e15d8bdcb5",
+      "title": "Proofpoint完成63億美元併購Varonis，擴大企業資料與AI代理安全布局",
+      "url": "https://www.ithome.com.tw/news/181789",
+      "publishedAt": "2026-12-31T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "46c573e15d8bdcb5",
+      "related": []
+    },
+    {
+      "id": "4357414f49a74f1e",
+      "title": "分析2027年資安發展趨勢，Forcepoint點出AI代理治理缺口、軟體供應鏈攻擊與雲端服務集中化風險",
+      "url": "https://www.ithome.com.tw/news/181772",
+      "publishedAt": "2026-12-31T00:12:00Z",
+      "sourceId": "ithome",
+      "sourceName": "iThome",
+      "clusterId": "4357414f49a74f1e",
+      "related": []
+    },
+    {
+      "id": "d399e2e468dfad0a",
+      "title": "使用率過低，Google 將移除 Pixel 手機「相機教練」功能",
+      "url": "https://technews.tw/2026/12/30/google-is-killing-camera-coach-on-pixel-phones/",
+      "publishedAt": "2026-12-30T10:24:03Z",
       "sourceId": "technews",
       "sourceName": "科技新報",
-      "clusterId": "b78089cb39ecf322",
+      "clusterId": "d399e2e468dfad0a",
+      "related": []
+    },
+    {
+      "id": "c107fcacbe0b5e45",
+      "title": "MyData 資安事件，內政部：個資外洩民眾可變更身分證字號",
+      "url": "https://infosecu.technews.tw/2026/12/30/mydata-security-incident-moe-id-change-leak/",
+      "publishedAt": "2026-12-30T10:10:10Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "c107fcacbe0b5e45",
+      "related": []
+    },
+    {
+      "id": "6bcd50360d0e8336",
+      "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
+      "url": "https://technews.tw/2026/12/30/ft-exposes-illegal-nvidia-chip-trade-china-tech-industry/",
+      "publishedAt": "2026-12-30T10:00:04Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "6bcd50360d0e8336",
+      "related": []
+    },
+    {
+      "id": "6fb6eeaa88cfdb77",
+      "title": "蘋果改用自研數據機、Android 出貨承壓，高通手機晶片營收 2027 年恐降至 110 億美元",
+      "url": "https://finance.technews.tw/2026/12/30/qualcomm-mobile-chip-revenue-risk-apple-memory-hikes/",
+      "publishedAt": "2026-12-30T09:10:51Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "6fb6eeaa88cfdb77",
+      "related": []
+    },
+    {
+      "id": "1f113554c3e27a1d",
+      "title": "台灣持續推動企業自主供電，表後儲能迎發展商機",
+      "url": "https://technews.tw/2026/12/30/taiwan-corporate-self-generation-behind-meter-energy-storage-opportunities/",
+      "publishedAt": "2026-12-30T09:03:39Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "1f113554c3e27a1d",
+      "related": []
+    },
+    {
+      "id": "5406a0148ac35f81",
+      "title": "小米發布新一代通用機器人模型，擬近期全面開源",
+      "url": "https://technews.tw/2026/12/30/xiaomi-unveils-next-generation-general-purpose-robotics-model/",
+      "publishedAt": "2026-12-30T09:00:47Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5406a0148ac35f81",
+      "related": []
+    },
+    {
+      "id": "158974b8eb379512",
+      "title": "新應材攜日商東麗成立合資公司，砸 1.97 億元鎖定半導體材料",
+      "url": "https://technews.tw/2026/12/30/toray-aemc-company/",
+      "publishedAt": "2026-12-30T08:58:33Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "158974b8eb379512",
+      "related": []
+    },
+    {
+      "id": "d67350e4ccf028e0",
+      "title": "手機沒網路也能聊？Google 應用程式暗藏 Gemini「離線聊天」選項，可下載 Gemma 4",
+      "url": "https://technews.tw/2026/12/30/google-could-soon-let-you-chat-with-gemini-even-when-your-phone-is-offline/",
+      "publishedAt": "2026-12-30T08:50:10Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "d67350e4ccf028e0",
+      "related": []
+    },
+    {
+      "id": "feb4950f8eea8a7b",
+      "title": "韓國狂撒 AI 算力！2027 年將配發 3.3 萬顆 GPU 給企業，規模暴增 3.7 倍、再砸 4.65 兆韓圜拚頂尖模型",
+      "url": "https://technews.tw/2026/12/30/s-korea-to-distribute-33000-gpus-next-year-to-support-ai-development/",
+      "publishedAt": "2026-12-30T08:45:34Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "feb4950f8eea8a7b",
+      "related": []
+    },
+    {
+      "id": "87415b8710919439",
+      "title": "從算力差距、資安風險到 token 稅，微軟 AI 執行長蘇萊曼預測 2027 年 15 大變化",
+      "url": "https://technews.tw/2026/12/30/mustafa-suleyman-outlines-15-ai-predictions-for-2027/",
+      "publishedAt": "2026-12-30T08:34:51Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "87415b8710919439",
+      "related": []
+    },
+    {
+      "id": "5511186ae43d8948",
+      "title": "義大利因需求疑慮，放棄申請歐盟 AI 資料中心補助",
+      "url": "https://technews.tw/2026/12/30/italy-ai-data-center/",
+      "publishedAt": "2026-12-30T08:12:08Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5511186ae43d8948",
       "related": []
     },
     {
@@ -67,106 +197,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "b847de2cff8a8fd1",
-      "related": []
-    },
-    {
-      "id": "8a17a2f8bedcc2b2",
-      "title": "日立與京都大學共建 AI 平台，加速無鉛鈣鈦礦太陽能電池走向量產",
-      "url": "https://technews.tw/2026/12/30/hitachi-kyoto-university-build-ai-platform-for-lead-free-perovskites/",
-      "publishedAt": "2026-12-30T04:10:03Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "8a17a2f8bedcc2b2",
-      "related": []
-    },
-    {
-      "id": "488d1f8ca80a9b76",
-      "title": "Nothing 執行長評 iPhone Duo 為市面上最佳摺疊機，稱對手靠供應鏈外洩搶推寬版設計",
-      "url": "https://ccc.technews.tw/2026/12/30/nothing-ceo-praises-iphone-duo-best-foldable/",
-      "publishedAt": "2026-12-30T04:00:59Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "488d1f8ca80a9b76",
-      "related": []
-    },
-    {
-      "id": "183ebe97f3c7de7b",
-      "title": "LINE 收到不明壓縮檔，資安署示警暗藏惡意程式勿開啟",
-      "url": "https://infosecu.technews.tw/2026/12/30/fake-tax-notices-on-line-contain-malware/",
-      "publishedAt": "2026-12-30T03:50:26Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "183ebe97f3c7de7b",
-      "related": []
-    },
-    {
-      "id": "507db8c64cd7cf97",
-      "title": "1X 家用人型機器人 Neo 開始出貨，首批僅限親友並取消真人遠端操控",
-      "url": "https://technews.tw/2026/12/30/1x-says-its-shipping-robots-to-friends-and-family-and-remote-operators-wont-control-them/",
-      "publishedAt": "2026-12-30T03:40:01Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "507db8c64cd7cf97",
-      "related": []
-    },
-    {
-      "id": "85c71c4d85218b03",
-      "title": "北韓駭客今年竊幣近 70 億美元 創歷史新高",
-      "url": "https://infosecu.technews.tw/2026/12/30/north-korea-stole-virtual-assets-worth-6-9-billion-in-2026-seoul-says/",
-      "publishedAt": "2026-12-30T03:35:03Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "85c71c4d85218b03",
-      "related": []
-    },
-    {
-      "id": "b596db858400675d",
-      "title": "從歐美醫院停擺到新加坡百萬個資外洩，AI 駭客工具 Artex 引爆全球網攻潮",
-      "url": "https://infosecu.technews.tw/2026/12/30/ai-hacking-tool-artex-sweeps-globe/",
-      "publishedAt": "2026-12-30T03:30:26Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b596db858400675d",
-      "related": []
-    },
-    {
-      "id": "f4de7c44b650f344",
-      "title": "不用換顯卡就能免費升級？開源工具解鎖 RTX 40 系列隱藏核心",
-      "url": "https://technews.tw/2026/12/30/nvidia-geforce-rtx-40-series-cuda/",
-      "publishedAt": "2026-12-30T03:30:14Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f4de7c44b650f344",
-      "related": []
-    },
-    {
-      "id": "d14bf1b85ef8eeda",
-      "title": "企業 AI 閘道成駭客新跳板！開源 LiteLLM 爆多起攻擊，目標從盜算力轉向入侵內網",
-      "url": "https://infosecu.technews.tw/2026/12/30/attacker-targets-ai-gateways-for-cloud-takeover-and-credential-theft/",
-      "publishedAt": "2026-12-30T03:25:26Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d14bf1b85ef8eeda",
-      "related": []
-    },
-    {
-      "id": "91b5965a48ceb99b",
-      "title": "身價 3,820 億美元卻只領 8 萬年薪，貝佐斯：多拿會覺得很彆扭",
-      "url": "https://finance.technews.tw/2026/12/30/bezos-380b-net-worth-80k-salary-refuses-bonus/",
-      "publishedAt": "2026-12-30T03:15:47Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "91b5965a48ceb99b",
-      "related": []
-    },
-    {
-      "id": "fb7ff6c4456d7474",
-      "title": "記憶體晶片現貨價跌近三成，消費者為何仍買不到便宜貨？",
-      "url": "https://technews.tw/2026/12/30/memory-consumer-electronics/",
-      "publishedAt": "2026-12-30T03:14:29Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "fb7ff6c4456d7474",
       "related": []
     },
     {
@@ -240,16 +270,6 @@
       "related": []
     },
     {
-      "id": "5460d7ebe6b93494",
-      "title": "SK 海力士徵才點名英特爾，3D 堆疊 DRAM「sHBM」應用可能擴及伺服器 CPU",
-      "url": "https://finance.technews.tw/2026/12/30/sk-hynix-prepares-stacked-shbm-memory-and-explores-intel-processor-tie-up/",
-      "publishedAt": "2026-12-30T03:10:58Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5460d7ebe6b93494",
-      "related": []
-    },
-    {
       "id": "8acaa66f0930f3cd",
       "title": "開源網路監控工具Cacti爆出9.8分重大漏洞，駭客可在特定Nginx組態下無須登入就建立管理員帳號",
       "url": "https://www.ithome.com.tw/news/181790",
@@ -257,36 +277,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "8acaa66f0930f3cd",
-      "related": []
-    },
-    {
-      "id": "2cfddfa8a7e6621f",
-      "title": "駭客利用AI代理加速入侵、重大漏洞迅速遭利用，SentinelOne揭示2026年資安威脅變化",
-      "url": "https://www.ithome.com.tw/news/181735",
-      "publishedAt": "2026-12-30T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "2cfddfa8a7e6621f",
-      "related": []
-    },
-    {
-      "id": "448778d788950fb4",
-      "title": "Cohere與Aleph Alpha完成合併，擴大AI業務並推動歐洲主權AI基礎設施發展",
-      "url": "https://www.ithome.com.tw/news/181671",
-      "publishedAt": "2026-12-30T00:12:00Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "448778d788950fb4",
-      "related": []
-    },
-    {
-      "id": "a9c7040308bbeceb",
-      "title": "Telegram語音辨識模型TinyASR改採Apache 2.0授權，支援手機離線轉錄",
-      "url": "https://www.ithome.com.tw/news/181815",
-      "publishedAt": "2026-12-29T23:12:51Z",
-      "sourceId": "ithome",
-      "sourceName": "iThome",
-      "clusterId": "a9c7040308bbeceb",
       "related": []
     }
   ]
