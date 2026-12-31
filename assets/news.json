@@ -1,24 +1,104 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T16:15:38Z",
-  "contentUpdatedAt": "2026-12-31T16:15:38Z",
+  "generatedAt": "2026-12-31T22:05:54Z",
+  "contentUpdatedAt": "2026-12-31T22:05:54Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-31T16:15:38Z",
+      "lastSuccess": "2026-12-31T22:05:54Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-31T16:15:38Z",
+      "lastSuccess": "2026-12-31T22:05:54Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "b220b99105fca2c1",
+      "title": "美晶片管制法將上路，路透揭中國晶片廠仰賴外國設備面臨挑戰",
+      "url": "https://technews.tw/2026/12/31/us-chip-controls-china-foundries-foreign-equipment-challenges/",
+      "publishedAt": "2026-12-31T10:10:11Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b220b99105fca2c1",
+      "related": []
+    },
+    {
+      "id": "ee969076b47e431f",
+      "title": "核二、核三重啟下一步，帶你認識核燃料棒",
+      "url": "https://technews.tw/2026/12/31/nuclear-plants-safety-checks-fuel-rods-purchase/",
+      "publishedAt": "2026-12-31T09:01:15Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "ee969076b47e431f",
+      "related": []
+    },
+    {
+      "id": "0e9ef8043ac08ed2",
+      "title": "AI 資安危機動搖金融信任！當民眾不再相信銀行，錢還能放哪？",
+      "url": "https://infosecu.technews.tw/2026/12/31/information-security-and-cyber-security-and-bank/",
+      "publishedAt": "2026-12-31T08:41:49Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "0e9ef8043ac08ed2",
+      "related": []
+    },
+    {
+      "id": "fe747aa630e9f3dd",
+      "title": "iPhone Duo 摺疊測試突破 142.5 萬次，測試機拉線先斷、鉸鍊現疲態",
+      "url": "https://ccc.technews.tw/2026/12/31/apple-iphone-duo-crosses-1-425-million-folds-as-testing-rig-snaps-another-wire/",
+      "publishedAt": "2026-12-31T08:20:09Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "fe747aa630e9f3dd",
+      "related": []
+    },
+    {
+      "id": "f61be6f05019333f",
+      "title": "傳英特爾擬收購成立半年 CPU 新創 Rosaic Labs，罕見開放 Atom 技術搶攻 AI 資料中心",
+      "url": "https://finance.technews.tw/2026/12/31/intel-acquire-cpu-startup-rosaic-labs-atom-tech/",
+      "publishedAt": "2026-12-31T08:10:00Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f61be6f05019333f",
+      "related": []
+    },
+    {
+      "id": "ef48f4908884749c",
+      "title": "LG 將於 CES 2027 發表「LG Onspire」，靠主控 AI 代理告別手動操作",
+      "url": "https://technews.tw/2026/12/31/lg-electronics-to-unveil-lg-onspire-at-ces-2027/",
+      "publishedAt": "2026-12-31T08:05:03Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "ef48f4908884749c",
+      "related": []
+    },
+    {
+      "id": "a6db7ef9e7fd9692",
+      "title": "無現金支付時代崩壞？為何各國央行開始呼籲民眾準備現金",
+      "url": "https://infosecu.technews.tw/2026/12/31/cashless-payment/",
+      "publishedAt": "2026-12-31T07:56:15Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "a6db7ef9e7fd9692",
+      "related": []
+    },
+    {
+      "id": "3441f92a487bf510",
+      "title": "OpenAI 不排除自建晶圓廠：AI 改變晶片設計才起步",
+      "url": "https://technews.tw/2026/12/31/openai-fab-chip-design-ai/",
+      "publishedAt": "2026-12-31T07:30:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "3441f92a487bf510",
+      "related": []
+    },
     {
       "id": "c3527a96b5e58e34",
       "title": "Snap以最高5億美元和解青少年安全案，將限制每日使用時間",
@@ -167,116 +247,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "4b0db1eb81e83c4b",
-      "related": []
-    },
-    {
-      "id": "d399e2e468dfad0a",
-      "title": "使用率過低，Google 將移除 Pixel 手機「相機教練」功能",
-      "url": "https://technews.tw/2026/12/30/google-is-killing-camera-coach-on-pixel-phones/",
-      "publishedAt": "2026-12-30T10:24:03Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d399e2e468dfad0a",
-      "related": []
-    },
-    {
-      "id": "c107fcacbe0b5e45",
-      "title": "MyData 資安事件，內政部：個資外洩民眾可變更身分證字號",
-      "url": "https://infosecu.technews.tw/2026/12/30/mydata-security-incident-moe-id-change-leak/",
-      "publishedAt": "2026-12-30T10:10:10Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c107fcacbe0b5e45",
-      "related": []
-    },
-    {
-      "id": "6bcd50360d0e8336",
-      "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
-      "url": "https://technews.tw/2026/12/30/ft-exposes-illegal-nvidia-chip-trade-china-tech-industry/",
-      "publishedAt": "2026-12-30T10:00:04Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6bcd50360d0e8336",
-      "related": []
-    },
-    {
-      "id": "6fb6eeaa88cfdb77",
-      "title": "蘋果改用自研數據機、Android 出貨承壓，高通手機晶片營收 2027 年恐降至 110 億美元",
-      "url": "https://finance.technews.tw/2026/12/30/qualcomm-mobile-chip-revenue-risk-apple-memory-hikes/",
-      "publishedAt": "2026-12-30T09:10:51Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "6fb6eeaa88cfdb77",
-      "related": []
-    },
-    {
-      "id": "1f113554c3e27a1d",
-      "title": "台灣持續推動企業自主供電，表後儲能迎發展商機",
-      "url": "https://technews.tw/2026/12/30/taiwan-corporate-self-generation-behind-meter-energy-storage-opportunities/",
-      "publishedAt": "2026-12-30T09:03:39Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "1f113554c3e27a1d",
-      "related": []
-    },
-    {
-      "id": "5406a0148ac35f81",
-      "title": "小米發布新一代通用機器人模型，擬近期全面開源",
-      "url": "https://technews.tw/2026/12/30/xiaomi-unveils-next-generation-general-purpose-robotics-model/",
-      "publishedAt": "2026-12-30T09:00:47Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5406a0148ac35f81",
-      "related": []
-    },
-    {
-      "id": "158974b8eb379512",
-      "title": "新應材攜日商東麗成立合資公司，砸 1.97 億元鎖定半導體材料",
-      "url": "https://technews.tw/2026/12/30/toray-aemc-company/",
-      "publishedAt": "2026-12-30T08:58:33Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "158974b8eb379512",
-      "related": []
-    },
-    {
-      "id": "d67350e4ccf028e0",
-      "title": "手機沒網路也能聊？Google 應用程式暗藏 Gemini「離線聊天」選項，可下載 Gemma 4",
-      "url": "https://technews.tw/2026/12/30/google-could-soon-let-you-chat-with-gemini-even-when-your-phone-is-offline/",
-      "publishedAt": "2026-12-30T08:50:10Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d67350e4ccf028e0",
-      "related": []
-    },
-    {
-      "id": "feb4950f8eea8a7b",
-      "title": "韓國狂撒 AI 算力！2027 年將配發 3.3 萬顆 GPU 給企業，規模暴增 3.7 倍、再砸 4.65 兆韓圜拚頂尖模型",
-      "url": "https://technews.tw/2026/12/30/s-korea-to-distribute-33000-gpus-next-year-to-support-ai-development/",
-      "publishedAt": "2026-12-30T08:45:34Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "feb4950f8eea8a7b",
-      "related": []
-    },
-    {
-      "id": "87415b8710919439",
-      "title": "從算力差距、資安風險到 token 稅，微軟 AI 執行長蘇萊曼預測 2027 年 15 大變化",
-      "url": "https://technews.tw/2026/12/30/mustafa-suleyman-outlines-15-ai-predictions-for-2027/",
-      "publishedAt": "2026-12-30T08:34:51Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "87415b8710919439",
-      "related": []
-    },
-    {
-      "id": "5511186ae43d8948",
-      "title": "義大利因需求疑慮，放棄申請歐盟 AI 資料中心補助",
-      "url": "https://technews.tw/2026/12/30/italy-ai-data-center/",
-      "publishedAt": "2026-12-30T08:12:08Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5511186ae43d8948",
       "related": []
     }
   ]

@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T16:15:39Z",
+  "generatedAt": "2026-12-31T22:05:55Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2026-12-31T16:15:39Z"
+      "checkedAt": "2026-12-31T22:05:55Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2026-12-31T16:15:39Z"
+      "checkedAt": "2026-12-31T22:05:55Z"
     }
   ],
   "partial": false,
   "articles": [
     {
       "id": "bce335492d705ab7",
-      "title": "Transfer Centre LIVE! 'Arsenal to rival Chelsea for Bournemouth's Scott'",
+      "title": "Transfer Centre LIVE! English window opens on New Year's Day",
       "url": "https://www.skysports.com/football/live-blog/11670/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "publishedAt": "2026-12-31T12:14:00Z",
+      "publishedAt": "2026-12-31T17:00:00Z",
       "source": "Sky Sports"
     },
     {
@@ -62,13 +62,6 @@
       "title": "Arteta shuts down Dowman loan talk & issues derby fitness update",
       "url": "https://arseblog.news/2026/12/dowman-nld-fitness-update/",
       "publishedAt": "2026-12-04T14:30:01Z",
-      "source": "Arseblog"
-    },
-    {
-      "id": "98edae4742ce0cec",
-      "title": "Arteta says Kroenke talks bring ‘a lot of clarity’ ahead of January",
-      "url": "https://arseblog.news/2026/12/arteta-says-kroenke-talks-bring-a-lot-of-clarity-ahead-of-january/",
-      "publishedAt": "2026-12-01T17:42:34Z",
       "source": "Arseblog"
     }
   ]
