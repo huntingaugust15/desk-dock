@@ -1,24 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T22:05:54Z",
-  "contentUpdatedAt": "2026-12-31T22:05:54Z",
+  "generatedAt": "2027-01-01T02:39:44Z",
+  "contentUpdatedAt": "2027-01-01T02:39:44Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2026-12-31T22:05:54Z",
+      "lastSuccess": "2027-01-01T02:39:44Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2026-12-31T22:05:54Z",
+      "lastSuccess": "2027-01-01T02:39:44Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "211abd7d2984ef62",
+      "title": "全球 31 家設備商恐失血 284 億美元！美新法逼歐日 150 天內站隊，堵死中國先進封裝與記憶體生路",
+      "url": "https://technews.tw/2027/01/01/accton-technology-among-victims-of-us-chip-export-controls/",
+      "publishedAt": "2027-01-01T00:00:11Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "211abd7d2984ef62",
+      "related": []
+    },
     {
       "id": "b220b99105fca2c1",
       "title": "美晶片管制法將上路，路透揭中國晶片廠仰賴外國設備面臨挑戰",
@@ -161,7 +171,7 @@
     },
     {
       "id": "a5b984af9416fbd8",
-      "title": "馬來西亞金融業因應跨年期間資安威脅，至少6家銀行暫停網頁版網銀、3家縮短服務時間，另祭出全國性交易限額",
+      "title": "馬來西亞金融業因應跨年期間資安威脅，至少6家銀行暫停網頁版網銀、多家縮短服務時間，另祭出全國性交易限額",
       "url": "https://www.ithome.com.tw/news/181857",
       "publishedAt": "2026-12-31T03:12:03Z",
       "sourceId": "ithome",
