@@ -1,23 +1,23 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T02:39:45Z",
+  "generatedAt": "2027-01-01T10:53:39Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2027-01-01T02:39:45Z"
+      "checkedAt": "2027-01-01T10:53:39Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2027-01-01T02:39:45Z"
+      "checkedAt": "2027-01-01T10:53:39Z"
     }
   ],
   "partial": false,
   "articles": [
     {
       "id": "bce335492d705ab7",
-      "title": "Transfer Centre LIVE! English window opens on New Year's Day",
+      "title": "Transfer Centre LIVE! English window open as JJ Gabriel speaks on Real move",
       "url": "https://www.skysports.com/football/live-blog/11670/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
       "publishedAt": "2026-12-31T17:00:00Z",
       "source": "Sky Sports"
