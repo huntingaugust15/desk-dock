@@ -1,24 +1,124 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T10:53:38Z",
-  "contentUpdatedAt": "2027-01-01T10:53:38Z",
+  "generatedAt": "2027-01-01T18:48:19Z",
+  "contentUpdatedAt": "2027-01-01T18:48:19Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2027-01-01T10:53:38Z",
+      "lastSuccess": "2027-01-01T18:48:19Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2027-01-01T10:53:38Z",
+      "lastSuccess": "2027-01-01T18:48:19Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "5b507a9b0d8dbce3",
+      "title": "全球主權基金縮減對美投資，轉向中國及其他亞洲市場",
+      "url": "https://finance.technews.tw/2027/01/01/global-swf-annual-report-2026/",
+      "publishedAt": "2027-01-01T09:00:51Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5b507a9b0d8dbce3",
+      "related": []
+    },
+    {
+      "id": "9d5419ad39d2c1e3",
+      "title": "金融時報：2027 年不致爆 AI 失業潮，估值修正方為隱憂",
+      "url": "https://finance.technews.tw/2027/01/01/ft-no-ai-unemployment-2027-valuation-correction-concern/",
+      "publishedAt": "2027-01-01T08:45:48Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "9d5419ad39d2c1e3",
+      "related": []
+    },
+    {
+      "id": "c8d40482821bc82c",
+      "title": "通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線",
+      "url": "https://technews.tw/2027/01/01/ai-models-are-teaching-themselves-to-drive-real-cars/",
+      "publishedAt": "2027-01-01T07:45:45Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "c8d40482821bc82c",
+      "related": []
+    },
+    {
+      "id": "c938b87c86bfc86b",
+      "title": "特斯拉無方向盤 Cybercab 交車實測：限速 80 公里、禁上高速公路且大雨低溫停駛",
+      "url": "https://ccc.technews.tw/2027/01/01/tesla-cybercab-youtuber-hands-on-test/",
+      "publishedAt": "2027-01-01T07:30:35Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "c938b87c86bfc86b",
+      "related": []
+    },
+    {
+      "id": "577c5bb89f1bd9b0",
+      "title": "比特幣抗量子升級兩派方案漸趨一致，幣價重返 5 萬美元",
+      "url": "https://finance.technews.tw/2027/01/01/bitcoin-climbs-above-50000-as-developers-move-closer-to-agreeing-on-a-quantum-security-fix/",
+      "publishedAt": "2027-01-01T06:35:39Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "577c5bb89f1bd9b0",
+      "related": []
+    },
+    {
+      "id": "5deaf87fcef2b5b0",
+      "title": "特斯拉公開 Optimus 3 影片，踢球搬沙發稱全程自主、尚無外部驗證",
+      "url": "https://technews.tw/2027/01/01/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
+      "publishedAt": "2027-01-01T06:25:20Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "5deaf87fcef2b5b0",
+      "related": []
+    },
+    {
+      "id": "2d40f99cb700fc02",
+      "title": "川普簽署法案禁售中國汽車至 2042 年，五大關鍵重點一次看",
+      "url": "https://finance.technews.tw/2027/01/01/trump-bans-chinese-cars-2042-key-takeaways/",
+      "publishedAt": "2027-01-01T06:10:19Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "2d40f99cb700fc02",
+      "related": []
+    },
+    {
+      "id": "866c017054a22250",
+      "title": "AI 眼鏡的那顆小燈，讓隱私權亮起了紅色警示？",
+      "url": "https://infosecu.technews.tw/2027/01/01/ai-glasses-small-light-privacy-red-flag/",
+      "publishedAt": "2027-01-01T06:00:07Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "866c017054a22250",
+      "related": []
+    },
+    {
+      "id": "d7c12f0b7536862e",
+      "title": "台積電傳調漲先進製程價格，手機晶片廠壓力恐加劇",
+      "url": "https://finance.technews.tw/2027/01/01/tsmc-raising-advanced-process-prices-mobile-chip-pressure/",
+      "publishedAt": "2027-01-01T05:25:48Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "d7c12f0b7536862e",
+      "related": []
+    },
+    {
+      "id": "aeec6c82f338f817",
+      "title": "每天滑手機 4 小時以上，背痛、關節痛與頭痛風險增加",
+      "url": "https://technews.tw/2027/01/01/smartphone-use-and-risk-of-musculoskeletal-pain-and-headache/",
+      "publishedAt": "2027-01-01T05:00:17Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "aeec6c82f338f817",
+      "related": []
+    },
     {
       "id": "19a11b956225a782",
       "title": "ChatGPT桌面版被爆違反隱私設定，擅自上傳本機程式碼",
@@ -37,16 +137,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "824dfe681a036a0d",
-      "related": []
-    },
-    {
-      "id": "211abd7d2984ef62",
-      "title": "全球 31 家設備商恐失血 284 億美元！美新法逼歐日 150 天內站隊，堵死中國先進封裝與記憶體生路",
-      "url": "https://technews.tw/2027/01/01/accton-technology-among-victims-of-us-chip-export-controls/",
-      "publishedAt": "2027-01-01T00:00:11Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "211abd7d2984ef62",
       "related": []
     },
     {
@@ -97,86 +187,6 @@
       "sourceId": "ithome",
       "sourceName": "iThome",
       "clusterId": "c6e63a129cf96e13",
-      "related": []
-    },
-    {
-      "id": "b220b99105fca2c1",
-      "title": "美晶片管制法將上路，路透揭中國晶片廠仰賴外國設備面臨挑戰",
-      "url": "https://technews.tw/2026/12/31/us-chip-controls-china-foundries-foreign-equipment-challenges/",
-      "publishedAt": "2026-12-31T10:10:11Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "b220b99105fca2c1",
-      "related": []
-    },
-    {
-      "id": "ee969076b47e431f",
-      "title": "核二、核三重啟下一步，帶你認識核燃料棒",
-      "url": "https://technews.tw/2026/12/31/nuclear-plants-safety-checks-fuel-rods-purchase/",
-      "publishedAt": "2026-12-31T09:01:15Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ee969076b47e431f",
-      "related": []
-    },
-    {
-      "id": "0e9ef8043ac08ed2",
-      "title": "AI 資安危機動搖金融信任！當民眾不再相信銀行，錢還能放哪？",
-      "url": "https://infosecu.technews.tw/2026/12/31/information-security-and-cyber-security-and-bank/",
-      "publishedAt": "2026-12-31T08:41:49Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "0e9ef8043ac08ed2",
-      "related": []
-    },
-    {
-      "id": "fe747aa630e9f3dd",
-      "title": "iPhone Duo 摺疊測試突破 142.5 萬次，測試機拉線先斷、鉸鍊現疲態",
-      "url": "https://ccc.technews.tw/2026/12/31/apple-iphone-duo-crosses-1-425-million-folds-as-testing-rig-snaps-another-wire/",
-      "publishedAt": "2026-12-31T08:20:09Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "fe747aa630e9f3dd",
-      "related": []
-    },
-    {
-      "id": "f61be6f05019333f",
-      "title": "傳英特爾擬收購成立半年 CPU 新創 Rosaic Labs，罕見開放 Atom 技術搶攻 AI 資料中心",
-      "url": "https://finance.technews.tw/2026/12/31/intel-acquire-cpu-startup-rosaic-labs-atom-tech/",
-      "publishedAt": "2026-12-31T08:10:00Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "f61be6f05019333f",
-      "related": []
-    },
-    {
-      "id": "ef48f4908884749c",
-      "title": "LG 將於 CES 2027 發表「LG Onspire」，靠主控 AI 代理告別手動操作",
-      "url": "https://technews.tw/2026/12/31/lg-electronics-to-unveil-lg-onspire-at-ces-2027/",
-      "publishedAt": "2026-12-31T08:05:03Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "ef48f4908884749c",
-      "related": []
-    },
-    {
-      "id": "a6db7ef9e7fd9692",
-      "title": "無現金支付時代崩壞？為何各國央行開始呼籲民眾準備現金",
-      "url": "https://infosecu.technews.tw/2026/12/31/cashless-payment/",
-      "publishedAt": "2026-12-31T07:56:15Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "a6db7ef9e7fd9692",
-      "related": []
-    },
-    {
-      "id": "3441f92a487bf510",
-      "title": "OpenAI 不排除自建晶圓廠：AI 改變晶片設計才起步",
-      "url": "https://technews.tw/2026/12/31/openai-fab-chip-design-ai/",
-      "publishedAt": "2026-12-31T07:30:57Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "3441f92a487bf510",
       "related": []
     },
     {
