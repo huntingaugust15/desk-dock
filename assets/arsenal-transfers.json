@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T06:59:11Z",
+  "generatedAt": "2027-01-02T14:22:30Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2027-01-02T06:59:11Z"
+      "checkedAt": "2027-01-02T14:22:30Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2027-01-02T06:59:11Z"
+      "checkedAt": "2027-01-02T14:22:30Z"
     }
   ],
   "partial": false,
@@ -35,6 +35,13 @@
       "url": "https://arseblog.news/2026/12/arteta-on-keeping-mosquera-recalling-nwaneri-hincapie-deal-havertz-contract/",
       "publishedAt": "2026-12-23T15:59:16Z",
       "source": "Arseblog"
+    },
+    {
+      "id": "bb959daccea589a5",
+      "title": "Test your knowledge with our new daily transfer quiz",
+      "url": "https://www.skysports.com/football/live-blog/11670/13626838/football-transfer-quiz-higher-or-lower-play-our-daily-game-and-guess-which-premier-league-player-cost-more",
+      "publishedAt": "2026-12-22T15:01:00Z",
+      "source": "Sky Sports"
     },
     {
       "id": "1698c354f70b5679",
