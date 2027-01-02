@@ -1,24 +1,114 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T00:34:14Z",
-  "contentUpdatedAt": "2027-01-01T18:48:19Z",
+  "generatedAt": "2027-01-02T06:59:11Z",
+  "contentUpdatedAt": "2027-01-02T06:59:11Z",
   "sources": [
     {
       "id": "technews",
       "name": "科技新報",
       "url": "https://technews.tw/tn-rss/",
-      "lastSuccess": "2027-01-02T00:34:14Z",
+      "lastSuccess": "2027-01-02T06:59:11Z",
       "ok": true
     },
     {
       "id": "ithome",
       "name": "iThome",
       "url": "https://www.ithome.com.tw/rss",
-      "lastSuccess": "2027-01-02T00:34:14Z",
+      "lastSuccess": "2027-01-02T06:59:11Z",
       "ok": true
     }
   ],
   "articles": [
+    {
+      "id": "f12719d3109bcc02",
+      "title": "從開雲失言風暴看精品業隱憂：漲價趕跑散客，業績全押大戶有多危險？",
+      "url": "https://finance.technews.tw/2027/01/02/kering-ceo-mocks-luxury-buyers-as-crazy/",
+      "publishedAt": "2027-01-02T03:00:57Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "f12719d3109bcc02",
+      "related": []
+    },
+    {
+      "id": "30f8678224d8d538",
+      "title": "全球探針卡大廠 Technoprobe 出手！砸 7.8 億入股景美科技私募鎖股三年",
+      "url": "https://finance.technews.tw/2027/01/02/technoprobe/",
+      "publishedAt": "2027-01-02T02:56:03Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "30f8678224d8d538",
+      "related": []
+    },
+    {
+      "id": "3388ae8012f645ff",
+      "title": "從國際文學獎到同人小說全淪陷，2026 年 Pangram 爭議如何照出出版業的深層焦慮？",
+      "url": "https://finance.technews.tw/2027/01/02/ai-writing-witch-hunt/",
+      "publishedAt": "2027-01-02T02:30:00Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "3388ae8012f645ff",
+      "related": []
+    },
+    {
+      "id": "e0e029ac686870db",
+      "title": "你的一天其實有 32 小時！多出來的 8 小時，正在累壞大腦",
+      "url": "https://technews.tw/2027/01/02/modern-brains-cram-32-hours-of-tasks-into-a-24-hour-day/",
+      "publishedAt": "2027-01-02T02:00:56Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "e0e029ac686870db",
+      "related": []
+    },
+    {
+      "id": "688f997c1cad5271",
+      "title": "1950 年來最強聖嬰現象發威！衝擊 2027 年全球航運、糧價與消費",
+      "url": "https://technews.tw/2027/01/02/wmo/",
+      "publishedAt": "2027-01-02T01:36:55Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "688f997c1cad5271",
+      "related": []
+    },
+    {
+      "id": "d1fa0fd292029874",
+      "title": "科技高層替子女設螢幕界線，但不排斥孩子學 AI",
+      "url": "https://technews.tw/2027/01/02/tech-leaders-and-ceos-parenting-advice-on-screen-time-chores-and-ai/",
+      "publishedAt": "2027-01-02T01:30:17Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "d1fa0fd292029874",
+      "related": []
+    },
+    {
+      "id": "79bf61ecfcf7e346",
+      "title": "AI 代理元年變資安噩夢！全球掀破千億美元併購潮，引爆 12 兆元防駭商機",
+      "url": "https://infosecu.technews.tw/2027/01/02/ai-hackers-cybersecurity-ma-boom-taiwan-stocks-rise/",
+      "publishedAt": "2027-01-02T01:00:13Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "79bf61ecfcf7e346",
+      "related": []
+    },
+    {
+      "id": "b5673e9aa39b19a3",
+      "title": "手機用到沒電才充反而更傷電池！鋰電池保養關鍵：電量維持 20%~80% 最耐用",
+      "url": "https://technews.tw/2027/01/02/think-twice-before-letting-your-phone-or-laptop-batteries-fully-discharge/",
+      "publishedAt": "2027-01-02T00:30:06Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "b5673e9aa39b19a3",
+      "related": []
+    },
+    {
+      "id": "cf2b87c64bff7a9b",
+      "title": "庫克嘆洪災式上漲、馬斯克痛批「形同勒索」！記憶體飆出史詩級榮景，卻浮現六大反轉考題",
+      "url": "https://finance.technews.tw/2027/01/02/taiwan-memory-chipmakers-face-six-major-challenges/",
+      "publishedAt": "2027-01-02T00:00:29Z",
+      "sourceId": "technews",
+      "sourceName": "科技新報",
+      "clusterId": "cf2b87c64bff7a9b",
+      "related": []
+    },
     {
       "id": "5b507a9b0d8dbce3",
       "title": "全球主權基金縮減對美投資，轉向中國及其他亞洲市場",
@@ -37,86 +127,6 @@
       "sourceId": "technews",
       "sourceName": "科技新報",
       "clusterId": "9d5419ad39d2c1e3",
-      "related": []
-    },
-    {
-      "id": "c8d40482821bc82c",
-      "title": "通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線",
-      "url": "https://technews.tw/2027/01/01/ai-models-are-teaching-themselves-to-drive-real-cars/",
-      "publishedAt": "2027-01-01T07:45:45Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c8d40482821bc82c",
-      "related": []
-    },
-    {
-      "id": "c938b87c86bfc86b",
-      "title": "特斯拉無方向盤 Cybercab 交車實測：限速 80 公里、禁上高速公路且大雨低溫停駛",
-      "url": "https://ccc.technews.tw/2027/01/01/tesla-cybercab-youtuber-hands-on-test/",
-      "publishedAt": "2027-01-01T07:30:35Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "c938b87c86bfc86b",
-      "related": []
-    },
-    {
-      "id": "577c5bb89f1bd9b0",
-      "title": "比特幣抗量子升級兩派方案漸趨一致，幣價重返 5 萬美元",
-      "url": "https://finance.technews.tw/2027/01/01/bitcoin-climbs-above-50000-as-developers-move-closer-to-agreeing-on-a-quantum-security-fix/",
-      "publishedAt": "2027-01-01T06:35:39Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "577c5bb89f1bd9b0",
-      "related": []
-    },
-    {
-      "id": "5deaf87fcef2b5b0",
-      "title": "特斯拉公開 Optimus 3 影片，踢球搬沙發稱全程自主、尚無外部驗證",
-      "url": "https://technews.tw/2027/01/01/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
-      "publishedAt": "2027-01-01T06:25:20Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "5deaf87fcef2b5b0",
-      "related": []
-    },
-    {
-      "id": "2d40f99cb700fc02",
-      "title": "川普簽署法案禁售中國汽車至 2042 年，五大關鍵重點一次看",
-      "url": "https://finance.technews.tw/2027/01/01/trump-bans-chinese-cars-2042-key-takeaways/",
-      "publishedAt": "2027-01-01T06:10:19Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "2d40f99cb700fc02",
-      "related": []
-    },
-    {
-      "id": "866c017054a22250",
-      "title": "AI 眼鏡的那顆小燈，讓隱私權亮起了紅色警示？",
-      "url": "https://infosecu.technews.tw/2027/01/01/ai-glasses-small-light-privacy-red-flag/",
-      "publishedAt": "2027-01-01T06:00:07Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "866c017054a22250",
-      "related": []
-    },
-    {
-      "id": "d7c12f0b7536862e",
-      "title": "台積電傳調漲先進製程價格，手機晶片廠壓力恐加劇",
-      "url": "https://finance.technews.tw/2027/01/01/tsmc-raising-advanced-process-prices-mobile-chip-pressure/",
-      "publishedAt": "2027-01-01T05:25:48Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "d7c12f0b7536862e",
-      "related": []
-    },
-    {
-      "id": "aeec6c82f338f817",
-      "title": "每天滑手機 4 小時以上，背痛、關節痛與頭痛風險增加",
-      "url": "https://technews.tw/2027/01/01/smartphone-use-and-risk-of-musculoskeletal-pain-and-headache/",
-      "publishedAt": "2027-01-01T05:00:17Z",
-      "sourceId": "technews",
-      "sourceName": "科技新報",
-      "clusterId": "aeec6c82f338f817",
       "related": []
     },
     {
@@ -181,7 +191,7 @@
     },
     {
       "id": "c6e63a129cf96e13",
-      "title": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器",
+      "title": "AI代理破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器",
       "url": "https://www.ithome.com.tw/news/181860",
       "publishedAt": "2026-12-31T17:01:08Z",
       "sourceId": "ithome",
