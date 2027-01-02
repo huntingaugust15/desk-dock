@@ -1,31 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T18:48:20Z",
+  "generatedAt": "2027-01-02T00:34:15Z",
   "sources": [
     {
       "name": "Sky Sports",
       "url": "https://www.skysports.com/rss/11670",
-      "checkedAt": "2027-01-01T18:48:20Z"
+      "checkedAt": "2027-01-02T00:34:15Z"
     },
     {
       "name": "Arseblog",
       "url": "https://arseblog.news/category/transfers/feed/",
-      "checkedAt": "2027-01-01T18:48:20Z"
+      "checkedAt": "2027-01-02T00:34:15Z"
     }
   ],
   "partial": false,
   "articles": [
     {
-      "id": "935eab79f6c3d541",
-      "title": "'He's a superstar!' - Merse reacts to Dowman's new Arsenal contract",
-      "url": "https://www.skysports.com/watch/video/13628833/premier-league-paul-merson-reacts-to-max-dowmans-new-contract-at-arsenal",
+      "id": "8e6947e225f77fbb",
+      "title": "Dowman signs first professional Arsenal contract after turning 17",
+      "url": "https://www.skysports.com/football/news/11670/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
       "publishedAt": "2026-12-31T12:00:00Z",
       "source": "Sky Sports"
     },
     {
-      "id": "8e6947e225f77fbb",
-      "title": "Dowman signs first professional Arsenal contract after turning 17",
-      "url": "https://www.skysports.com/football/news/11670/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
+      "id": "935eab79f6c3d541",
+      "title": "'He's a superstar!' - Merse reacts to Dowman's new Arsenal contract",
+      "url": "https://www.skysports.com/watch/video/13628833/premier-league-paul-merson-reacts-to-max-dowmans-new-contract-at-arsenal",
       "publishedAt": "2026-12-31T12:00:00Z",
       "source": "Sky Sports"
     },
